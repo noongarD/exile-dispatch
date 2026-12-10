@@ -20,6 +20,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--coal) var(--grain);color:var(--bone);font:17px/1.6 var(--serif)}
 a{color:var(--gold2)}
 :focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold2);color:#12100e;padding:8px 12px;z-index:100;font:14px system-ui,sans-serif}.skip:focus{left:8px}
 h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;line-height:1.12;margin:0}
 /* header */
 .top{position:sticky;top:0;z-index:30;background:#0e0c0bf2;border-bottom:1px solid var(--seam);box-shadow:0 1px 0 #000,0 2px 0 #2a2016}
@@ -175,6 +176,7 @@ footer p{margin:0 0 8px;max-width:100ch}
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Przejdź do treści</a>
 <header class="top"><div class="bar">
   <a class="logo" href="#top">Exile Dispatch</a><small>makieta, nie finalna strona</small>
   <nav aria-label="Główna nawigacja">
@@ -259,6 +261,7 @@ footer p{margin:0 0 8px;max-width:100ch}
 <footer><div>
   <p>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</p>
   <p>Exile Dispatch to nieoficjalny projekt fanowski. Path of Exile jest znakiem towarowym Grinding Gear Games. Ikony i ilustracje w tej makiecie pochodzą z plików gry i należą do Grinding Gear Games. Są użyte na odpowiedzialność autora strony i zostaną usunięte na prośbę właściciela praw. Układ drzewka: oficjalny eksport GGG.</p>
+  <p><a href="zasady.html">Prywatność, cookies, regulamin i usuwanie treści</a> · <a href="https://github.com/noongarD/exile-dispatch/issues">Kontakt i zgłoszenia</a> · <a href="https://github.com/noongarD/exile-dispatch">Kod na GitHubie</a></p>
 </div></footer>
 
 <script src="tree-data.js"></script>
