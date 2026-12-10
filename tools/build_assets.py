@@ -61,7 +61,7 @@ for a in AS:
     nm = a.get('Name') or ''
     if a['Id'] in {n.get('ascendancyId') for n in d['nodes'].values()} and not nm.startswith('[DNT'):
         asc[a['Id']] = nm
-data = {'nodes': nodes, 'edges': edges, 'classes': classes, 'starts': rootout, 'asc': asc,
+data = {'ids': ids, 'nodes': nodes, 'edges': edges, 'classes': classes, 'starts': rootout, 'asc': asc,
         'bounds': [d['min_x'], d['min_y'], d['max_x'], d['max_y']], 'iconCols': 32, 'iconSize': 48}
 open(f'{ROOT}/tree-data.js', 'w', encoding='utf8').write('window.TREE=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';')
 print('wezly', len(nodes), 'z ikona', sum(1 for n in nodes if n[7] >= 0), 'unikalne ikony', len(icons))

@@ -5,27 +5,29 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Exile Dispatch – planer drzewka pasywnego, wiki i ciekawostki</title>
 <meta name="description" content="Exile Dispatch: darmowy planer drzewka pasywnego, wiki umiejętności i ciekawostki z patcha 1.0. Nieoficjalny projekt fanowski.">
+<link rel="stylesheet" href="fonts.css">
 <style>
 :root{
   --coal:#12100e;--coal2:#1a1613;--coal3:#241e19;--seam:#3b2f22;
   --bone:#e4d9bf;--dim:#a99c84;
   --paper:#d6c7a1;--paper2:#c9b98f;--ink:#2a2017;--ink2:#5a4a35;
   --gold:#b8913f;--gold2:#e2b755;--blood:#7a1f1a;--blood2:#b13a2c;--ember:#d9772b;--mod:#8e9be0;
-  --serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
-  --ui:"Segoe UI",system-ui,sans-serif;
+  --head:"Cinzel",Georgia,serif;
+  --serif:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --ui:"Source Sans 3","Segoe UI",system-ui,sans-serif;
   --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .7 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--coal) var(--grain);color:var(--bone);font:17px/1.6 var(--serif)}
+body{margin:0;background:var(--coal) var(--grain);color:var(--bone);font:18px/1.6 var(--serif)}
 a{color:var(--gold2)}
 :focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--gold2);color:#12100e;padding:8px 12px;z-index:100;font:14px system-ui,sans-serif}.skip:focus{left:8px}
-h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;line-height:1.12;margin:0}
+h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:.01em;line-height:1.2;margin:0}
 /* header */
 .top{position:sticky;top:0;z-index:30;background:#0e0c0bf2;border-bottom:1px solid var(--seam);box-shadow:0 1px 0 #000,0 2px 0 #2a2016}
 .bar{max-width:1240px;margin:0 auto;padding:10px 22px;display:flex;align-items:baseline;gap:28px;flex-wrap:wrap}
-.logo{font:700 22px/1 var(--serif);color:var(--bone);text-decoration:none;letter-spacing:.01em;border-bottom:2px solid var(--blood);padding-bottom:3px}
+.logo{font:700 21px/1 var(--head);color:var(--bone);text-decoration:none;letter-spacing:.01em;border-bottom:2px solid var(--blood);padding-bottom:3px}
 .bar small{color:var(--dim);font:13px var(--ui)}
 nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
 nav a{font:15px var(--serif);font-style:italic;color:var(--bone);text-decoration:none;padding:4px 0;border-bottom:1px solid transparent}
@@ -33,7 +35,7 @@ nav a:hover{border-color:var(--gold)}
 /* hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid #000;background:radial-gradient(900px 500px at 78% 40%,#2b1626 0,transparent 70%),var(--coal)}
 .hero-in{max-width:1240px;margin:0 auto;padding:72px 22px 64px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px;align-items:center}
-.hero h1{font-size:clamp(38px,5.6vw,72px);max-width:13ch}
+.hero h1{font-size:clamp(30px,4.4vw,54px);max-width:17ch}
 .hero p.lead{font-size:19px;color:var(--dim);max-width:46ch;margin:20px 0 26px}
 .btn{display:inline-block;font:600 15px var(--ui);padding:11px 20px;border:1px solid var(--gold);background:linear-gradient(#c49b45,#9c7a30);color:#1b1306;text-decoration:none;cursor:pointer;border-radius:3px;box-shadow:inset 0 1px 0 #ffffff40,0 2px 0 #00000080}
 .btn:hover{filter:brightness(1.08)}
@@ -50,7 +52,7 @@ nav a:hover{border-color:var(--gold)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 22px}
 section{scroll-margin-top:56px}
 .head{padding:60px 0 22px;max-width:70ch}
-.head h2{font-size:clamp(28px,3.6vw,40px)}
+.head h2{font-size:clamp(24px,3vw,34px)}
 .head p{margin:10px 0 0;color:var(--dim);font-size:17px}
 /* planner */
 #planer{background:linear-gradient(#0c0a09,#100d0b);border-bottom:1px solid #000}
@@ -95,12 +97,12 @@ canvas.drag{cursor:grabbing}
 /* wiki */
 .wiki{max-width:1240px;margin:0 auto;padding:0 22px 70px}
 .tabs{display:flex;gap:2px;border-bottom:1px solid var(--seam);margin-bottom:22px;flex-wrap:wrap}
-.tabs button{background:none;border:0;border-bottom:3px solid transparent;color:var(--dim);padding:10px 16px 8px;font:italic 17px var(--serif);cursor:pointer;margin-bottom:-1px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;color:var(--dim);padding:10px 16px 8px;font:italic 18px var(--serif);cursor:pointer;margin-bottom:-1px}
 .tabs button[aria-selected=true]{color:var(--bone);border-bottom-color:var(--blood2)}
 .tabs button:hover{color:var(--bone)}
 .cl{display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px}
 .cl ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--seam)}
-.cl li button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--seam);color:var(--bone);padding:11px 8px;font:19px var(--serif);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.cl li button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--seam);color:var(--bone);padding:11px 8px;font:600 19px var(--serif);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
 .cl li button[aria-current=true]{background:var(--coal3);box-shadow:inset 3px 0 0 var(--blood2)}
 .cl li button:hover{background:var(--coal2)}
 .cl li small{font:12px var(--ui);color:var(--dim)}
@@ -172,6 +174,20 @@ footer p{margin:0 0 8px;max-width:100ch}
   nav{margin-left:0}
   .bl li{grid-template-columns:72px 1fr}.bl .st{grid-column:2;text-align:left}
 }
+/* v2 */
+.ver{background:#1d1710;border-bottom:1px solid var(--seam);color:var(--dim);font:14px/1.5 var(--ui);padding:8px 22px;text-align:center}
+.imp{border:1px solid var(--seam);border-radius:6px;padding:8px 12px;background:#0f0c0a}
+.imp summary{cursor:pointer;font:600 15px var(--ui);color:var(--gold2)}
+.imp textarea{width:100%;min-height:84px;margin:10px 0 8px;background:#0b0908;color:var(--bone);border:1px solid var(--seam);border-radius:4px;padding:8px;font:13px/1.4 ui-monospace,Consolas,monospace;resize:vertical}
+.imp p{margin:6px 0 0;font:13px/1.5 var(--ui);color:var(--dim)}
+.imp .msg{color:var(--bone)}
+.gu details{border:1px solid var(--seam);border-radius:6px;margin:0 0 10px;background:#15110e}
+.gu summary{cursor:pointer;padding:12px 16px;font:600 19px var(--serif);list-style-position:inside}
+.gu .gb{padding:0 18px 14px;font-size:17px}
+.gu .gb p{margin:0 0 10px}
+.gu .src{font:13px/1.5 var(--ui);color:var(--dim)}
+.ch a{display:inline-block;margin:0 14px 6px 0}
+@media(max-width:960px){}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -180,9 +196,10 @@ footer p{margin:0 0 8px;max-width:100ch}
 <header class="top"><div class="bar">
   <a class="logo" href="#top">Exile Dispatch</a><small>nieoficjalny projekt fanowski</small>
   <nav aria-label="Główna nawigacja">
-    <a href="#planer">Planer drzewka</a><a href="#wiki">Wiki</a><a href="#poradniki">Poradniki</a><a href="#newsy">Newsy</a>
+    <a href="#planer">Planer drzewka</a><a href="#wiki">Wiki</a><a href="#poradniki">Poradniki</a><a href="#newsy">Newsy i kanały</a>
   </nav>
 </div></header>
+<div class="ver" role="note">Dane drzewka pochodzą z eksportu GGG w wersji 0.5.5 i zostaną odświeżone po premierze 1.0. Limit punktów jest do potwierdzenia w grze.</div>
 <main id="top">
 
 <div class="hero"><div class="hero-in">
@@ -207,6 +224,11 @@ footer p{margin:0 0 8px;max-width:100ch}
       <div><label for="q">Szukaj węzła po nazwie lub efekcie</label><input id="q" type="search" placeholder="np. Spirit, crit, minion"><ul class="res" id="res"></ul></div>
       <div><label>Suma efektów</label><ul class="sums" id="sums"><li>Brak wybranych węzłów</li></ul></div>
       <div class="row"><button class="btn alt small" id="reset">Wyczyść</button><button class="btn small" id="share">Kopiuj link</button></div>
+      <details class="imp"><summary>Import z Path of Building 2</summary>
+        <label for="pob">Wklej kod buildu (w PoB2: Import/Export, Generate)</label>
+        <textarea id="pob" spellcheck="false" placeholder="eNrt..."></textarea>
+        <button class="btn small" id="pobGo" type="button">Importuj drzewko</button>
+        <p class="msg" id="pobMsg" role="status" aria-live="polite">Import czyta tylko drzewko pasywne, wszystko dzieje się w twojej przeglądarce. Linków z pastebin i pobb.in nie otwieramy, wklej sam kod.</p></details>
       <p class="hint">Limit punktów z gry nie jest tu wpisany. Sprawdzimy go po premierze.</p>
     </aside>
     <div class="board">
@@ -235,8 +257,14 @@ footer p{margin:0 0 8px;max-width:100ch}
 <section id="poradniki"><div class="wrap">
   <div class="head"><h2>Poradniki i ciekawostki</h2><p>Ciekawostki z notatek patcha 1.0.0. Pełne poradniki dodajemy po każdym filmie na kanale.</p></div>
   <div class="two">
-    <div><h3>Poradniki</h3><p class="sub">Pierwsze pojawią się po premierze, razem z filmami: start na 1.0, Spirit, filtr lootu i waluty. Do tego czasu korzystaj z planera i wiki obok.</p><p class="sub"><a href="#planer">Otwórz planer</a> · <a href="#wiki">Przeglądaj wiki</a></p></div>
-    <div><h3>Co się zmieniło w 1.0</h3><p class="sub">Z notatek patcha 1.0.0. Sprawdzamy w grze po premierze.</p><dl class="fl" id="facts"></dl>
+    <div class="gu"><h3>Poradniki</h3><p class="sub">Krótkie, każdy z numerem patcha i źródłem. Filmy dołączymy po publikacji.</p>
+      <details><summary>Rattlecage: darmowy Spirit Gem</summary><div class="gb"><p>Rattlecage the Earthbreaker to boss w Trial of the Sekhemas. W 1.0 przy pierwszym pokonaniu upuszcza Uncut Spirit Gem. Liczy się tylko pierwsze zabicie, kolejne już nie dają tej nagrody.</p><p class="src">Patch 1.0.0, oficjalne notatki. Wg notatek, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
+      <details><summary>Dual wield: średnia prędkość ataku</summary><div class="gb"><p>Gdy walczysz dwiema broniami, atak trafiający obiema naraz zawsze liczy średnią prędkość ataku z obu. Wcześniej działało to niespójnie zależnie od umiejętności. Umiejętności, które zmieniają broń między użyciami, nadal biorą prędkość broni, którą akurat uderzasz.</p><p class="src">Patch 1.0.0, oficjalne notatki. Wg notatek, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
+      <details><summary>Ward i Honour w Sekhemas</summary><div class="gb"><p>W 1.0 w Trial of the Sekhemas obrażenia zadane Ward powodują utratę Honour. Honour to dodatkowy pasek zdrowia w próbie, a gdy spadnie do zera, próba się kończy (opis wg wcześniejszych wersji, może się różnić). Zanim zaatakujesz wroga ze Ward, sprawdź, czy musisz. Najpierw załatw tych bez niej.</p><p class="src">Patch 1.0.0, oficjalne notatki (zmiana). Opis Honour z wersji 0.5, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
+      <details><summary>Omeny: Ritual i Abyss</summary><div class="gb"><p>Ritual: cztery omeny już nie wypadają (Chaotic Rarity, Chaotic Quantity, Chaotic Monsters, Chaotic Effectiveness). Poradnik, który każe ich szukać, jest stary.</p><p>Abyss: omeny Amanamu's Void wypadają tylko z szansą, nie zawsze. Wszystkie omeny z Abyss zależą od quantity, ale mają niższą bazową szansę na drop. Nie licz na gwarancję.</p><p class="src">Patch 1.0.0, oficjalne notatki. Wg notatek, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
+      <details><summary>Spirit w 1.0: co się zmieniło</summary><div class="gb"><p>Skąd i ile Spirit: Rattlecage daje Uncut Spirit Gem za pierwsze zabicie. Unikat Alpha's Howl dostaje +60 do Spirit (wcześniej +100), istniejące egzemplarze można zmienić Divine Orbem. Guiding Palm of the Eye, Heart i Mind oraz Sacred Flame mają 50% mniej Spirit, Palm of the Dreamer ma 100% mniej. Dla już zdobytych przedmiotów ta zmiana nie obowiązuje.</p><p>Nie mylić z buffami zwierząt z Rite of the Passage (Wolf, Bear, Stag i inne). To osobny mechanizm i też został zmieniony w 1.0.</p><p class="src">Patch 1.0.0, oficjalne notatki. Wg notatek, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
+      <p class="sub"><a href="#planer">Otwórz planer</a> · <a href="#wiki">Przeglądaj wiki</a></p></div>
+    <div><h3>Co się zmieniło w 1.0</h3><p class="sub">Z oficjalnych notatek patcha 1.0.0 (link w sekcji Newsy). Sprawdzamy w grze po premierze.</p><dl class="fl" id="facts"></dl>
       <p class="sub" style="margin-top:22px" id="treefacts"></p></div>
   </div>
 </div></section>
@@ -246,7 +274,9 @@ footer p{margin:0 0 8px;max-width:100ch}
   <div class="head"><h2>Newsy</h2></div>
   <div class="nw">
     <h3>Patch 1.0.0</h3><p>Pełna lista zmian jest w oficjalnych notatkach. Nasze podsumowanie pojawi się tutaj po premierze. <a href="https://pathofexile2.com/community/post/683" rel="noopener">Oficjalne notatki</a></p>
-          </div>
+    <h3 style="margin-top:28px">Nasze kanały</h3><p class="ch"><a href="https://www.youtube.com/@exiledispatch" rel="noopener">YouTube: Exile Dispatch (EN)</a><a href="https://www.tiktok.com/@exile.dispatch" rel="noopener">TikTok: @exile.dispatch (PL)</a></p>
+    <p class="src" style="font:14px var(--ui);color:var(--dim)">Instagram, Facebook i X dodamy, gdy założymy konta.</p>
+  </div>
 </div></section>
 </main>
 <footer><div>
@@ -292,7 +322,7 @@ $('#cnt').textContent=nAll+' węzłów, '+CLS.length+' klas';
 $('#treefacts').textContent='W danych drzewka: '+nAll+' węzłów, w tym '+nNot+' notable, '+nKs+' keystone’ów i '+nJw+' gniazd na klejnoty.';
 
 const selC=$('#cls'),selA=$('#asc');
-CLS.forEach((c,i)=>selC.add(new Option(c.name,i)));
+CLS.forEach((c,i)=>{if(art(c.name))selC.add(new Option(c.name,i))});
 function fillAsc(){selA.innerHTML='';selA.add(new Option('Brak',''));classAsc(CLS[cls].name).forEach(k=>selA.add(new Option(ascLabel(k),k)));selA.value=asc}
 function who(){const c=CLS[cls];$('#wn').textContent=c.name;$('#wa').textContent='Siła '+c.str+', zręczność '+c.dex+', inteligencja '+c.int;
  const a=art(c.name);$('#ph').style.backgroundImage=a?'url('+a+')':'none'}
@@ -434,11 +464,11 @@ window.addEventListener('resize',resize);
 /* wiki */
 const keystones=N.map((n,i)=>i).filter(i=>N[i][2]===2);
 const notables=N.map((n,i)=>i).filter(i=>N[i][2]===1&&!N[i][5]);
-let wc=0,gcol=0,gsel=-1,gq='';
+let wc=1,gcol=0,gsel=-1,gq='';
 const GC={1:['Siła','#d4614a'],2:['Zręczność','#7fbf6a'],3:['Inteligencja','#6c8fe0']};
 function wiki(w){const b=$('#wikiBody');
  if(w==='classes'){
-  b.innerHTML='<div class="cl"><ul id="cll">'+CLS.map((c,i)=>'<li><button data-i="'+i+'" aria-current="'+(i===wc)+'">'+esc(c.name)+'<small>'+(art(c.name)?'z ilustracją':'')+'</small></button></li>').join('')+'</ul><div class="clv" id="clv"></div></div>';
+  b.innerHTML='<div class="cl"><ul id="cll">'+CLS.map((c,i)=>!art(c.name)?'':'<li><button data-i="'+i+'" aria-current="'+(i===wc)+'">'+esc(c.name)+'<small>'+(art(c.name)?'z ilustracją':'')+'</small></button></li>').join('')+'</ul><div class="clv" id="clv"></div></div>';
   const show=()=>{const c=CLS[wc],a=art(c.name);
    $('#clv').innerHTML='<div class="art">'+(a?'<img src="'+a+'" alt="Ilustracja klasy '+esc(c.name)+'">':'Ilustracji tej klasy nie ma jeszcze w plikach gry.')+'</div><div><h3>'+esc(c.name)+'</h3><div class="attr"><div class="s"><b>'+c.str+'</b><span>siła</span></div><div class="d"><b>'+c.dex+'</b><span>zręczność</span></div><div class="i"><b>'+c.int+'</b><span>inteligencja</span></div></div><p>Ascendancy w danych:</p><ul class="as">'+classAsc(c.name).map(k=>'<li>'+esc(T.asc[k]||'bez nazwy w eksporcie')+'</li>').join('')+'</ul><p style="margin-top:14px"><a href="#planer" id="gop">Otwórz w planerze</a></p></div>';
    $('#gop').onclick=()=>{setClass(wc)};
@@ -474,12 +504,51 @@ const facts=[
 ['Bossowie pinnacle lig','Dają 3 punkty Atlasu, wcześniej 6.'],
 ['Ritual','Usunięto cztery omeny: Chaotic Rarity, Quantity, Monsters i Effectiveness.'],
 ['Omeny Abyss','Działają tylko na szansę.'],
-['Delirium','Simulacrum Splinters wypadają od razu.']];
+['Delirium','Simulacrum Splinters wypadają od razu.'],
+['Akty 5 i 6','Pełna kampania ma sześć aktów. Akty 5 i 6 dodają razem 24 obszary i 18 nowych unikalnych bossów.'],
+['Alpha\'s Howl','Unikat daje teraz +60 do Spirit (było +100).']];
 $('#facts').innerHTML=facts.map(f=>'<dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd>').join('');
+
+
+/* import z Path of Building 2 */
+const idIdx=new Map((T.ids||[]).map((k,i)=>[k,i]));
+async function inflate(code){
+ let b=code.trim().replace(/\s+/g,'').replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';
+ const bin=atob(b),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
+ const ds=new DecompressionStream('deflate'),w=ds.writable.getWriter();w.write(u).catch(()=>{});w.close().catch(()=>{});
+ return new Response(ds.readable).text()}
+async function importPob(){
+ const msg=$('#pobMsg');const say=t=>{msg.textContent=t};
+ const code=$('#pob').value;if(!code.trim()){say('Wklej najpierw kod buildu.');return}
+ if(typeof DecompressionStream==='undefined'){say('Ta przeglądarka nie obsługuje importu. Użyj aktualnej wersji Chrome, Edge, Firefox lub Safari.');return}
+ let xml;try{xml=await inflate(code)}catch(e){say('Nie udało się odczytać kodu. Skopiuj go w całości z PoB2 (Import/Export, Generate).');return}
+ const doc=new DOMParser().parseFromString(xml,'text/xml');
+ const build=doc.querySelector('Build');if(!build||doc.querySelector('parsererror')){say('To nie wygląda na kod z Path of Building.');return}
+ const cn=(build.getAttribute('className')||'').toLowerCase();
+ const ci=CLS.findIndex(c=>c.name.toLowerCase()===cn);
+ if(ci<0||!art(CLS[ci].name)){say('Nie rozpoznaję klasy "'+(build.getAttribute('className')||'?')+'". Ten kod może być z PoB 1 (Path of Exile 1), a nie z PoB2.');return}
+ const specs=[...doc.querySelectorAll('Tree > Spec, Spec')];
+ const act=Math.max(1,+(doc.querySelector('Tree')&&doc.querySelector('Tree').getAttribute('activeSpec')||1));
+ const spec=specs[act-1]||specs[0];
+ if(!spec){say('W kodzie nie ma drzewka pasywnego.');return}
+ const ids=new Set();for(const a of spec.attributes){if(/nodes$/i.test(a.name)&&/^[\d,\s]*$/.test(a.value))a.value.split(',').map(x=>x.trim()).filter(Boolean).forEach(x=>ids.add(x))}
+ if(!ids.size){say('W kodzie nie ma wybranych węzłów drzewka.');return}
+ const an=(build.getAttribute('ascendClassName')||'').toLowerCase();
+ const ak=Object.keys(T.asc).find(k=>k.startsWith(CLS[ci].name)&&T.asc[k].toLowerCase()===an)||'';
+ const next=new Set();let unknown=0,other=0;
+ ids.forEach(k=>{const i=idIdx.get(k);if(i===undefined){unknown++;return}
+  const n=N[i];if(n[2]===3||n[2]===5)return;const a=ascOf(i);if(a&&a!==ak){other++;return}next.add(i)});
+ alloc=next;setClass(ci,true);asc=ak;fillAsc();
+ const ok=reachable();let cut=0;[...alloc].forEach(i=>{if(!ok.has(i)){alloc.delete(i);cut++}});
+ update();
+ const m=[...alloc].filter(i=>!ascOf(i)).length,a2=[...alloc].filter(i=>ascOf(i)).length;
+ say('Zaimportowano '+m+' węzłów drzewka i '+a2+' ascendancy ('+CLS[ci].name+(ak?', '+T.asc[ak]:'')+').'+(unknown?' Pominięto '+unknown+' węzłów, których nie ma w naszych danych (wersja drzewka 0.5.5).':'')+(cut?' Pominięto '+cut+' węzłów bez połączenia ze startem.':'')+(other?' Pominięto '+other+' z innej ascendancy.':''));
+}
+$('#pobGo').onclick=importPob;
 
 /* start */
 function restore(){const h=location.hash.slice(1);const m=h.match(/c=(\d+)&a=([^&]*)&n=([^#]*)/);
- if(m&&CLS[+m[1]]){cls=+m[1];selC.value=cls;fillAsc();asc=m[2];selA.value=asc;alloc=new Set(m[3].split('.').filter(Boolean).map(s=>parseInt(s,36)).filter(i=>i>=0&&i<N.length))}else{cls=1;selC.value=1;fillAsc()}}
+ if(m&&CLS[+m[1]]&&art(CLS[+m[1]].name)){cls=+m[1];selC.value=cls;fillAsc();asc=m[2];selA.value=asc;alloc=new Set(m[3].split('.').filter(Boolean).map(s=>parseInt(s,36)).filter(i=>i>=0&&i<N.length))}else{cls=1;selC.value=1;fillAsc()}}
 restore();who();resize();goHome();update();
 })();
 </script>

@@ -1,0 +1,2 @@
+Czcionki: Cinzel (naglowki) i Source Sans 3 (tekst), obie na licencji SIL Open Font License 1.1.
+Pliki z pakietow @fontsource (https://fontsource.org). Tekst licencji: https://openfontlicense.org
