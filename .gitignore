@@ -1,0 +1,8 @@
+# Game-derived files. They are generated locally by tools/build_assets.py
+# and are not published here (they contain Grinding Gear Games artwork and data).
+/img/
+/tree-data.js
+/gems-data.js
+/extract*/
+__pycache__/
+*.pyc
