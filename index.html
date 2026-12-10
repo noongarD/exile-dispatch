@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exile Dispatch – planer drzewka, wiki i buildy (makieta)</title>
+<meta name="description" content="Exile Dispatch: planer drzewka pasywnego, wiki umiejętności, poradniki i gotowe buildy. Nieoficjalny projekt fanowski, makieta.">
+<style>
+:root{
+  --coal:#12100e;--coal2:#1a1613;--coal3:#241e19;--seam:#3b2f22;
+  --bone:#e4d9bf;--dim:#a99c84;
+  --paper:#d6c7a1;--paper2:#c9b98f;--ink:#2a2017;--ink2:#5a4a35;
+  --gold:#b8913f;--gold2:#e2b755;--blood:#7a1f1a;--blood2:#b13a2c;--ember:#d9772b;--mod:#8e9be0;
+  --serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  --ui:"Segoe UI",system-ui,sans-serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .7 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--coal) var(--grain);color:var(--bone);font:17px/1.6 var(--serif)}
+a{color:var(--gold2)}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;line-height:1.12;margin:0}
+/* header */
+.top{position:sticky;top:0;z-index:30;background:#0e0c0bf2;border-bottom:1px solid var(--seam);box-shadow:0 1px 0 #000,0 2px 0 #2a2016}
+.bar{max-width:1240px;margin:0 auto;padding:10px 22px;display:flex;align-items:baseline;gap:28px;flex-wrap:wrap}
+.logo{font:700 22px/1 var(--serif);color:var(--bone);text-decoration:none;letter-spacing:.01em;border-bottom:2px solid var(--blood);padding-bottom:3px}
+.bar small{color:var(--dim);font:13px var(--ui)}
+nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
+nav a{font:15px var(--serif);font-style:italic;color:var(--bone);text-decoration:none;padding:4px 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:var(--gold)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid #000;background:radial-gradient(900px 500px at 78% 40%,#2b1626 0,transparent 70%),var(--coal)}
+.hero-in{max-width:1240px;margin:0 auto;padding:72px 22px 64px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px;align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,72px);max-width:13ch}
+.hero p.lead{font-size:19px;color:var(--dim);max-width:46ch;margin:20px 0 26px}
+.btn{display:inline-block;font:600 15px var(--ui);padding:11px 20px;border:1px solid var(--gold);background:linear-gradient(#c49b45,#9c7a30);color:#1b1306;text-decoration:none;cursor:pointer;border-radius:3px;box-shadow:inset 0 1px 0 #ffffff40,0 2px 0 #00000080}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:transparent;color:var(--bone);border-color:#6d5a37;box-shadow:none}
+.btn.small{padding:7px 12px;font-size:13px}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+.cd{margin-top:34px;padding-top:16px;border-top:1px solid var(--seam);max-width:420px}
+.cd b{display:block;font:400 44px/1 var(--serif);font-variant-numeric:tabular-nums;color:var(--gold2)}
+.cd span{font:14px var(--ui);color:var(--dim)}
+.portrait{position:relative;aspect-ratio:1;max-width:560px;justify-self:end;width:100%}
+.portrait img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.portrait figcaption{position:absolute;right:6%;bottom:4%;font:12px var(--ui);color:var(--dim)}
+/* sections */
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+section{scroll-margin-top:56px}
+.head{padding:60px 0 22px;max-width:70ch}
+.head h2{font-size:clamp(28px,3.6vw,40px)}
+.head p{margin:10px 0 0;color:var(--dim);font-size:17px}
+/* planner */
+#planer{background:linear-gradient(#0c0a09,#100d0b);border-bottom:1px solid #000}
+.pl{max-width:1500px;margin:0 auto;padding:0 22px 30px;display:grid;grid-template-columns:318px minmax(0,1fr);gap:16px}
+.side{background:var(--coal2) var(--grain);border:1px solid var(--seam);box-shadow:inset 0 0 0 3px #0e0c0b,inset 0 0 0 4px #2f2519;padding:20px 18px;display:flex;flex-direction:column;gap:14px;height:clamp(540px,80vh,880px);overflow:auto;font:14px/1.45 var(--ui)}
+.who{display:flex;gap:14px;align-items:center}
+.who .ph{width:76px;height:76px;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 0 3px #0e0c0b,0 0 0 4px #4b3b22;background:#0b0908 center/cover;flex:none}
+.who h3{font-size:24px}
+.who span{color:var(--dim);font-size:13px}
+.side label{display:block;margin:0 0 4px;color:var(--dim);font-size:13px}
+select,input[type=search]{width:100%;background:#0f0c0a;color:var(--bone);border:1px solid #4b3b22;border-radius:3px;padding:8px 10px;font:inherit}
+.pts{display:flex;gap:0;border:1px solid var(--seam)}
+.pts div{flex:1;text-align:center;padding:8px 4px;border-right:1px solid var(--seam)}
+.pts div:last-child{border:0}
+.pts b{display:block;font:700 24px/1.1 var(--serif);color:var(--gold2)}
+.pts span{font-size:12px;color:var(--dim)}
+.res{list-style:none;margin:6px 0 0;padding:0;max-height:180px;overflow:auto}
+.res button{width:100%;text-align:left;background:none;border:0;color:var(--bone);padding:5px 6px;cursor:pointer;font:inherit}
+.res button:hover{background:var(--coal3)}
+.res em{font-style:normal;color:var(--dim);font-size:12px;margin-left:4px}
+.sums{margin:0;padding-left:16px;color:var(--mod);max-height:200px;overflow:auto}
+.sums li::marker{color:#5a4a35}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.hint{margin:0;font-size:12.5px;color:var(--dim);border-top:1px solid var(--seam);padding-top:12px}
+.board{position:relative;background:#070605;border:1px solid #4b3b22;box-shadow:inset 0 0 0 3px #0e0c0b,inset 0 0 0 4px #2f2519,0 0 0 1px #000;height:clamp(540px,80vh,880px);overflow:hidden}
+canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+canvas.drag{cursor:grabbing}
+.tip{position:absolute;pointer-events:none;background:#0d0a08f5;border:1px solid var(--gold);padding:10px 12px 10px;width:290px;font:13px/1.45 var(--ui);display:none;z-index:5;box-shadow:0 6px 20px #000c}
+.tip h4{margin:0 0 2px;font:700 17px/1.2 var(--serif);color:var(--gold2)}
+.tip.ks h4{color:var(--blood2)}
+.tip .k{color:var(--dim);font-size:12px;margin-bottom:6px}
+.tip .m{color:var(--mod)}
+.tip .t{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.ctl{position:absolute;right:12px;top:12px;display:flex;gap:6px}
+.ctl button{background:#14100de0;color:var(--bone);border:1px solid #5b4a2a;padding:6px 11px;cursor:pointer;font:13px var(--ui)}
+.ctl button:hover{border-color:var(--gold2)}
+.ic{display:inline-block;flex:none;border-radius:50%;background-color:#0b0908;box-shadow:0 0 0 2px #6d5a37}
+.ic.n{box-shadow:0 0 0 2px var(--gold2)}.ic.k{box-shadow:0 0 0 2px var(--blood2),0 0 0 4px #3a1612}
+.ic.sq{border-radius:3px}
+.fine{max-width:1500px;margin:0 auto;padding:0 22px 40px;color:var(--dim);font:13.5px/1.5 var(--ui)}
+.fine p{margin:0;max-width:110ch;border-left:2px solid var(--blood);padding-left:12px}
+/* wiki */
+.wiki{max-width:1240px;margin:0 auto;padding:0 22px 70px}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--seam);margin-bottom:22px;flex-wrap:wrap}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;color:var(--dim);padding:10px 16px 8px;font:italic 17px var(--serif);cursor:pointer;margin-bottom:-1px}
+.tabs button[aria-selected=true]{color:var(--bone);border-bottom-color:var(--blood2)}
+.tabs button:hover{color:var(--bone)}
+.cl{display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px}
+.cl ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--seam)}
+.cl li button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--seam);color:var(--bone);padding:11px 8px;font:19px var(--serif);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.cl li button[aria-current=true]{background:var(--coal3);box-shadow:inset 3px 0 0 var(--blood2)}
+.cl li button:hover{background:var(--coal2)}
+.cl li small{font:12px var(--ui);color:var(--dim)}
+.clv{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:start}
+.clv .art{aspect-ratio:1;background:#0b0908;border:1px solid #4b3b22;box-shadow:inset 0 0 0 3px #0e0c0b,inset 0 0 0 4px #2f2519;display:grid;place-items:center;color:var(--dim);font:13px var(--ui);text-align:center;padding:20px}
+.clv .art img{width:100%;height:100%;object-fit:cover}
+.clv h3{font-size:34px;margin-bottom:12px}
+.attr{display:flex;gap:22px;margin:0 0 16px;font-family:var(--ui)}
+.attr div b{display:block;font:700 26px/1 var(--serif)}
+.attr div span{font-size:12px;color:var(--dim)}
+.attr .s b{color:#d4614a}.attr .d b{color:#7fbf6a}.attr .i b{color:#6c8fe0}
+.clv p{margin:0 0 10px;color:var(--dim)}
+.clv ul.as{margin:0;padding-left:18px}
+.tbl{width:100%;border-collapse:collapse;font:15px/1.45 var(--ui)}
+.tbl td,.tbl th{padding:9px 10px;border-bottom:1px solid var(--seam);text-align:left;vertical-align:middle}
+.tbl th{color:var(--dim);font-weight:400;font-size:13px}
+.tbl .nm{font:700 17px var(--serif);color:var(--gold2);white-space:nowrap}
+.tbl .nm.k{color:var(--blood2)}
+.tbl .mm{color:var(--mod)}
+.tbl td.i{width:56px}
+.q{width:100%;max-width:420px;margin-bottom:14px}
+.gm{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px}
+.gf{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.gf button{background:none;border:1px solid #4b3b22;color:var(--bone);padding:5px 12px;font:14px var(--ui);cursor:pointer;border-radius:3px}
+.gf button[aria-pressed=true]{background:var(--blood);border-color:var(--blood2)}
+.gf input{max-width:240px}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px}
+.gg button{padding:0;border:0;background:none;cursor:pointer;aspect-ratio:1;position:relative}
+.gg .ic{width:100%;height:100%;border-radius:4px}
+.gg button[aria-pressed=true] .ic,.gg button:hover .ic{box-shadow:0 0 0 2px var(--gold2)}
+.gd{border:1px solid #4b3b22;background:var(--coal2);padding:16px;align-self:start;position:sticky;top:70px;font:14px/1.5 var(--ui);min-height:200px}
+.gd h4{margin:10px 0 4px;font:700 22px/1.2 var(--serif)}
+.gd .k{color:var(--dim);font-size:13px;margin-bottom:8px}
+.soon{color:var(--dim);max-width:60ch}
+/* parchment page */
+.page{background:var(--paper) var(--grain);color:var(--ink);border-top:4px double #1b140d;border-bottom:4px double #1b140d;box-shadow:inset 0 14px 30px -14px #00000070,inset 0 -14px 30px -14px #00000070}
+.page .head p{color:var(--ink2)}
+.page a{color:var(--blood)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;padding-bottom:64px}
+.two h3{font-size:26px;margin-bottom:6px}
+.two .sub{color:var(--ink2);margin:0 0 14px;font-size:15px}
+.gl{list-style:none;margin:0;padding:0}
+.gl li{padding:12px 0;border-top:1px solid #8a7752}
+.gl li:last-child{border-bottom:1px solid #8a7752}
+.gl b{font-size:18px}
+.gl p{margin:2px 0 0;color:var(--ink2);font-size:15.5px}
+.gl .st{font:12.5px var(--ui);color:var(--blood);float:right;margin-left:12px}
+.fl{margin:0;padding:0}
+.fl dt{font-weight:700;margin-top:14px;font-size:17px}
+.fl dd{margin:2px 0 0;color:var(--ink2);font-size:15.5px}
+/* buildy */
+.bl{list-style:none;margin:0;padding:0;border-top:1px solid var(--seam)}
+.bl li{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--seam)}
+.bl .ph{width:72px;height:72px;border-radius:50%;background:#0b0908 center/cover;border:2px solid #6d5a37;display:grid;place-items:center;color:var(--dim);font:11px var(--ui);text-align:center}
+.bl h3{font-size:21px}
+.bl p{margin:2px 0 0;color:var(--dim);font-size:15px}
+.bl .st{font:13px var(--ui);color:var(--ember);text-align:right}
+/* news */
+.nw{padding:0 0 70px;max-width:70ch}
+.nw p{margin:0 0 16px}
+.nw h3{font-size:21px;margin-bottom:2px}
+footer{background:#0a0807;border-top:1px solid var(--seam);padding:34px 22px 44px;font:13px/1.6 var(--ui);color:var(--dim)}
+footer div{max-width:1240px;margin:0 auto}
+footer p{margin:0 0 8px;max-width:100ch}
+@media(max-width:960px){
+  .hero-in{grid-template-columns:1fr;padding-top:44px}.portrait{max-width:380px;justify-self:center;order:-1}
+  .pl{grid-template-columns:1fr}.side{height:auto;max-height:none}.board{height:560px}
+  .cl,.clv,.gm,.two{grid-template-columns:1fr}.gd{position:static}
+  nav{margin-left:0}
+  .bl li{grid-template-columns:72px 1fr}.bl .st{grid-column:2;text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="logo" href="#top">Exile Dispatch</a><small>makieta, nie finalna strona</small>
+  <nav aria-label="Główna nawigacja">
+    <a href="#planer">Planer drzewka</a><a href="#wiki">Wiki</a><a href="#poradniki">Poradniki</a><a href="#buildy">Gotowe buildy</a><a href="#newsy">Newsy</a>
+  </nav>
+</div></header>
+<main id="top">
+
+<div class="hero"><div class="hero-in">
+  <div>
+    <h1>Drzewko pasywne, które da się czytać.</h1>
+    <p class="lead">Planer z prawdziwymi ikonami, wiki umiejętności, poradniki i buildy. Dane prosto z plików gry, bez przepisywania z pamięci.</p>
+    <div class="btns"><a class="btn" href="#planer">Otwórz planer</a><a class="btn alt" href="#poradniki">Poradniki</a></div>
+    <div class="cd"><b id="cd">--</b><span>do premiery wersji 1.0, 11.12.2026 o 20:00 czasu polskiego</span></div>
+  </div>
+  <figure class="portrait" style="margin:0"><img src="img/class-witch.webp" alt="Ilustracja klasy Witch" width="560" height="560"><figcaption>Witch, grafika z gry</figcaption></figure>
+</div></div>
+
+<section id="planer">
+  <div class="wrap"><div class="head"><h2>Planer drzewka pasywnego</h2>
+  <p>Przeciągnij, żeby przesuwać, kółko myszy przybliża, klik wybiera ścieżkę od startu klasy. Węzły mają prawdziwe ikony z gry.</p></div></div>
+  <div class="pl">
+    <aside class="side" aria-label="Ustawienia planera">
+      <div class="who"><div class="ph" id="ph"></div><div><h3 id="wn">Klasa</h3><span id="wa"></span></div></div>
+      <div><label for="cls">Klasa</label><select id="cls"></select></div>
+      <div><label for="asc">Ascendancy</label><select id="asc"></select></div>
+      <div class="pts"><div><b id="pMain">0</b><span>drzewko</span></div><div><b id="pAsc">0</b><span>ascendancy</span></div><div><b id="pKs">0</b><span>keystone</span></div></div>
+      <div><label for="q">Szukaj węzła po nazwie lub efekcie</label><input id="q" type="search" placeholder="np. Spirit, crit, minion"><ul class="res" id="res"></ul></div>
+      <div><label>Suma efektów</label><ul class="sums" id="sums"><li>Brak wybranych węzłów</li></ul></div>
+      <div class="row"><button class="btn alt small" id="reset">Wyczyść</button><button class="btn small" id="share">Kopiuj link</button></div>
+      <p class="hint">Limit punktów z gry nie jest tu wpisany. Sprawdzimy go po premierze.</p>
+    </aside>
+    <div class="board">
+      <canvas id="cv" tabindex="0" aria-label="Drzewko pasywne. Strzałki przesuwają widok, plus i minus zmieniają zbliżenie." role="img"></canvas>
+      <div class="tip" id="tip"></div>
+      <div class="ctl"><button id="zin" aria-label="Przybliż">+</button><button id="zout" aria-label="Oddal">−</button><button id="fit">Cały widok</button><button id="home">Start klasy</button></div>
+    </div>
+  </div>
+  <div class="fine"><p>Układ i połączenia drzewka pochodzą z oficjalnego eksportu GGG (<span id="cnt"></span>, wersja 0.5.5). Ikony i nazwy z plików gry zainstalowanej lokalnie, wersja 1.0, więc część węzłów może się różnić od eksportu. Przed premierą odświeżymy dane.</p></div>
+</section>
+
+<section id="wiki">
+  <div class="wrap"><div class="head"><h2>Wiki</h2><p>Hasła budowane z tych samych plików co drzewko. Klasy, umiejętności, keystone’y i notable.</p></div></div>
+  <div class="wiki">
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-w="classes">Klasy</button>
+      <button role="tab" aria-selected="false" data-w="skills">Umiejętności</button>
+      <button role="tab" aria-selected="false" data-w="keystones">Keystone’y</button>
+      <button role="tab" aria-selected="false" data-w="notables">Notable</button>
+      <button role="tab" aria-selected="false" data-w="soon">Dalsze plany</button>
+    </div>
+    <div id="wikiBody"></div>
+  </div>
+</section>
+
+<div class="page">
+<section id="poradniki"><div class="wrap">
+  <div class="head"><h2>Poradniki i ciekawostki</h2><p>Plan treści zgodny z filmami na kanale. Pozycje bez filmu oznaczamy jako zaplanowane.</p></div>
+  <div class="two">
+    <div><h3>Poradniki</h3><p class="sub">Co pojawi się najpierw.</p><ul class="gl" id="guides"></ul></div>
+    <div><h3>Co się zmieniło w 1.0</h3><p class="sub">Z notatek patcha 1.0.0. Sprawdzamy w grze po premierze.</p><dl class="fl" id="facts"></dl>
+      <p class="sub" style="margin-top:22px" id="treefacts"></p></div>
+  </div>
+</div></section>
+</div>
+
+<section id="buildy"><div class="wrap">
+  <div class="head"><h2>Gotowe buildy</h2><p>Układ strony. Poniższe pozycje to dane zastępcze, nie rekomendacje.</p></div>
+  <ul class="bl" id="builds"></ul>
+  <p class="hint" style="margin:16px 0 70px;color:var(--dim);font:14px/1.5 var(--ui);max-width:80ch">Docelowo każdy build ma opis, kod do Path of Building 2, zapisane drzewko z tego planera, sprzęt na kolejne etapy gry i film. Kody wklejamy tylko z własnych testów w grze.</p>
+</div></section>
+
+<section id="newsy"><div class="wrap">
+  <div class="head"><h2>Newsy</h2></div>
+  <div class="nw">
+    <h3>Patch 1.0.0</h3><p>Pełna lista zmian jest w oficjalnych notatkach. Nasze podsumowanie pojawi się tutaj po premierze. <a href="https://pathofexile2.com/community/post/683" rel="noopener">Oficjalne notatki</a></p>
+    <h3>Zapisy na powiadomienia</h3><p>Miejsce na zapis e-mail albo link do kanału. Do decyzji.</p>
+    <h3>Kanały</h3><p>Linki do YouTube, TikToka, Instagrama, Facebooka i X pojawią się po ustaleniu docelowych kont.</p>
+  </div>
+</div></section>
+</main>
+<footer><div>
+  <p>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</p>
+  <p>Exile Dispatch to nieoficjalny projekt fanowski. Path of Exile jest znakiem towarowym Grinding Gear Games. Ikony i ilustracje w tej makiecie pochodzą z plików gry i należą do Grinding Gear Games. Użycie ich na stronie publicznej wymaga osobnej decyzji właściciela projektu. Układ drzewka: oficjalny eksport GGG.</p>
+</div></footer>
+
+<script src="tree-data.js"></script>
+<script src="gems-data.js"></script>
+<script>
+(function(){
+'use strict';
+const T=window.TREE,N=T.nodes,CLS=T.classes,G=window.GEMS;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ART=new Set(['witch','ranger','warrior','sorceress','huntress','mercenary','monk','druid']);
+const art=n=>ART.has(n.toLowerCase())?'img/class-'+n.toLowerCase()+'.webp':'';
+/* icons as css sprites */
+const pic=(ic,sz,cls)=>ic<0?'':'<span class="ic '+(cls||'')+'" style="width:'+sz+'px;height:'+sz+'px;background:url(img/passives.webp) -'+(ic%T.iconCols)*sz+'px -'+Math.floor(ic/T.iconCols)*sz+'px/'+(T.iconCols*sz)+'px auto"></span>';
+const gic=(ic,sz,cls)=>'<span class="ic '+(cls||'')+'" style="width:'+sz+'px;height:'+sz+'px;background:url(img/gems.webp) -'+(ic%G.cols)*sz+'px -'+Math.floor(ic/G.cols)*sz+'px/'+(G.cols*sz)+'px auto"></span>';
+
+/* countdown */
+const launch=Date.UTC(2026,11,11,19,0,0);
+function tick(){let d=launch-Date.now();const el=$('#cd');if(d<=0){el.textContent='Już po premierze';return}
+ const D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4),S=Math.floor(d%6e4/1e3);
+ el.textContent=D+' d '+String(H).padStart(2,'0')+':'+String(M).padStart(2,'0')+':'+String(S).padStart(2,'0')}
+tick();setInterval(tick,1000);
+
+/* graph */
+const adj=N.map(()=>[]);
+const skip=i=>N[i][2]===3;
+T.edges.forEach(([a,b])=>{if(skip(a)||skip(b))return;adj[a].push(b);adj[b].push(a)});
+const ascOf=i=>N[i][5];
+const startFor=ci=>{for(let i=0;i<N.length;i++){const s=N[i][6];if(Array.isArray(s)&&s.includes(ci))return i}return -1};
+const ascStart={};N.forEach((n,i)=>{if(n[2]===5&&n[5])ascStart[n[5]]=i});
+const classAsc=cn=>Object.keys(T.asc).filter(k=>k.startsWith(cn)).sort();
+const ascLabel=k=>T.asc[k]||('Ascendancy '+k.replace(/\D/g,'')+' (bez nazwy w danych)');
+let cls=0,asc='',alloc=new Set();
+const nNot=N.filter(n=>n[2]===1&&!n[5]).length,nKs=N.filter(n=>n[2]===2).length,nJw=N.filter(n=>n[2]===4).length;
+const nAll=N.filter(n=>n[2]!==3).length;
+$('#cnt').textContent=nAll+' węzłów, '+CLS.length+' klas';
+$('#treefacts').textContent='W danych drzewka: '+nAll+' węzłów, w tym '+nNot+' notable, '+nKs+' keystone’ów i '+nJw+' gniazd na klejnoty.';
+
+const selC=$('#cls'),selA=$('#asc');
+CLS.forEach((c,i)=>selC.add(new Option(c.name,i)));
+function fillAsc(){selA.innerHTML='';selA.add(new Option('Brak',''));classAsc(CLS[cls].name).forEach(k=>selA.add(new Option(ascLabel(k),k)));selA.value=asc}
+function who(){const c=CLS[cls];$('#wn').textContent=c.name;$('#wa').textContent='Siła '+c.str+', zręczność '+c.dex+', inteligencja '+c.int;
+ const a=art(c.name);$('#ph').style.backgroundImage=a?'url('+a+')':'none'}
+
+/* canvas */
+const cv=$('#cv'),ctx=cv.getContext('2d'),tip=$('#tip');
+const atlas=new Image();let atlasOk=false;atlas.onload=()=>{atlasOk=true;draw()};atlas.src='img/passives.webp';
+let W=0,H=0,dpr=1;const view={x:0,y:0,s:0.3};
+function resize(){const r=cv.parentElement.getBoundingClientRect();dpr=window.devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;draw()}
+const sx=x=>(x-view.x)*view.s+W/2,sy=y=>(y-view.y)*view.s+H/2;
+const wx=x=>(x-W/2)/view.s+view.x,wy=y=>(y-H/2)/view.s+view.y;
+let hover=-1,found=new Set();
+const visible=i=>{const a=ascOf(i);return !a||a===asc};
+const RING={0:'#6d5a37',1:'#c9a04a',2:'#b13a2c',4:'#4a8fb0',5:'#d8c9a3'};
+function rad(i){const t=N[i][2];return t===2?70:t===1?48:t===4?44:t===5?56:28}
+function draw(){
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+ const x0=wx(-60),x1=wx(W+60),y0=wy(-60),y1=wy(H+60);
+ for(const pass of [0,1]){
+  ctx.beginPath();
+  for(const [a,b] of T.edges){
+   if(skip(a)||skip(b))continue;
+   const A=N[a],B=N[b];
+   if((A[5]&&A[5]!==asc)||(B[5]&&B[5]!==asc))continue;
+   const isAl=alloc.has(a)&&alloc.has(b);
+   if((pass===1)!==isAl)continue;
+   if((A[0]<x0&&B[0]<x0)||(A[0]>x1&&B[0]>x1)||(A[1]<y0&&B[1]<y0)||(A[1]>y1&&B[1]>y1))continue;
+   ctx.moveTo(sx(A[0]),sy(A[1]));ctx.lineTo(sx(B[0]),sy(B[1]));
+  }
+  ctx.strokeStyle=pass?'#e2b755':'#3d3123';ctx.lineWidth=pass?Math.max(1.8,view.s*20):Math.max(.8,view.s*11);
+  if(pass){ctx.shadowColor='#e2b75590';ctx.shadowBlur=6}else ctx.shadowBlur=0;
+  ctx.stroke();ctx.shadowBlur=0;
+ }
+ for(let i=0;i<N.length;i++){
+  const n=N[i];if(n[2]===3||!visible(i))continue;
+  if(n[0]<x0||n[0]>x1||n[1]<y0||n[1]>y1)continue;
+  node(i,n,sx(n[0]),sy(n[1]));
+ }
+ if(hover>=0){const n=N[hover],r=Math.max(5,rad(hover)*view.s*1.25)+5;ctx.beginPath();ctx.arc(sx(n[0]),sy(n[1]),r,0,6.2832);ctx.lineWidth=2;ctx.strokeStyle='#fff';ctx.stroke()}
+}
+function node(i,n,x,y){
+ const on=alloc.has(i),t=n[2],asx=!!n[5];
+ const r=Math.max(2.2,rad(i)*view.s*1.25);
+ let ring=asx?(t===1?'#e08a4a':'#a3633a'):RING[t];
+ if(r<7){ // daleko: kropki
+  ctx.beginPath();ctx.arc(x,y,r,0,6.2832);
+  ctx.fillStyle=on?'#ffd36b':(t===2?'#b13a2c':t===1?'#c9a04a':t===4?'#4a8fb0':asx?'#7a4a2c':'#5d513c');ctx.fill();
+  if(found.has(i)){ctx.lineWidth=2;ctx.strokeStyle='#4fe0ff';ctx.stroke()}
+  return}
+ ctx.save();
+ ctx.beginPath();ctx.arc(x,y,r,0,6.2832);ctx.fillStyle=(t===4&&n[7]<0)?'#122a38':'#0b0908';ctx.fill();
+ if(n[7]>=0&&atlasOk){
+  ctx.save();ctx.beginPath();ctx.arc(x,y,r*.88,0,6.2832);ctx.clip();
+  const c=T.iconCols,s=T.iconSize,k=n[7];
+  ctx.drawImage(atlas,(k%c)*s,Math.floor(k/c)*s,s,s,x-r,y-r,2*r,2*r);
+  if(!on){ctx.fillStyle='rgba(9,7,5,.58)';ctx.fillRect(x-r,y-r,2*r,2*r)}
+  ctx.restore()}
+ const lw=Math.max(1.4,r*(t===2?.16:.12));
+ if(on){ctx.shadowColor='#f0c860';ctx.shadowBlur=Math.min(14,r*.8);ring='#f0c860'}
+ ctx.beginPath();ctx.arc(x,y,r,0,6.2832);ctx.lineWidth=lw;ctx.strokeStyle=ring;ctx.stroke();
+ ctx.shadowBlur=0;
+ if(t===2||t===1){ctx.beginPath();ctx.arc(x,y,r+lw*1.4,0,6.2832);ctx.lineWidth=Math.max(1,lw*.45);ctx.strokeStyle=on?'#f0c860':(t===2?'#5a1c15':'#6b5527');ctx.stroke()}
+ if(found.has(i)){ctx.beginPath();ctx.arc(x,y,r+lw*3,0,6.2832);ctx.lineWidth=2;ctx.strokeStyle='#4fe0ff';ctx.stroke()}
+ ctx.restore();
+}
+function hit(mx,my){let best=-1,bd=1e9;const x=wx(mx),y=wy(my);
+ for(let i=0;i<N.length;i++){const n=N[i];if(n[2]===3||!visible(i))continue;
+  const dx=n[0]-x,dy=n[1]-y,d=dx*dx+dy*dy,r=Math.max(rad(i)+10,9/view.s);
+  if(d<r*r&&d<bd){bd=d;best=i}}
+ return best}
+/* pathing */
+function reachable(){const start=startFor(cls);const seen=new Set();const roots=[];if(start>=0)roots.push(start);if(asc&&ascStart[asc]!==undefined)roots.push(ascStart[asc]);
+ const q=[];roots.forEach(r=>{seen.add(r);q.push(r)});
+ while(q.length){const c=q.pop();for(const nx of adj[c]){if(seen.has(nx)||!alloc.has(nx))continue;seen.add(nx);q.push(nx)}}
+ return seen}
+function toggle(i){
+ const start=startFor(cls),a=ascOf(i);
+ if(i===start||(a&&i===ascStart[a]))return;
+ if(a&&a!==asc)return;
+ if(alloc.has(i)){alloc.delete(i);const ok=reachable();[...alloc].forEach(k=>{if(!ok.has(k))alloc.delete(k)})}
+ else{
+  const have=new Set(alloc);if(a){if(ascStart[a]!==undefined)have.add(ascStart[a])}else if(start>=0)have.add(start);
+  const prev=new Map();const q=[...have];q.forEach(h=>prev.set(h,-1));let hitN=-1;
+  while(q.length&&hitN<0){const c=q.shift();for(const nx of adj[c]){if(prev.has(nx))continue;if(ascOf(nx)!==a)continue;if(N[nx][2]===5&&nx!==i)continue;prev.set(nx,c);if(nx===i){hitN=nx;break}q.push(nx)}}
+  if(hitN<0)return;let c=i;while(c!==-1&&!have.has(c)){alloc.add(c);c=prev.get(c)}
+ }
+ update()}
+function update(){
+ const m=[...alloc].filter(i=>!ascOf(i)&&N[i][2]!==5),as=[...alloc].filter(i=>ascOf(i)&&N[i][2]!==5);
+ $('#pMain').textContent=m.length;$('#pAsc').textContent=as.length;$('#pKs').textContent=[...alloc].filter(i=>N[i][2]===2).length;
+ const sums=new Map();[...alloc].forEach(i=>N[i][4].forEach(s=>{const k=s.replace(/\d+(\.\d+)?/g,'#');const v=(s.match(/\d+(\.\d+)?/g)||[]).map(Number);const e=sums.get(k)||{v:v.map(()=>0),c:0};e.c++;v.forEach((x,j)=>e.v[j]=(e.v[j]||0)+x);sums.set(k,e)}));
+ const ul=$('#sums');ul.innerHTML='';if(!sums.size){ul.innerHTML='<li>Brak wybranych węzłów</li>'}
+ else [...sums.entries()].sort((a,b)=>b[1].c-a[1].c).forEach(([k,e])=>{let j=0;const t=k.replace(/#/g,()=>{const v=e.v[j++];return Math.round(v*100)/100});const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});
+ history.replaceState(null,'','#c='+cls+'&a='+asc+'&n='+[...alloc].map(i=>i.toString(36)).join('.'));
+ draw()}
+function setClass(c,keep){cls=c;selC.value=c;asc='';if(!keep)alloc=new Set();fillAsc();who();update();goHome()}
+function goHome(){const s=startFor(cls);if(s>=0){view.x=N[s][0];view.y=N[s][1];view.s=0.3}draw()}
+function fit(){const b=T.bounds;view.x=0;view.y=0;view.s=Math.min(W/(b[2]-b[0]),H/(b[3]-b[1]))*0.9;draw()}
+selC.onchange=()=>setClass(+selC.value);
+selA.onchange=()=>{asc=selA.value;[...alloc].forEach(i=>{if(ascOf(i))alloc.delete(i)});update();if(asc&&ascStart[asc]!==undefined){const i=ascStart[asc];view.x=N[i][0];view.y=N[i][1];view.s=0.22;draw()}};
+$('#reset').onclick=()=>{alloc=new Set();update()};
+$('#fit').onclick=fit;$('#home').onclick=goHome;
+const zoomBy=f=>{view.s=Math.min(1.2,Math.max(0.008,view.s*f));draw()};
+$('#zin').onclick=()=>zoomBy(1.4);$('#zout').onclick=()=>zoomBy(1/1.4);
+$('#share').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(location.href);$('#share').textContent='Skopiowano';setTimeout(()=>$('#share').textContent='Kopiuj link',1500)};
+/* pointer: drag, pinch, klik */
+const ptrs=new Map();let drag=null,moved=0,pinch=null;
+const pd=()=>{const p=[...ptrs.values()];return Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)};
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(ptrs.size===2){pinch={d:pd(),s:view.s};drag=null}else{drag={x:e.clientX,y:e.clientY,vx:view.x,vy:view.y};moved=0}cv.classList.add('drag')});
+cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+ if(ptrs.has(e.pointerId))ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pinch&&ptrs.size===2){view.s=Math.min(1.2,Math.max(0.008,pinch.s*pd()/pinch.d));draw();return}
+ if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));view.x=drag.vx-dx/view.s;view.y=drag.vy-dy/view.s;draw();tip.style.display='none';return}
+ const h=hit(mx,my);if(h!==hover){hover=h;draw()}
+ if(h>=0){const n=N[h];const kind=n[2]===2?'Keystone':n[2]===1?'Notable':n[2]===4?'Gniazdo na klejnot':n[2]===5?'Start':'Węzeł';
+  tip.className='tip'+(n[2]===2?' ks':'');
+  tip.innerHTML='<div class="t">'+pic(n[7],40,n[2]===2?'k':n[2]===1?'n':'')+'<div><h4>'+esc(n[3]||'(bez nazwy)')+'</h4><div class="k" style="margin:0">'+kind+(n[5]?', '+esc(ascLabel(n[5])):'')+'</div></div></div>'+(n[4].length?n[4].map(s=>'<div class="m">'+esc(s)+'</div>').join(''):'<div class="k">Bez efektu</div>');
+  tip.style.display='block';tip.style.left=Math.min(mx+16,W-300)+'px';tip.style.top=Math.min(my+16,H-tip.offsetHeight-8)+'px'}else tip.style.display='none'});
+const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(!ptrs.size)cv.classList.remove('drag')};
+cv.addEventListener('pointerup',e=>{if(drag&&moved<5&&!pinch){const r=cv.getBoundingClientRect();const h=hit(e.clientX-r.left,e.clientY-r.top);if(h>=0)toggle(h)}drag=null;up(e)});
+cv.addEventListener('pointercancel',e=>{drag=null;up(e)});
+cv.addEventListener('pointerleave',()=>{tip.style.display='none';hover=-1;draw()});
+cv.addEventListener('wheel',e=>{e.preventDefault();const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;const bx=wx(mx),by=wy(my);view.s=Math.min(1.2,Math.max(0.008,view.s*(e.deltaY<0?1.15:1/1.15)));view.x=bx-(mx-W/2)/view.s;view.y=by-(my-H/2)/view.s;draw()},{passive:false});
+cv.addEventListener('keydown',e=>{const st=120/view.s;
+ if(e.key==='ArrowLeft')view.x-=st;else if(e.key==='ArrowRight')view.x+=st;else if(e.key==='ArrowUp')view.y-=st;else if(e.key==='ArrowDown')view.y+=st;
+ else if(e.key==='+'||e.key==='=')view.s=Math.min(1.2,view.s*1.2);else if(e.key==='-')view.s=Math.max(0.008,view.s/1.2);else return;
+ e.preventDefault();draw()});
+/* search */
+$('#q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();found=new Set();const ul=$('#res');ul.innerHTML='';
+ if(q.length<2){draw();return}
+ const list=[];for(let i=0;i<N.length;i++){const n=N[i];if(n[2]===3)continue;if(n[3].toLowerCase().includes(q)||n[4].some(s=>s.toLowerCase().includes(q))){list.push(i);found.add(i)}}
+ list.slice(0,25).forEach(i=>{const li=document.createElement('li'),b=document.createElement('button');b.innerHTML=esc(N[i][3]||'(bez nazwy)')+'<em>'+(N[i][5]?esc(ascLabel(N[i][5])):N[i][2]===2?'keystone':N[i][2]===1?'notable':'węzeł')+'</em>';
+  b.onclick=()=>{const a=N[i][5];if(a&&a!==asc){const c=CLS.findIndex(c=>a.startsWith(c.name));if(c>=0&&c!==cls)setClass(c);asc=a;fillAsc()}view.x=N[i][0];view.y=N[i][1];view.s=0.3;draw()};li.appendChild(b);ul.appendChild(li)});
+ if(list.length>25){const li=document.createElement('li');li.innerHTML='<em>…i '+(list.length-25)+' więcej, podświetlone na drzewku</em>';ul.appendChild(li)}
+ draw()});
+window.addEventListener('resize',resize);
+
+/* wiki */
+const keystones=N.map((n,i)=>i).filter(i=>N[i][2]===2);
+const notables=N.map((n,i)=>i).filter(i=>N[i][2]===1&&!N[i][5]);
+let wc=0,gcol=0,gsel=-1,gq='';
+const GC={1:['Siła','#d4614a'],2:['Zręczność','#7fbf6a'],3:['Inteligencja','#6c8fe0']};
+function wiki(w){const b=$('#wikiBody');
+ if(w==='classes'){
+  b.innerHTML='<div class="cl"><ul id="cll">'+CLS.map((c,i)=>'<li><button data-i="'+i+'" aria-current="'+(i===wc)+'">'+esc(c.name)+'<small>'+(art(c.name)?'z ilustracją':'')+'</small></button></li>').join('')+'</ul><div class="clv" id="clv"></div></div>';
+  const show=()=>{const c=CLS[wc],a=art(c.name);
+   $('#clv').innerHTML='<div class="art">'+(a?'<img src="'+a+'" alt="Ilustracja klasy '+esc(c.name)+'">':'Ilustracji tej klasy nie ma jeszcze w plikach gry.')+'</div><div><h3>'+esc(c.name)+'</h3><div class="attr"><div class="s"><b>'+c.str+'</b><span>siła</span></div><div class="d"><b>'+c.dex+'</b><span>zręczność</span></div><div class="i"><b>'+c.int+'</b><span>inteligencja</span></div></div><p>Ascendancy w danych:</p><ul class="as">'+classAsc(c.name).map(k=>'<li>'+esc(T.asc[k]||'bez nazwy w eksporcie')+'</li>').join('')+'</ul><p style="margin-top:14px"><a href="#planer" id="gop">Otwórz w planerze</a></p></div>';
+   $('#gop').onclick=()=>{setClass(wc)};
+   document.querySelectorAll('#cll button').forEach(x=>x.setAttribute('aria-current',+x.dataset.i===wc))};
+  document.querySelectorAll('#cll button').forEach(x=>x.onclick=()=>{wc=+x.dataset.i;show()});show()}
+ else if(w==='skills'){
+  b.innerHTML='<div class="gm"><div><div class="gf" id="gf"></div><div class="gg" id="gg"></div></div><aside class="gd" id="gd"><span class="soon">Wybierz ikonę, żeby zobaczyć opis.</span></aside></div>';
+  const draws=()=>{
+   $('#gf').innerHTML=[[0,'Wszystkie']].concat([1,2,3].map(k=>[k,GC[k][0]])).map(([k,t])=>'<button data-k="'+k+'" aria-pressed="'+(gcol===k)+'">'+t+'</button>').join('')+'<input class="q" id="gqi" type="search" placeholder="Szukaj umiejętności" aria-label="Szukaj umiejętności" value="'+esc(gq)+'" style="margin:0">';
+   const list=G.gems.filter(g=>(!gcol||g.c===gcol)&&(!gq||g.n.toLowerCase().includes(gq)));
+   $('#gg').innerHTML=list.map(g=>'<button data-i="'+g.i+'" title="'+esc(g.n)+'" aria-label="'+esc(g.n)+'" aria-pressed="'+(g.i===gsel)+'">'+gic(g.i,52,'')+'</button>').join('')||'<span class="soon">Nic nie znaleziono.</span>';
+   $('#gf').querySelectorAll('button').forEach(x=>x.onclick=()=>{gcol=+x.dataset.k;draws()});
+   const qi=$('#gqi');qi.oninput=()=>{gq=qi.value.trim().toLowerCase();const p=qi.selectionStart;draws();const n=$('#gqi');n.focus();n.setSelectionRange(p,p)};
+   $('#gg').querySelectorAll('button').forEach(x=>x.onclick=()=>{gsel=+x.dataset.i;const g=G.gems.find(y=>y.i===gsel);
+    $('#gd').innerHTML=gic(g.i,64,'sq')+'<h4 style="color:'+(GC[g.c]?GC[g.c][1]:'var(--bone)')+'">'+esc(g.n)+'</h4><div class="k">'+(GC[g.c]?GC[g.c][0]:'')+', wymagany poziom '+g.l+'</div><div>'+esc(g.d||'Brak opisu w danych.')+'</div>';
+    $('#gg').querySelectorAll('button').forEach(y=>y.setAttribute('aria-pressed',+y.dataset.i===gsel))})};
+  draws()}
+ else if(w==='keystones'){b.innerHTML='<table class="tbl"><thead><tr><th></th><th>Keystone</th><th>Efekt</th></tr></thead><tbody>'+keystones.map(i=>'<tr><td class="i">'+pic(N[i][7],44,'k')+'</td><td class="nm k">'+esc(N[i][3])+'</td><td class="mm">'+N[i][4].map(esc).join('<br>')+'</td></tr>').join('')+'</tbody></table>'}
+ else if(w==='notables'){b.innerHTML='<input class="q" id="nq" type="search" placeholder="Szukaj notable, np. Spirit, Ward, crit" aria-label="Szukaj notable"><div id="nres"></div>';
+  const run=()=>{const q=$('#nq').value.trim().toLowerCase();const l=notables.filter(i=>!q||N[i][3].toLowerCase().includes(q)||N[i][4].some(s=>s.toLowerCase().includes(q))).slice(0,60);$('#nres').innerHTML='<table class="tbl"><thead><tr><th></th><th>Notable</th><th>Efekt</th></tr></thead><tbody>'+l.map(i=>'<tr><td class="i">'+pic(N[i][7],44,'n')+'</td><td class="nm">'+esc(N[i][3])+'</td><td class="mm">'+N[i][4].map(esc).join('<br>')+'</td></tr>').join('')+'</tbody></table><p class="soon" style="margin-top:12px">Pokazano do 60 z '+notables.length+' notable (bez ascendancy).</p>'};
+  $('#nq').addEventListener('input',run);run()}
+ else{b.innerHTML='<p class="soon">Dalej w planach: gemy wsparcia, przedmioty bazowe, waluty i crafting, mechaniki endgame, słownik pojęć. Dane do pobrania z plików gry, kolejność ustalimy po premierze.</p>'}
+}
+document.querySelectorAll('.tabs [data-w]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs [data-w]').forEach(x=>x.setAttribute('aria-selected',x===b));wiki(b.dataset.w)}));
+wiki('classes');
+
+/* poradniki */
+const guides=[
+['Pierwsze kroki na 1.0','Kreator postaci, ustawienia, pierwsze godziny.'],
+['Spirit po zmianach','Jak działa Spirit i buffy po przebudowie. Wymaga testu w grze.'],
+['Filtr lootu po 1.0','Co ukrywać, co podświetlać, jak zacząć.'],
+['Waluty i crafting','Od podstaw do pierwszego craftu, w czterech częściach.'],
+['Handel krok po kroku','Jak kupować i sprzedawać bez przepłacania.'],
+['Kampania, akty 5 i 6','Trzy wskazówki, jak nie utknąć.']];
+$('#guides').innerHTML=guides.map(g=>'<li><span class="st">w planie</span><b>'+esc(g[0])+'</b><p>'+esc(g[1])+'</p></li>').join('');
+const facts=[
+['Rattlecage the Earthbreaker','Pierwsze zabicie tego bossa daje Uncut Spirit Gem.'],
+['Dual wield','Szybkość ataku przy dwóch broniach liczona jest ze średniej z obu.'],
+['Jakość przedmiotów','Limit jakości to 50%, wcześniej 40%.'],
+['Sunder','100% bazowej szybkości ataku (było 40%) i 0,7 s dodatkowego czasu ataku.'],
+['Bossowie pinnacle lig','Dają 3 punkty Atlasu, wcześniej 6.'],
+['Ritual','Usunięto cztery omeny: Chaotic Rarity, Quantity, Monsters i Effectiveness.'],
+['Omeny Abyss','Działają tylko na szansę.'],
+['Delirium','Simulacrum Splinters wypadają od razu.']];
+$('#facts').innerHTML=facts.map(f=>'<dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd>').join('');
+
+/* buildy */
+const builds=[['Sorceress','Stormweaver'],['Witch','Infernalist'],['Ranger','Deadeye'],['Warrior','Titan'],['Huntress','Amazon'],['Mercenary','Witchhunter'],['Monk','Martial Artist'],['Druid','Shaman']];
+$('#builds').innerHTML=builds.map(b=>{const a=art(b[0]);return '<li><div class="ph" style="'+(a?'background-image:url('+a+')':'')+'">'+(a?'':'brak ilustracji')+'</div><div><h3>'+esc(b[1])+', '+esc(b[0])+'</h3><p>Tu będzie opis stylu gry, mocne i słabe strony oraz film.</p></div><div class="st">dane zastępcze</div></li>'}).join('');
+
+/* start */
+function restore(){const h=location.hash.slice(1);const m=h.match(/c=(\d+)&a=([^&]*)&n=([^#]*)/);
+ if(m&&CLS[+m[1]]){cls=+m[1];selC.value=cls;fillAsc();asc=m[2];selA.value=asc;alloc=new Set(m[3].split('.').filter(Boolean).map(s=>parseInt(s,36)).filter(i=>i>=0&&i<N.length))}else{cls=1;selC.value=1;fillAsc()}}
+restore();who();resize();goHome();update();
+})();
+</script>
+</body>
+</html>
