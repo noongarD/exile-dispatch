@@ -84,7 +84,9 @@ select,input[type=search]{width:100%;background:#0f0c0a;color:var(--bone);border
 .pts b{display:block;font:700 24px/1.1 var(--serif);color:var(--gold2)}
 .pts span{font-size:12px;color:var(--dim)}
 .res{list-style:none;margin:6px 0 0;padding:0;max-height:180px;overflow:auto}
-.res button{width:100%;text-align:left;background:none;border:0;color:var(--bone);padding:5px 6px;cursor:pointer;font:inherit}
+.res li{display:flex;align-items:center;gap:6px}
+.res button{flex:1;min-width:0;text-align:left;background:none;border:0;color:var(--bone);padding:5px 6px;cursor:pointer;font:inherit}
+.res a{padding:5px 6px;font-size:13px}
 .res button:hover{background:var(--coal3)}
 .res em{font-style:normal;color:var(--dim);font-size:12px;margin-left:4px}
 .sums{margin:0;padding-left:16px;color:var(--mod);max-height:200px;overflow:auto}
@@ -133,8 +135,13 @@ canvas.drag{cursor:grabbing}
 .tbl{width:100%;border-collapse:collapse;font:15px/1.45 var(--ui)}
 .tbl td,.tbl th{padding:9px 10px;border-bottom:1px solid var(--seam);text-align:left;vertical-align:middle}
 .tbl th{color:var(--dim);font-weight:400;font-size:13px}
-.tbl .nm{font:700 17px var(--serif);color:var(--gold2);white-space:nowrap}
-.tbl .nm.k{color:var(--blood2)}
+.tbl .nm{font:700 17px var(--serif);overflow-wrap:anywhere}
+.tbl .nm a{display:block}
+.tbl .nm small{display:block}
+.tbl .mm{overflow-wrap:anywhere;white-space:pre-line}
+.wiki-pages{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.wiki-pages button{padding:6px 12px;color:var(--bone);background:var(--coal2);border:1px solid #6d5a37;border-radius:4px;font:inherit}
+.wiki-pages button:disabled{opacity:.55}
 .tbl .mm{color:var(--mod)}
 .tbl td.i{width:56px}
 .q{width:100%;max-width:420px;margin-bottom:14px}
@@ -209,7 +216,8 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 .imp textarea{width:100%;min-height:84px;margin:10px 0 8px;background:#0b0908;color:var(--bone);border:1px solid var(--seam);border-radius:4px;padding:8px;font:13px/1.4 ui-monospace,Consolas,monospace;resize:vertical}
 .imp p{margin:6px 0 0;font:13px/1.5 var(--ui);color:var(--dim)}
 .imp .msg{color:var(--bone)}
-.gu details{border:1px solid var(--seam);border-radius:6px;margin:0 0 10px;background:#15110e}
+.gu details{border:1px solid var(--seam);border-radius:6px;margin:0 0 10px;background:#15110e;color:var(--bone)}
+.gu details a{color:var(--gold2)}
 .gu summary{cursor:pointer;padding:12px 16px;font:600 19px var(--serif);list-style-position:inside}
 .gu .gb{padding:0 18px 14px;font-size:17px}
 .gu .gb p{margin:0 0 10px}
@@ -221,7 +229,7 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* v3 */
 .shorts{padding:56px 0 8px}
-.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:6px}
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:14px;margin-top:6px}
 .sc{position:relative;display:block;aspect-ratio:9/16;border:1px solid var(--seam);border-radius:6px;overflow:hidden;background:#0b0908;color:var(--bone);text-decoration:none}
 .sc img{width:100%;height:100%;object-fit:cover;filter:saturate(.8) sepia(.25) brightness(.8)}
 .sc:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,9,8,0) 40%,rgba(11,9,8,.94));box-shadow:inset 0 0 0 3px #0e0c0b,inset 0 0 0 4px #2f2519}
@@ -266,6 +274,7 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
       <div><label for="asc">Ascendancy</label><select id="asc"></select></div>
       <div class="pts"><div><b id="pMain">0</b><span>drzewko</span></div><div><b id="pAsc">0</b><span>ascendancy</span></div><div><b id="pKs">0</b><span>keystone</span></div></div>
       <div><label for="q">Szukaj węzła po nazwie lub efekcie</label><input id="q" type="search" placeholder="np. Spirit, crit, minion"><ul class="res" id="res"></ul></div>
+      <a id="inspected-node" hidden></a>
       <div><label>Suma efektów</label><ul class="sums" id="sums"><li>Brak wybranych węzłów</li></ul></div>
       <div class="row"><button class="btn alt small" id="reset">Wyczyść</button><button class="btn small" id="share">Kopiuj link</button></div>
       <details class="imp"><summary>Import z Path of Building 2</summary>
@@ -285,21 +294,22 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 </section>
 
 <section id="wiki">
-  <div class="wrap"><div class="head"><h2>Wiki</h2><p>Hasła budowane z tych samych plików co drzewko. Klasy, keystone’y i notable. Umiejętności dodamy, gdy dane będą sprawdzone.</p></div></div>
+  <div class="wrap"><div class="head"><h2>Wiki</h2><p>Kliknij nazwę pasywu, aby otworzyć jego kartę z efektami, warunkami odblokowania i połączeniami.</p></div></div>
   <div class="wiki">
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-w="classes">Klasy</button>
       <button role="tab" aria-selected="false" data-w="keystones">Keystone’y</button>
       <button role="tab" aria-selected="false" data-w="notables">Notable</button>
+      <button role="tab" aria-selected="false" data-w="passives">Pozostałe pasywy</button>
     </div>
     <div id="wikiBody"></div>
   </div>
 </section>
 
 <section id="shorts" class="shorts"><div class="wrap">
-  <div class="head"><h2>Nasze Shorts</h2><p>Krótkie filmy z kanału Exile Dispatch. Kliknięcie otwiera film na YouTube.</p></div>
+  <div class="head"><h2>Exile Dispatch na TikToku</h2><p>Krótkie filmy po polsku. Kliknięcie otwiera film na TikToku.</p></div>
   <div class="sg" id="sg"></div>
-  <p class="shn">Miniatury pochodzą z naszych filmów i leżą na tej stronie, więc strona nie łączy się z YouTube, dopóki nie klikniesz w film. Tytuły filmów są po angielsku, tak jak na kanale.</p>
+  <p class="shn"><a href="https://www.tiktok.com/@exile.dispatch" rel="noopener noreferrer">Wszystkie filmy na TikToku</a></p>
 </div></section>
 
 <div class="page">
@@ -336,6 +346,7 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 </div></footer>
 
 <script src="tree-data.js"></script>
+<script src="wiki-node.js"></script>
 <script src="gems-data.js"></script>
 <script>
 (function(){
@@ -358,16 +369,24 @@ function tick(){let d=launch-Date.now();const el=$('#cd');if(d<=0){el.textConten
 tick();setInterval(tick,1000);
 
 /* graph */
-const adj=N.map(()=>[]);
 const skip=i=>N[i][2]===3;
-T.edges.forEach(([a,b])=>{if(skip(a)||skip(b))return;adj[a].push(b);adj[b].push(a)});
 const ascOf=i=>N[i][5];
-const startFor=ci=>{for(let i=0;i<N.length;i++){const s=N[i][6];if(Array.isArray(s)&&s.includes(ci))return i}return -1};
+const edges=T.edges.filter(([a,b])=>!skip(a)&&!skip(b)&&ascOf(a)===ascOf(b));
+const adj=N.map(()=>[]);
+edges.forEach(([a,b])=>{adj[a].push(b);adj[b].push(a)});
+const classStarts=new Map();
+N.forEach((n,i)=>{
+ if(Array.isArray(n[6]))n[6].forEach(c=>classStarts.set(c,i));
+ else if(Number.isInteger(n[6])&&n[6]>=0)classStarts.set(n[6],i);
+});
+const startFor=ci=>classStarts.get(ci)??-1;
 const ascStart={};N.forEach((n,i)=>{if(n[2]===5&&n[5])ascStart[n[5]]=i});
 const classAsc=cn=>Object.keys(T.asc).filter(k=>k.startsWith(cn)).sort();
 const ascLabel=k=>T.asc[k]||('Ascendancy '+k.replace(/\D/g,'')+' (bez nazwy w danych)');
 let cls=0,asc='',alloc=new Set();
-const nNot=N.filter(n=>n[2]===1&&!n[5]).length,nKs=N.filter(n=>n[2]===2).length,nJw=N.filter(n=>n[2]===4).length;
+const isStart=i=>i===startFor(cls)||i===ascStart[asc];
+const isLit=i=>alloc.has(i)||isStart(i);
+const nNot=N.filter(n=>n[2]===1).length,nKs=N.filter(n=>n[2]===2).length,nJw=N.filter(n=>n[2]===4).length;
 const nAll=N.filter(n=>n[2]!==3).length;
 $('#cnt').textContent=nAll+' węzłów, '+CLS.length+' klas';
 $('#treefacts').textContent='W danych drzewka: '+nAll+' węzłów, w tym '+nNot+' notable, '+nKs+' keystone’ów i '+nJw+' gniazd na klejnoty.';
@@ -394,11 +413,10 @@ function draw(){
  const x0=wx(-60),x1=wx(W+60),y0=wy(-60),y1=wy(H+60);
  for(const pass of [0,1]){
   ctx.beginPath();
-  for(const [a,b] of T.edges){
-   if(skip(a)||skip(b))continue;
+  for(const [a,b] of edges){
    const A=N[a],B=N[b];
    if((A[5]&&A[5]!==asc)||(B[5]&&B[5]!==asc))continue;
-   const isAl=alloc.has(a)&&alloc.has(b);
+   const isAl=isLit(a)&&isLit(b)&&(alloc.has(a)||alloc.has(b));
    if((pass===1)!==isAl)continue;
    if((A[0]<x0&&B[0]<x0)||(A[0]>x1&&B[0]>x1)||(A[1]<y0&&B[1]<y0)||(A[1]>y1&&B[1]>y1))continue;
    ctx.moveTo(sx(A[0]),sy(A[1]));ctx.lineTo(sx(B[0]),sy(B[1]));
@@ -415,7 +433,7 @@ function draw(){
  if(hover>=0){const n=N[hover],r=Math.max(5,rad(hover)*view.s*1.25)+5;ctx.beginPath();ctx.arc(sx(n[0]),sy(n[1]),r,0,6.2832);ctx.lineWidth=2;ctx.strokeStyle='#fff';ctx.stroke()}
 }
 function node(i,n,x,y){
- const on=alloc.has(i),t=n[2],asx=!!n[5];
+ const on=isLit(i),t=n[2],asx=!!n[5];
  const r=Math.max(2.2,rad(i)*view.s*1.25);
  let ring=asx?(t===1?'#e08a4a':'#a3633a'):RING[t];
  if(r<7){ // daleko: kropki
@@ -455,30 +473,42 @@ function toggle(i){
  if(a&&a!==asc)return;
  if(alloc.has(i)){alloc.delete(i);const ok=reachable();[...alloc].forEach(k=>{if(!ok.has(k))alloc.delete(k)})}
  else{
-  const have=new Set(alloc);if(a){if(ascStart[a]!==undefined)have.add(ascStart[a])}else if(start>=0)have.add(start);
+  const have=new Set([...alloc].filter(k=>ascOf(k)===a));if(a){if(ascStart[a]!==undefined)have.add(ascStart[a])}else if(start>=0)have.add(start);
   const prev=new Map();const q=[...have];q.forEach(h=>prev.set(h,-1));let hitN=-1;
   while(q.length&&hitN<0){const c=q.shift();for(const nx of adj[c]){if(prev.has(nx))continue;if(ascOf(nx)!==a)continue;if(N[nx][2]===5&&nx!==i)continue;prev.set(nx,c);if(nx===i){hitN=nx;break}q.push(nx)}}
   if(hitN<0)return;let c=i;while(c!==-1&&!have.has(c)){alloc.add(c);c=prev.get(c)}
  }
  update()}
-function update(){
+const buildHash=()=>'#c='+cls+'&a='+asc+'&n='+[...alloc].map(i=>i.toString(36)).join('.');
+function update(syncUrl=true){
  const m=[...alloc].filter(i=>!ascOf(i)&&N[i][2]!==5),as=[...alloc].filter(i=>ascOf(i)&&N[i][2]!==5);
  $('#pMain').textContent=m.length;$('#pAsc').textContent=as.length;$('#pKs').textContent=[...alloc].filter(i=>N[i][2]===2).length;
  const sums=new Map();[...alloc].forEach(i=>N[i][4].forEach(s=>{const k=s.replace(/\d+(\.\d+)?/g,'#');const v=(s.match(/\d+(\.\d+)?/g)||[]).map(Number);const e=sums.get(k)||{v:v.map(()=>0),c:0};e.c++;v.forEach((x,j)=>e.v[j]=(e.v[j]||0)+x);sums.set(k,e)}));
  const ul=$('#sums');ul.innerHTML='';if(!sums.size){ul.innerHTML='<li>Brak wybranych węzłów</li>'}
  else [...sums.entries()].sort((a,b)=>b[1].c-a[1].c).forEach(([k,e])=>{let j=0;const t=k.replace(/#/g,()=>{const v=e.v[j++];return Math.round(v*100)/100});const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});
- history.replaceState(null,'','#c='+cls+'&a='+asc+'&n='+[...alloc].map(i=>i.toString(36)).join('.'));
+ if(syncUrl)history.replaceState(null,'',location.pathname+buildHash());
  draw()}
-function setClass(c,keep){cls=c;selC.value=c;asc='';if(!keep)alloc=new Set();fillAsc();who();update();goHome()}
+function setClass(c,keep){cls=c;selC.value=c;asc='';if(!keep)alloc=new Set();$('#inspected-node').hidden=true;fillAsc();who();update();goHome()}
 function goHome(){const s=startFor(cls);if(s>=0){view.x=N[s][0];view.y=N[s][1];view.s=0.3}draw()}
 function fit(){const b=T.bounds;view.x=0;view.y=0;view.s=Math.min(W/(b[2]-b[0]),H/(b[3]-b[1]))*0.9;draw()}
 selC.onchange=()=>setClass(+selC.value);
-selA.onchange=()=>{asc=selA.value;[...alloc].forEach(i=>{if(ascOf(i))alloc.delete(i)});update();if(asc&&ascStart[asc]!==undefined){const i=ascStart[asc];view.x=N[i][0];view.y=N[i][1];view.s=0.22;draw()}};
+function changeAsc(next){
+ asc=next;
+ for(const i of alloc)if(ascOf(i))alloc.delete(i);
+ selA.value=asc;
+ $('#inspected-node').hidden=true;
+ update();
+}
+selA.onchange=()=>{changeAsc(selA.value);if(asc&&ascStart[asc]!==undefined){const i=ascStart[asc];view.x=N[i][0];view.y=N[i][1];view.s=0.22;draw()}};
 $('#reset').onclick=()=>{alloc=new Set();update()};
 $('#fit').onclick=fit;$('#home').onclick=goHome;
 const zoomBy=f=>{view.s=Math.min(1.2,Math.max(0.008,view.s*f));draw()};
 $('#zin').onclick=()=>zoomBy(1.4);$('#zout').onclick=()=>zoomBy(1/1.4);
-$('#share').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(location.href);$('#share').textContent='Skopiowano';setTimeout(()=>$('#share').textContent='Kopiuj link',1500)};
+$('#share').onclick=async()=>{
+ if(!navigator.clipboard)return;
+ await navigator.clipboard.writeText(new URL(location.pathname+buildHash(),location.href).href);
+ $('#share').textContent='Skopiowano';setTimeout(()=>$('#share').textContent='Kopiuj link',1500);
+};
 /* pointer: drag, pinch, klik */
 const ptrs=new Map();let drag=null,moved=0,pinch=null;
 const pd=()=>{const p=[...ptrs.values()];return Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)};
@@ -494,7 +524,20 @@ cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),mx=e.cl
   tip.innerHTML='<div class="t">'+pic(n[7],40,n[2]===2?'k':n[2]===1?'n':'')+'<div><h4>'+esc(n[3]||'(bez nazwy)')+'</h4><div class="k" style="margin:0">'+kind+(n[5]?', '+esc(ascLabel(n[5])):'')+'</div></div></div>'+(n[4].length?n[4].map(s=>'<div class="m">'+esc(s)+'</div>').join(''):'<div class="k">Bez efektu</div>');
   tip.style.display='block';tip.style.left=Math.min(mx+16,W-300)+'px';tip.style.top=Math.min(my+16,H-tip.offsetHeight-8)+'px'}else tip.style.display='none'});
 const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(!ptrs.size)cv.classList.remove('drag')};
-cv.addEventListener('pointerup',e=>{if(drag&&moved<5&&!pinch){const r=cv.getBoundingClientRect();const h=hit(e.clientX-r.left,e.clientY-r.top);if(h>=0)toggle(h)}drag=null;up(e)});
+function inspect(i){
+ const link=$('#inspected-node');
+ link.href=nodeWiki.url(i);link.textContent='Opis w wiki: '+nodeWiki.name(i);link.hidden=false;
+}
+function focusNode(i){
+ const a=ascOf(i);
+ if(a&&a!==asc){
+  const c=CLS.findIndex(c=>classAsc(c.name).includes(a));
+  if(c>=0&&c!==cls)setClass(c);
+  changeAsc(a);
+ }
+ view.x=N[i][0];view.y=N[i][1];view.s=0.3;inspect(i);draw();
+}
+cv.addEventListener('pointerup',e=>{if(drag&&moved<5&&!pinch){const r=cv.getBoundingClientRect();const h=hit(e.clientX-r.left,e.clientY-r.top);if(h>=0){toggle(h);inspect(h)}}drag=null;up(e)});
 cv.addEventListener('pointercancel',e=>{drag=null;up(e)});
 cv.addEventListener('pointerleave',()=>{tip.style.display='none';hover=-1;draw()});
 cv.addEventListener('wheel',e=>{e.preventDefault();const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;const bx=wx(mx),by=wy(my);view.s=Math.min(1.2,Math.max(0.008,view.s*(e.deltaY<0?1.15:1/1.15)));view.x=bx-(mx-W/2)/view.s;view.y=by-(my-H/2)/view.s;draw()},{passive:false});
@@ -507,14 +550,44 @@ $('#q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase()
  if(q.length<2){draw();return}
  const list=[];for(let i=0;i<N.length;i++){const n=N[i];if(n[2]===3)continue;if(n[3].toLowerCase().includes(q)||n[4].some(s=>s.toLowerCase().includes(q))){list.push(i);found.add(i)}}
  list.slice(0,25).forEach(i=>{const li=document.createElement('li'),b=document.createElement('button');b.innerHTML=esc(N[i][3]||'(bez nazwy)')+'<em>'+(N[i][5]?esc(ascLabel(N[i][5])):N[i][2]===2?'keystone':N[i][2]===1?'notable':'węzeł')+'</em>';
-  b.onclick=()=>{const a=N[i][5];if(a&&a!==asc){const c=CLS.findIndex(c=>a.startsWith(c.name));if(c>=0&&c!==cls)setClass(c);asc=a;fillAsc()}view.x=N[i][0];view.y=N[i][1];view.s=0.3;draw()};li.appendChild(b);ul.appendChild(li)});
+  b.onclick=()=>focusNode(i);
+  const link=document.createElement('a');link.href=nodeWiki.url(i);link.textContent='Wiki';link.setAttribute('aria-label','Wiki: '+nodeWiki.name(i));
+  li.append(b,link);ul.appendChild(li)});
  if(list.length>25){const li=document.createElement('li');li.innerHTML='<em>…i '+(list.length-25)+' więcej, podświetlone na drzewku</em>';ul.appendChild(li)}
  draw()});
 window.addEventListener('resize',resize);
 
 /* wiki */
-const keystones=N.map((n,i)=>i).filter(i=>N[i][2]===2);
-const notables=N.map((n,i)=>i).filter(i=>N[i][2]===1&&!N[i][5]);
+const wikiGroups={keystones:[],notables:[],passives:[]};
+N.forEach((n,i)=>wikiGroups[n[2]===2?'keystones':n[2]===1?'notables':'passives'].push(i));
+function wikiList(container, indices){
+ const pageSize=40;
+ let offset=0;
+ container.innerHTML='<input class="q" type="search" placeholder="Szukaj po nazwie, typie lub efekcie" aria-label="Szukaj pasywów">'+
+  '<table class="tbl"><thead><tr><th aria-label="Ikona"></th><th>Węzeł</th><th>Efekt</th></tr></thead><tbody></tbody></table>'+
+  '<div class="wiki-pages"><button type="button">Poprzednia</button><button type="button">Następna</button><span role="status"></span></div>';
+ const input=container.querySelector('input'),body=container.querySelector('tbody'),status=container.querySelector('[role=status]');
+ const [previous,next]=container.querySelectorAll('.wiki-pages button');
+ function drawList(){
+  const q=input.value.trim().toLowerCase();
+  const list=q?indices.filter(i=>[nodeWiki.name(i),nodeWiki.kinds[N[i][2]],ascOf(i)?ascLabel(ascOf(i)):'',...N[i][4]]
+   .some(s=>s.toLowerCase().includes(q))):indices;
+  const rows=list.slice(offset,offset+pageSize).map(i=>{
+   const n=N[i],type=nodeWiki.kinds[n[2]]+(n[5]?' · '+ascLabel(n[5]):'');
+   return '<tr><td class="i">'+pic(n[7],44,n[2]===2?'k':n[2]===1?'n':'')+'</td>'+
+    '<td class="nm"><a href="'+nodeWiki.url(i)+'">'+esc(nodeWiki.name(i))+'</a><small>'+esc(type)+'</small></td>'+
+    '<td class="mm" lang="en">'+n[4].map(esc).join('<br>')+'</td></tr>';
+  });
+  body.innerHTML=rows.join('');
+  previous.disabled=offset===0;
+  next.disabled=offset+pageSize>=list.length;
+  status.textContent=list.length?(offset+1)+'–'+Math.min(offset+pageSize,list.length)+' z '+list.length:'Brak wyników';
+ }
+ input.addEventListener('input',()=>{offset=0;drawList()});
+ previous.onclick=()=>{offset-=pageSize;drawList();if(previous.disabled)next.focus()};
+ next.onclick=()=>{offset+=pageSize;drawList();if(next.disabled)previous.focus()};
+ drawList();
+}
 let wc=0,gcol=0,gsel=-1,gq='';
 const GC={1:['Siła','#d4614a'],2:['Zręczność','#7fbf6a'],3:['Inteligencja','#6c8fe0']};
 function wiki(w){const b=$('#wikiBody');
@@ -537,10 +610,7 @@ function wiki(w){const b=$('#wikiBody');
     $('#gd').innerHTML=gic(g.i,64,'sq')+'<h4 style="color:'+(GC[g.c]?GC[g.c][1]:'var(--bone)')+'">'+esc(g.n)+'</h4><div class="k">'+(GC[g.c]?GC[g.c][0]:'')+', wymagany poziom '+g.l+'</div><div>'+esc(g.d||'Brak opisu w danych.')+'</div>';
     $('#gg').querySelectorAll('button').forEach(y=>y.setAttribute('aria-pressed',+y.dataset.i===gsel))})};
   draws()}
- else if(w==='keystones'){b.innerHTML='<table class="tbl"><thead><tr><th></th><th>Keystone</th><th>Efekt</th></tr></thead><tbody>'+keystones.map(i=>'<tr><td class="i">'+pic(N[i][7],44,'k')+'</td><td class="nm k">'+esc(N[i][3])+'</td><td class="mm">'+N[i][4].map(esc).join('<br>')+'</td></tr>').join('')+'</tbody></table>'}
- else if(w==='notables'){b.innerHTML='<input class="q" id="nq" type="search" placeholder="Szukaj notable, np. Spirit, Ward, crit" aria-label="Szukaj notable"><div id="nres"></div>';
-  const run=()=>{const q=$('#nq').value.trim().toLowerCase();const l=notables.filter(i=>!q||N[i][3].toLowerCase().includes(q)||N[i][4].some(s=>s.toLowerCase().includes(q))).slice(0,60);$('#nres').innerHTML='<table class="tbl"><thead><tr><th></th><th>Notable</th><th>Efekt</th></tr></thead><tbody>'+l.map(i=>'<tr><td class="i">'+pic(N[i][7],44,'n')+'</td><td class="nm">'+esc(N[i][3])+'</td><td class="mm">'+N[i][4].map(esc).join('<br>')+'</td></tr>').join('')+'</tbody></table><p class="soon" style="margin-top:12px">Pokazano do 60 z '+notables.length+' notable (bez ascendancy).</p>'};
-  $('#nq').addEventListener('input',run);run()}
+ else if(wikiGroups[w])wikiList(b,wikiGroups[w]);
  else{b.innerHTML='<p class="soon">Dalej w planach: gemy wsparcia, przedmioty bazowe, waluty i crafting, mechaniki endgame, słownik pojęć. Dane do pobrania z plików gry, kolejność ustalimy po premierze.</p>'}
 }
 document.querySelectorAll('.tabs [data-w]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs [data-w]').forEach(x=>x.setAttribute('aria-selected',x===b));wiki(b.dataset.w)}));
@@ -598,8 +668,19 @@ async function importPob(){
 $('#pobGo').onclick=importPob;
 
 /* shorts + covers */
-const SH=[["JJUp--V823w", "The Knight gets his own Squire"], ["MidYRCC3Xso", "Couch co-op with two accounts"], ["RngWj9S5lMI", "Coming from Diablo 4? Drop these habits"], ["DjUngBsEzHk", "Duelist stances: sand and blood"], ["_heOa8-Zdw8", "Watch out for old PoE 2 guides: this changed in 1.0"], ["pykVctneV2k", "Shadow traps: how to set the ambush"], ["BYVFv-TZwmw", "The Interludes are gone"], ["M2u573yOgvE", "PoE 2 glossary: words you hear in every guide"], ["H0LDU0Bcw04", "10 things to know before your first PoE 2 login"], ["58DoNpVp3mQ", "Finally: what killed you?"]];
-$('#sg').innerHTML=SH.map(v=>'<a class="sc" href="https://www.youtube.com/shorts/'+v[0]+'" target="_blank" rel="noopener noreferrer"><img src="img/shorts/'+v[0]+'.jpg" alt="" loading="lazy"><span>'+esc(v[1])+'</span></a>').join('');
+const SH=[
+ ['7717675317388709159','Knight ma własnego giermka'],
+ ['7717280877352340775','Kanapowy co-op na dwa konta'],
+ ['7717752540510620967','Przychodzisz z Diablo 4? Porzuć te nawyki'],
+ ['7717582624025234721','Postawy Duelista: piasek i krew'],
+ ['7717698370697055521','Uwaga na stare poradniki do PoE 2'],
+ ['7717351005448310049','Pułapki Shadowa: jak zrobić zasadzkę'],
+ ['7716980593585704231','Interludia znikają z PoE 2'],
+ ['7717605463310830887','Słowniczek PoE 2'],
+ ['7717382106288065831','10 rzeczy przed pierwszym logowaniem'],
+ ['7716845652168215841','Wreszcie: co cię zabiło?']
+];
+$('#sg').innerHTML=SH.map(([id,title])=>'<a class="sc" href="https://www.tiktok.com/@exile.dispatch/video/'+id+'" target="_blank" rel="noopener noreferrer"><img src="img/shorts/'+id+'.webp" width="270" height="480" alt="" loading="lazy"><span>'+esc(title)+'</span></a>').join('');
 const GL=['<circle cx="16" cy="16" r="9"/><path d="M11 10l-4-4M21 10l4-4M12 25v5M20 25v5M16 25v5"/>','<path d="M6 6l20 20M26 6L6 26M6 6h6M26 6h-6"/>','<path d="M16 4l11 4v8c0 7-5 11-11 13C10 27 5 23 5 16V8z"/>','<circle cx="16" cy="16" r="10"/><circle cx="16" cy="16" r="4"/>','<circle cx="16" cy="16" r="11"/><path d="M16 5v22M5 16h22"/>','<path d="M16 4l3 9h9l-7 5 3 9-8-6-8 6 3-9-7-5h9z"/>'];
 document.querySelectorAll('.gu details').forEach((d,i)=>{const gb=d.querySelector('.gb'),t=d.querySelector('summary').textContent;
  const c=document.createElement('div');c.className='cov';c.setAttribute('role','img');c.setAttribute('aria-label','Okładka poradnika: '+t);
@@ -607,7 +688,15 @@ document.querySelectorAll('.gu details').forEach((d,i)=>{const gb=d.querySelecto
 /* start */
 function restore(){const h=location.hash.slice(1);const m=h.match(/c=(\d+)&a=([^&]*)&n=([^#]*)/);
  if(m&&CLS[+m[1]]){cls=+m[1];selC.value=cls;fillAsc();asc=m[2];selA.value=asc;alloc=new Set(m[3].split('.').filter(Boolean).map(s=>parseInt(s,36)).filter(i=>i>=0&&i<N.length))}else{cls=1;selC.value=1;fillAsc()}}
-restore();who();resize();goHome();update();
+restore();who();resize();goHome();update(false);
+const target=new URLSearchParams(location.search).get('wezel');
+const targetIndex=T.ids.indexOf(target);
+if(targetIndex>=0&&!skip(targetIndex)){
+ const address=location.href;
+ focusNode(targetIndex);
+ if(location.href!==address)history.replaceState(null,'',address);
+ $('#planer').scrollIntoView();
+}
 })();
 </script>
 </body>

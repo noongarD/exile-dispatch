@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Węzeł pasywny | Wiki Exile Dispatch</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#12100e;color:#e4d9bf;font:18px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:#efc76f;text-underline-offset:.18em}
+:focus-visible{outline:2px solid #efc76f;outline-offset:3px}
+header{background:#0e0c0b;border-bottom:1px solid #51402b}
+nav,main{max-width:1120px;margin:auto;padding:16px clamp(16px,4vw,36px)}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+h1,h2{font-family:"Cinzel",Georgia,serif;line-height:1.2}
+h1{font-size:clamp(28px,6vw,48px);margin:14px 0 24px;overflow-wrap:anywhere}
+h2{font-size:22px;margin:26px 0 8px}
+p,ul{margin:8px 0 16px}
+.article-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);gap:24px 48px;align-items:start}
+.facts{grid-column:2;grid-row:1;background:#1a1613;border:1px solid #695438;border-radius:6px;padding:18px}
+.facts h2{margin-top:0}
+.facts p:last-child{margin-bottom:0;color:#c0af94;font-size:15px}
+.node-icon{display:block;background-image:url(img/passives.webp);background-repeat:no-repeat;margin:18px auto;border:1px solid #8a6a35;border-radius:50%}
+.description{grid-column:1;grid-row:1}
+.description h2:first-child,.description p:first-child{margin-top:0}
+blockquote{margin:12px 0;border-left:2px solid #8a6a35;padding-left:14px}
+@media(max-width:680px){
+  .article-grid{grid-template-columns:minmax(0,1fr)}
+  .facts,.description{grid-column:auto;grid-row:auto}
+}
+</style>
+<script defer src="tree-data.js"></script>
+<script defer src="node-details-data.js"></script>
+<script defer src="wiki-node.js"></script>
+</head>
+<body>
+<header><nav aria-label="Nawigacja"><a href="index.html">Exile Dispatch</a><a href="index.html#wiki">Wiki</a><a href="index.html#planer">Planer</a></nav></header>
+<main>
+  <h1>Węzeł pasywny</h1>
+  <article id="node-article" class="article-grid">
+    <aside id="node-facts" class="facts" aria-label="Efekty węzła"></aside>
+    <div id="node-description" class="description"></div>
+  </article>
+  <noscript>Do wyświetlenia hasła potrzebny jest JavaScript.</noscript>
+</main>
+</body>
+</html>

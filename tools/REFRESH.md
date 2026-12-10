@@ -8,7 +8,9 @@ Names, icons and gems come from the author's own game install. Nothing here runs
    and write the new version and short commit id into `data/ggg-export/VERSION` (two lines).
 3. Extract the game tables and icons from the local install (for example with pathofexile-dat),
    then run `python tools/build_assets.py <extract-folder> .` (needs `pip install pillow`).
-4. Open the page locally and check: every class loads, a saved link still opens, the PoB2 import works.
+   Run `python tools/build_node_details.py` from the repository root to regenerate the wiki metadata.
+4. Open the page locally and check: every class loads, a saved link still opens, the PoB2 import works,
+   and a wiki page shows its unlock condition and the new export version.
 5. Replace "0.5.5" in `index.html` (the version note and the footer) with the new version.
    Confirm the point limit in game before changing the text about it.
 6. Commit and push to `main`. The page republishes in about a minute.

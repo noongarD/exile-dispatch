@@ -1,7 +1,7 @@
 # Exile Dispatch
 
 Fan-made companion site for **Path of Exile 2** 1.0, built for the Exile Dispatch YouTube and TikTok channels:
-an interactive passive tree planner, a small wiki, guides, trivia and build pages in one static page.
+an interactive passive tree planner, a wiki, guides, trivia and build pages.
 
 > Status: live prototype. Guides come from the official 1.0.0 patch notes and are marked "to verify in game".
 > Builds are not published: drafts live in `drafts/` and stay off the site until tested in the game (1.0 launch: 11 December 2026).
@@ -10,10 +10,11 @@ an interactive passive tree planner, a small wiki, guides, trivia and build page
 
 - **Passive tree planner.** Pan and zoom, click to allocate a path from the class start, search nodes by name or effect,
   per-class ascendancy picker, summed effects, a shareable link (state lives in the URL hash), keyboard controls.
-- **Wiki.** Classes, keystones and notables, built from the same data as the tree (the skills tab is hidden until its data is checked).
-- **Shorts.** Cards linking to the channel's published Shorts, with thumbnails hosted on the site (no request to YouTube until you click).
+- **Wiki.** Classes and a searchable passive index. Each node has a shareable page keyed by its game ID,
+  with effects, links to neighboring nodes, and unlock requirements where the export provides them.
+- **Videos.** Cards link to the channel's Polish TikTok videos, with thumbnails hosted on the site.
 - **Guides and trivia.** Short guides with a patch number and source each, plus film links once a film is published.
-- **Plain static page.** One `index.html`, no framework, no external fonts, no tracking.
+- **Static site.** No framework, external fonts or tracking.
 
 ## Stack
 
@@ -39,7 +40,7 @@ https://noongard.github.io/exile-dispatch/ (GitHub Pages, served from `main`).
 
 To refresh the generated files (`tree-data.js`, `gems-data.js`, `img/`) from your own game install:
 extract the tables and icons (for example with [pathofexile-dat](https://github.com/SnosMe/poe-dat-viewer)),
-`pip install pillow`, then `python tools/build_assets.py <extract-folder> .`.
+`pip install pillow`, then `python tools/build_assets.py <extract-folder> .` and `python tools/build_node_details.py`.
 
 ## Refreshing the data
 
