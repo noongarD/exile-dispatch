@@ -20,6 +20,7 @@
 <meta name="twitter:description" content="Exile Dispatch: darmowy planer drzewka pasywnego, wiki klas, keystone’ów i notable oraz ciekawostki z patcha 1.0. Nieoficjalny projekt fanowski.">
 <meta name="twitter:image" content="https://noongard.github.io/exile-dispatch/img/og.png">
 <link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="glossary.css">
 <style>
 :root{
   --coal:#12100e;--coal2:#1a1613;--coal3:#241e19;--seam:#3b2f22;
@@ -346,6 +347,7 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 </div></footer>
 
 <script src="tree-data.js"></script>
+<script src="glossary.js"></script>
 <script src="wiki-node.js"></script>
 <script src="gems-data.js"></script>
 <script>
@@ -485,7 +487,7 @@ function update(syncUrl=true){
  $('#pMain').textContent=m.length;$('#pAsc').textContent=as.length;$('#pKs').textContent=[...alloc].filter(i=>N[i][2]===2).length;
  const sums=new Map();[...alloc].forEach(i=>N[i][4].forEach(s=>{const k=s.replace(/\d+(\.\d+)?/g,'#');const v=(s.match(/\d+(\.\d+)?/g)||[]).map(Number);const e=sums.get(k)||{v:v.map(()=>0),c:0};e.c++;v.forEach((x,j)=>e.v[j]=(e.v[j]||0)+x);sums.set(k,e)}));
  const ul=$('#sums');ul.innerHTML='';if(!sums.size){ul.innerHTML='<li>Brak wybranych węzłów</li>'}
- else [...sums.entries()].sort((a,b)=>b[1].c-a[1].c).forEach(([k,e])=>{let j=0;const t=k.replace(/#/g,()=>{const v=e.v[j++];return Math.round(v*100)/100});const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});
+ else [...sums.entries()].sort((a,b)=>b[1].c-a[1].c).forEach(([k,e])=>{let j=0;const t=k.replace(/#/g,()=>{const v=e.v[j++];return Math.round(v*100)/100});const li=document.createElement('li');li.lang='en';effectGlossary.append(li,t);ul.appendChild(li)});
  if(syncUrl)history.replaceState(null,'',location.pathname+buildHash());
  draw()}
 function setClass(c,keep){cls=c;selC.value=c;asc='';if(!keep)alloc=new Set();$('#inspected-node').hidden=true;fillAsc();who();update();goHome()}
@@ -572,13 +574,22 @@ function wikiList(container, indices){
   const q=input.value.trim().toLowerCase();
   const list=q?indices.filter(i=>[nodeWiki.name(i),nodeWiki.kinds[N[i][2]],ascOf(i)?ascLabel(ascOf(i)):'',...N[i][4]]
    .some(s=>s.toLowerCase().includes(q))):indices;
-  const rows=list.slice(offset,offset+pageSize).map(i=>{
+  const page=list.slice(offset,offset+pageSize);
+  const rows=page.map(i=>{
    const n=N[i],type=nodeWiki.kinds[n[2]]+(n[5]?' · '+ascLabel(n[5]):'');
    return '<tr><td class="i">'+pic(n[7],44,n[2]===2?'k':n[2]===1?'n':'')+'</td>'+
     '<td class="nm"><a href="'+nodeWiki.url(i)+'">'+esc(nodeWiki.name(i))+'</a><small>'+esc(type)+'</small></td>'+
-    '<td class="mm" lang="en">'+n[4].map(esc).join('<br>')+'</td></tr>';
+    '<td class="mm" lang="en"></td></tr>';
   });
+  effectGlossary.hide();
   body.innerHTML=rows.join('');
+  page.forEach((i,row)=>{
+   const cell=body.rows[row].cells[2];
+   N[i][4].forEach((stat,line)=>{
+    if(line)cell.append(document.createElement('br'));
+    effectGlossary.append(cell,stat);
+   });
+  });
   previous.disabled=offset===0;
   next.disabled=offset+pageSize>=list.length;
   status.textContent=list.length?(offset+1)+'–'+Math.min(offset+pageSize,list.length)+' z '+list.length:'Brak wyników';
@@ -590,7 +601,7 @@ function wikiList(container, indices){
 }
 let wc=0,gcol=0,gsel=-1,gq='';
 const GC={1:['Siła','#d4614a'],2:['Zręczność','#7fbf6a'],3:['Inteligencja','#6c8fe0']};
-function wiki(w){const b=$('#wikiBody');
+function wiki(w){const b=$('#wikiBody');effectGlossary.hide();
  if(w==='classes'){
   b.innerHTML='<div class="cl"><ul id="cll">'+CLS.map((c,i)=>'<li><button data-i="'+i+'" aria-current="'+(i===wc)+'">'+esc(c.name)+'<small>'+(art(c.name)?'z ilustracją':'medalion')+'</small></button></li>').join('')+'</ul><div class="clv" id="clv"></div></div>';
   const show=()=>{const c=CLS[wc],a=art(c.name)||medal(c.name);

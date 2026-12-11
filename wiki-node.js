@@ -59,6 +59,11 @@
     description += ' Start klas: ' + startingClasses.map(c => tree.classes[c].name).join(', ') + '.';
   }
   add(section, 'p', description);
+  if (id === '34313') {
+    add(section, 'h2', 'W praktyce');
+    add(section, 'p', 'Wrogowie rzadziej trafiają cię krytycznie. Gra sprawdza ich szansę na krytyk dwa razy. Oba losowania muszą się powieść, więc zwykłe 10% szansy spada do 1%.');
+    add(section, 'p', 'Gdy wróg cię trafi, gra losuje obrażenia tego trafienia dwa razy i wybiera niższy wynik.');
+  }
   if (extra.unlock || extra.choice || extra.skill) {
     add(section, 'h2', 'Odblokowanie i mechanika');
     if (extra.unlock) {
@@ -106,6 +111,9 @@
     link(add(section, 'p'), 'Historia zmian w Path of Exile 2 Wiki',
       'https://www.poe2wiki.net/wiki/Her_Final_Bite');
   }
+  if (id === '34313') {
+    link(add(section, 'p'), 'Jak działają Lucky i Unlucky w PoE 2', 'https://www.poe2wiki.net/wiki/Luck');
+  }
 
   const facts = document.querySelector('#node-facts');
   add(facts, 'h2', 'Efekty');
@@ -114,7 +122,14 @@
   if (stats.length) {
     const list = add(facts, 'ul');
     list.lang = 'en';
-    for (const stat of stats) add(list, 'li', stat);
+    list.setAttribute('data-glossary-region', '');
+    let hasGlossary = false;
+    for (const stat of stats) {
+      if (window.effectGlossary.append(add(list, 'li'), stat)) hasGlossary = true;
+    }
+    if (hasGlossary) {
+      add(facts, 'p', 'Najedź na podkreślony termin lub go wybierz, aby zobaczyć objaśnienie.').className = 'glossary-hint';
+    }
   } else add(facts, 'p', 'Brak tekstu efektu w eksporcie.');
   add(facts, 'p', 'ID węzła: ' + id);
 })();
