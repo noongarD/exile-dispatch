@@ -24,11 +24,11 @@ HTML, CSS, JavaScript (Canvas 2D) · Python 3 and Pillow for the asset build · 
 
 | Piece | Source |
 |---|---|
-| Node positions and connections | Official passive tree export from Grinding Gear Games, `data/ggg-export/data.json` (version 0.5.5) |
-| Icons, names, gems, ascendancy names | Read offline from the author's local game installation and packed into sprite sheets by `tools/build_assets.py` (see [NOTICE.md](NOTICE.md)) |
+| Passive tree and wiki data | Official passive tree export from Grinding Gear Games, `data/ggg-export/data.json` (version 1.0.0) |
+| Icons and gems | Read offline from the author's local game installation and packed into sprite sheets by `tools/build_assets.py` (see [NOTICE.md](NOTICE.md)) |
 
-The export is older than the game tables, so a few nodes can differ. The page says so, and the data is meant to be
-refreshed after the 1.0 launch.
+The 1.0.0 tree reuses existing atlas icons where the official icon path matches. New build links store stable
+game IDs, while older links use a compatibility map from the 0.5.5 planner.
 
 ## Live page
 

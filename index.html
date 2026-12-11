@@ -146,6 +146,7 @@ canvas.drag{cursor:grabbing}
 .tbl .mm{color:var(--mod)}
 .tbl td.i{width:56px}
 .q{width:100%;max-width:420px;margin-bottom:14px}
+#pierwsza-godzina{scroll-margin-top:100px}
 .gm{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px}
 .gf{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
 .gf button{background:none;border:1px solid #4b3b22;color:var(--bone);padding:5px 12px;font:14px var(--ui);cursor:pointer;border-radius:3px}
@@ -190,7 +191,7 @@ footer{background:#0a0807;border-top:1px solid var(--seam);padding:34px 22px 44p
 footer div{max-width:1240px;margin:0 auto}
 footer p{margin:0 0 8px;max-width:100ch}
 @media(max-width:960px){
-  .hero-in{grid-template-columns:1fr;padding-top:44px}.portrait{max-width:380px;justify-self:center;order:-1}
+  .hero-in{grid-template-columns:1fr;padding-top:28px}.portrait{max-width:380px;justify-self:center}
   .pl{grid-template-columns:1fr}.side{height:auto;max-height:none}.board{height:560px}
   .cl,.clv,.gm,.two{grid-template-columns:1fr}.gd{position:static}
   nav{margin-left:0}
@@ -247,20 +248,20 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 <header class="top"><div class="bar">
   <a class="logo" href="#top">Exile Dispatch</a><small>nieoficjalny projekt fanowski</small>
   <nav aria-label="Główna nawigacja">
-    <a href="#planer">Planer drzewka</a><a href="#wiki">Wiki</a><a href="#shorts">Shorts</a><a href="#poradniki">Poradniki</a><a href="#newsy">Newsy i kanały</a>
+    <a href="#planer">Planer drzewka</a><a href="#wiki">Wiki</a><a href="#shorts">Shorts</a><a href="#poradniki">Poradniki</a><a href="#newsy">Aktualizacje</a>
   </nav>
   <span class="soc hd"><a href="https://www.youtube.com/@exiledispatch" rel="noopener" aria-label="YouTube: Exile Dispatch" title="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.7 15.5v-7l6 3.5z"/></svg></a><a href="https://www.tiktok.com/@exile.dispatch" rel="noopener" aria-label="TikTok: Exile Dispatch" title="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .8.1V9.2a6 6 0 1 0 5.2 5.9V8.6a7.4 7.4 0 0 0 4.4 1.4V6.8a4.4 4.4 0 0 1-4.4-4.8z"/></svg></a><a href="https://www.instagram.com/exiledispatch/" rel="noopener" aria-label="Instagram: Exile Dispatch" title="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.200-1.700 4.800-4.900 4.900-1.300.1-1.600.1-4.800.1s-3.600 0-4.800-.1c-3.300-.1-4.800-1.700-4.900-4.900C2.200 15.600 2.200 15.200 2.200 12s0-3.600.1-4.800C2.400 3.900 4 2.400 7.200 2.300 8.400 2.200 8.800 2.200 12 2.200zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.200a3.200 3.200 0 1 1 0-6.400 3.200 3.200 0 0 1 0 6.400zm5.200-9.600a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597226286088" rel="noopener" aria-label="Facebook: Exile Dispatch" title="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0 0 24 12z"/></svg></a><a href="https://x.com/ExileDispatch" rel="noopener" aria-label="X: Exile Dispatch" title="X"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.200 2.300h3.300l-7.200 8.300 8.500 11.200h-6.700l-5.200-6.800-6 6.800H1.600l7.700-8.800L1.200 2.300H8l4.700 6.200zm-1.200 17.500h1.800L7 4.200H5z"/></svg></a></span>
 </div></header>
-<div class="ver" role="note">Dane drzewka pochodzą z eksportu GGG w wersji 0.5.5 i zostaną odświeżone po premierze 1.0. Limit punktów jest do potwierdzenia w grze.</div>
+<div class="ver" role="note">Drzewko 1.0.0 · oficjalny eksport GGG. <a href="aktualizacja-1-0.html">Co nowego w 1.0</a></div>
 <main id="top">
 
 <div class="hero"><div class="hero-in">
   <div>
     <h1>Drzewko pasywne, które da się czytać.</h1>
     <p class="lead">Planer z prawdziwymi ikonami, wiki klas, keystone’ów i notable oraz ciekawostki z patcha 1.0. Dane prosto z plików gry, bez przepisywania z pamięci.</p>
-    <div class="btns"><a class="btn" href="#planer">Otwórz planer</a><a class="btn alt" href="#wiki">Wiki</a></div>
+    <div class="btns"><a class="btn" href="#pierwsza-godzina">Zacznij tutaj</a><a class="btn alt" href="#planer">Otwórz planer</a></div>
     <div class="follow"><p>Obserwuj Exile Dispatch: filmy, Shorts i newsy z patcha</p><span class="soc pill"><a href="https://www.youtube.com/@exiledispatch" rel="noopener" aria-label="YouTube: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.7 15.5v-7l6 3.5z"/></svg><em>YouTube</em></a><a href="https://www.tiktok.com/@exile.dispatch" rel="noopener" aria-label="TikTok: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .8.1V9.2a6 6 0 1 0 5.2 5.9V8.6a7.4 7.4 0 0 0 4.4 1.4V6.8a4.4 4.4 0 0 1-4.4-4.8z"/></svg><em>TikTok</em></a><a href="https://www.instagram.com/exiledispatch/" rel="noopener" aria-label="Instagram: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.200-1.700 4.800-4.900 4.900-1.300.1-1.600.1-4.800.1s-3.600 0-4.800-.1c-3.300-.1-4.800-1.700-4.900-4.900C2.200 15.600 2.200 15.200 2.200 12s0-3.600.1-4.800C2.400 3.900 4 2.400 7.200 2.300 8.400 2.200 8.800 2.200 12 2.200zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.200a3.200 3.200 0 1 1 0-6.400 3.200 3.200 0 0 1 0 6.400zm5.200-9.600a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/></svg><em>Instagram</em></a><a href="https://www.facebook.com/profile.php?id=61597226286088" rel="noopener" aria-label="Facebook: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0 0 24 12z"/></svg><em>Facebook</em></a><a href="https://x.com/ExileDispatch" rel="noopener" aria-label="X: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.200 2.300h3.300l-7.200 8.300 8.500 11.200h-6.700l-5.200-6.800-6 6.800H1.600l7.700-8.800L1.200 2.300H8l4.700 6.200zm-1.200 17.500h1.800L7 4.200H5z"/></svg><em>X</em></a></span></div>
-    <div class="cd"><b id="cd">--</b><span>do premiery wersji 1.0, 11.12.2026 o 20:00 czasu polskiego</span></div>
+    <div class="cd"><b id="cd"></b><a href="aktualizacja-1-0.html">Premiera 1.0 · 11.12.2026, 20:00 CET i najważniejsze zmiany</a></div>
   </div>
   <figure class="portrait" style="margin:0"><img src="img/class-witch.webp" alt="Ilustracja klasy Witch" width="560" height="560"><figcaption>Witch, grafika z gry</figcaption></figure>
 </div></div>
@@ -271,6 +272,7 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
   <div class="pl">
     <aside class="side" aria-label="Ustawienia planera">
       <div class="who"><div class="ph" id="ph"></div><div><h3 id="wn">Klasa</h3><span id="wa"></span></div></div>
+      <p class="msg" id="buildMsg" role="status" hidden></p>
       <div><label for="cls">Klasa</label><select id="cls"></select></div>
       <div><label for="asc">Ascendancy</label><select id="asc"></select></div>
       <div class="pts"><div><b id="pMain">0</b><span>drzewko</span></div><div><b id="pAsc">0</b><span>ascendancy</span></div><div><b id="pKs">0</b><span>keystone</span></div></div>
@@ -291,12 +293,14 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
       <div class="ctl"><button id="zin" aria-label="Przybliż">+</button><button id="zout" aria-label="Oddal">−</button><button id="fit">Cały widok</button><button id="home">Start klasy</button></div>
     </div>
   </div>
-  <div class="fine"><p>Układ i połączenia drzewka pochodzą z oficjalnego eksportu GGG (<span id="cnt"></span>, wersja 0.5.5). Ikony i nazwy z plików gry zainstalowanej lokalnie, wersja 1.0, więc część węzłów może się różnić od eksportu. Przed premierą odświeżymy dane.</p></div>
+  <div class="fine"><p>Drzewko 1.0.0 · <span id="cnt"></span>. <a href="https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0">Oficjalny eksport GGG</a>. Dla pasywów bez dopasowanej ikony planer używa oznaczenia typu węzła.</p></div>
 </section>
 
 <section id="wiki">
   <div class="wrap"><div class="head"><h2>Wiki</h2><p>Kliknij nazwę pasywu, aby otworzyć jego kartę z efektami, warunkami odblokowania i połączeniami.</p></div></div>
   <div class="wiki">
+    <label for="wiki-search">Szukaj pasywu w całej wiki</label>
+    <input class="q" id="wiki-search" type="search" placeholder="Nazwa, typ lub efekt">
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-w="classes">Klasy</button>
       <button role="tab" aria-selected="false" data-w="keystones">Keystone’y</button>
@@ -317,24 +321,24 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 <section id="poradniki"><div class="wrap">
   <div class="head"><h2>Poradniki i ciekawostki</h2><p>Ciekawostki z notatek patcha 1.0.0. Pełne poradniki dodajemy po każdym filmie na kanale.</p></div>
   <div class="two">
-    <div class="gu"><h3>Poradniki</h3><p class="sub">Krótkie, każdy z numerem patcha i źródłem. Linki do filmów dodajemy, gdy film jest opublikowany.</p>
-      <details><summary>Pierwsza godzina: od zera bez stresu</summary><div class="gb"><p>Dziewięć rzeczy do zrobienia na starcie. To nasza rada z filmu, nie oficjalny przewodnik. Sprawdzamy ją w grze po premierze.</p><ol class="st"><li>Wybierz klasę po tym, jak chcesz walczyć (wręcz, z dystansu, z sługami), a nie po rankingach.</li><li>Wybierz ligę. Conquerors of Wraeclast ma zwykłą, Hardcore i Solo Self Found (bez handlu). Na początek weź zwykłą.</li><li>Zajrzyj do opcji: angielskie nazwy przedmiotów (używa ich większość poradników) i osobne pokazywanie Życia i Energy Shield.</li><li>Czytaj opisy: przytrzymaj Alt na przedmiocie, żeby zobaczyć rozszerzony opis. Podświetlone słowa wyjaśniają pojęcia.</li><li>Gemy to umiejętności, a gemy wsparcia je zmieniają (do pięciu na umiejętność). Gra podpowiada polecane.</li><li>Ucz się uników: turlaj się i patrz na zamach wroga, nie na jego pasek życia.</li><li>Zbieraj zapasy: w ligowych obszarach kampanii są małe skrytki. Zabij strażników, weź je i wróć do dowódcy najemników.</li><li>Pauzuj bez wstydu: na pauzie możesz sprawdzić ekwipunek, postać i umiejętności.</li><li>Zginąłeś? Otwórz nowe Death Recap.</li></ol><p>Po godzinie wystarczy klasa, jedna umiejętność i nawyk robienia uników.</p><p class="src">Źródła: notatki patcha 1.0.0 i strona wydania. Kroki to rada kanału, do sprawdzenia w grze po premierze. Filmy: <a href="https://www.youtube.com/watch?v=NxqnSfFfG6g&amp;t=204s" target="_blank" rel="noopener noreferrer">cały przegląd, rozdział Your first hour</a>, <a href="https://www.youtube.com/shorts/H0LDU0Bcw04" target="_blank" rel="noopener noreferrer">10 rzeczy przed pierwszym logowaniem</a>, <a href="https://www.youtube.com/watch?v=HDQddaDpSa0" target="_blank" rel="noopener noreferrer">boss na pauzie</a>, <a href="https://www.youtube.com/watch?v=j_7fQedTxM4" target="_blank" rel="noopener noreferrer">Death Recap</a> (angielski).</p></div></details>
+    <div class="gu"><h3>Poradniki</h3><p class="sub">Poradniki opierają się na notatkach patcha 1.0.0 i materiałach kanału. Weryfikacja porad w grze po premierze.</p>
+      <details id="pierwsza-godzina"><summary>Pierwsza godzina: od zera bez stresu</summary><div class="gb"><p>Dziewięć rzeczy do zrobienia na starcie. To nasza rada z filmu, nie oficjalny przewodnik. Sprawdzamy ją w grze po premierze.</p><ol class="st"><li>Wybierz klasę po tym, jak chcesz walczyć (wręcz, z dystansu, z sługami), a nie po rankingach.</li><li>Wybierz ligę. Conquerors of Wraeclast ma zwykłą, Hardcore i Solo Self Found (bez handlu). Na początek weź zwykłą.</li><li>Zajrzyj do opcji: angielskie nazwy przedmiotów (używa ich większość poradników) i osobne pokazywanie Życia i Energy Shield.</li><li>Czytaj opisy: przytrzymaj Alt na przedmiocie, żeby zobaczyć rozszerzony opis. Podświetlone słowa wyjaśniają pojęcia.</li><li>Gemy to umiejętności, a gemy wsparcia je zmieniają (do pięciu na umiejętność). Gra podpowiada polecane.</li><li>Ucz się uników: turlaj się i patrz na zamach wroga, nie na jego pasek życia.</li><li>Zbieraj zapasy: w ligowych obszarach kampanii są małe skrytki. Zabij strażników, weź je i wróć do dowódcy najemników.</li><li>Pauzuj bez wstydu: na pauzie możesz sprawdzić ekwipunek, postać i umiejętności.</li><li>Zginąłeś? Otwórz nowe Death Recap.</li></ol><p>Po godzinie wystarczy klasa, jedna umiejętność i nawyk robienia uników.</p><p class="src">Źródła: notatki patcha 1.0.0 i strona wydania. Kroki to rada kanału, do sprawdzenia w grze po premierze. Filmy: <a href="https://www.youtube.com/watch?v=NxqnSfFfG6g&amp;t=204s" target="_blank" rel="noopener noreferrer">cały przegląd, rozdział Your first hour</a>, <a href="https://www.youtube.com/shorts/H0LDU0Bcw04" target="_blank" rel="noopener noreferrer">10 rzeczy przed pierwszym logowaniem</a>, <a href="https://www.youtube.com/watch?v=HDQddaDpSa0" target="_blank" rel="noopener noreferrer">boss na pauzie</a>, <a href="https://www.youtube.com/watch?v=j_7fQedTxM4" target="_blank" rel="noopener noreferrer">Death Recap</a> (angielski).</p></div></details>
       <details><summary>Rattlecage: darmowy Spirit Gem</summary><div class="gb"><p>Rattlecage the Earthbreaker to boss w Trial of the Sekhemas. W 1.0 przy pierwszym pokonaniu upuszcza Uncut Spirit Gem. Liczy się tylko pierwsze zabicie, kolejne już nie dają tej nagrody.</p><p class="src">Patch 1.0.0, oficjalne notatki. Wg notatek, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
       <details><summary>Dual wield: średnia prędkość ataku</summary><div class="gb"><p>Gdy walczysz dwiema broniami, atak trafiający obiema naraz zawsze liczy średnią prędkość ataku z obu. Wcześniej działało to niespójnie zależnie od umiejętności. Umiejętności, które zmieniają broń między użyciami, nadal biorą prędkość broni, którą akurat uderzasz.</p><p class="src">Patch 1.0.0, oficjalne notatki. Wg notatek, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
       <details><summary>Ward i Honour w Sekhemas</summary><div class="gb"><p>W 1.0 w Trial of the Sekhemas obrażenia zadane Ward powodują utratę Honour. Honour to dodatkowy pasek zdrowia w próbie, a gdy spadnie do zera, próba się kończy (opis wg wcześniejszych wersji, może się różnić). Zanim zaatakujesz wroga ze Ward, sprawdź, czy musisz. Najpierw załatw tych bez niej.</p><p class="src">Patch 1.0.0, oficjalne notatki (zmiana). Opis Honour z wersji 0.5, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
       <details><summary>Omeny: Ritual i Abyss</summary><div class="gb"><p>Ritual: cztery omeny już nie wypadają (Chaotic Rarity, Chaotic Quantity, Chaotic Monsters, Chaotic Effectiveness). Poradnik, który każe ich szukać, jest stary.</p><p>Abyss: omeny Amanamu's Void wypadają tylko z szansą, nie zawsze. Wszystkie omeny z Abyss zależą od quantity, ale mają niższą bazową szansę na drop. Nie licz na gwarancję.</p><p class="src">Patch 1.0.0, oficjalne notatki. Wg notatek, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
       <details><summary>Spirit w 1.0: co się zmieniło</summary><div class="gb"><p>Skąd i ile Spirit: Rattlecage daje Uncut Spirit Gem za pierwsze zabicie. Unikat Alpha's Howl dostaje +60 do Spirit (wcześniej +100), istniejące egzemplarze można zmienić Divine Orbem. Guiding Palm of the Eye, Heart i Mind oraz Sacred Flame mają 50% mniej Spirit, Palm of the Dreamer ma 100% mniej. Dla już zdobytych przedmiotów ta zmiana nie obowiązuje.</p><p>Nie mylić z buffami zwierząt z Rite of the Passage (Wolf, Bear, Stag i inne). To osobny mechanizm i też został zmieniony w 1.0.</p><p class="src">Patch 1.0.0, oficjalne notatki. Wg notatek, do sprawdzenia w grze. Film: wkrótce.</p></div></details>
       <p class="sub"><a href="#planer">Otwórz planer</a> · <a href="#wiki">Przeglądaj wiki</a></p></div>
-    <div><h3>Co się zmieniło w 1.0</h3><p class="sub">Z oficjalnych notatek patcha 1.0.0 (link w sekcji Newsy). Sprawdzamy w grze po premierze.</p><dl class="fl" id="facts"></dl>
+    <div><h3>Co się zmieniło w 1.0</h3><p class="sub"><a href="aktualizacja-1-0.html">Przegląd zmian i źródła</a> · na podstawie notatek patcha 1.0.0.</p><dl class="fl"><dt>Kampania</dt><dd>Akty 5 i 6 zastępują interludia.</dd><dt>Death Recap</dt><dd>Podsumowanie obrażeń pomaga ustalić przyczynę śmierci.</dd><dt>Drzewko pasywne</dt><dd>Planer i wiki korzystają z eksportu 1.0.0.</dd></dl>
       <p class="sub" style="margin-top:22px" id="treefacts"></p></div>
   </div>
 </div></section>
 </div>
 
 <section id="newsy"><div class="wrap">
-  <div class="head"><h2>Newsy</h2></div>
+  <div class="head"><h2>Aktualizacje</h2></div>
   <div class="nw">
-    <h3>Patch 1.0.0</h3><p>Pełna lista zmian jest w oficjalnych notatkach. Nasze podsumowanie pojawi się tutaj po premierze. <a href="https://pathofexile2.com/community/post/683" rel="noopener">Oficjalne notatki</a></p>
+    <h3>Patch 1.0.0</h3><p><a href="aktualizacja-1-0.html">Co nowego w grze</a> · <a href="plan-rozwoju.html">Plan rozwoju Exile Dispatch</a></p>
     <h3 style="margin-top:28px">Nasze kanały</h3><p class="sub">YouTube po angielsku, TikTok po polsku. Wszystkie konta to Exile Dispatch.</p><p><span class="soc pill"><a href="https://www.youtube.com/@exiledispatch" rel="noopener" aria-label="YouTube: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.7 15.5v-7l6 3.5z"/></svg><em>YouTube</em></a><a href="https://www.tiktok.com/@exile.dispatch" rel="noopener" aria-label="TikTok: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .8.1V9.2a6 6 0 1 0 5.2 5.9V8.6a7.4 7.4 0 0 0 4.4 1.4V6.8a4.4 4.4 0 0 1-4.4-4.8z"/></svg><em>TikTok</em></a><a href="https://www.instagram.com/exiledispatch/" rel="noopener" aria-label="Instagram: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.200-1.700 4.800-4.900 4.900-1.300.1-1.600.1-4.800.1s-3.600 0-4.800-.1c-3.300-.1-4.800-1.700-4.900-4.900C2.200 15.600 2.200 15.200 2.200 12s0-3.600.1-4.800C2.400 3.900 4 2.400 7.200 2.300 8.400 2.200 8.800 2.200 12 2.200zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.200a3.200 3.200 0 1 1 0-6.400 3.200 3.200 0 0 1 0 6.400zm5.200-9.600a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/></svg><em>Instagram</em></a><a href="https://www.facebook.com/profile.php?id=61597226286088" rel="noopener" aria-label="Facebook: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0 0 24 12z"/></svg><em>Facebook</em></a><a href="https://x.com/ExileDispatch" rel="noopener" aria-label="X: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.200 2.300h3.300l-7.200 8.300 8.500 11.200h-6.700l-5.200-6.800-6 6.800H1.600l7.700-8.800L1.200 2.300H8l4.700 6.200zm-1.200 17.500h1.800L7 4.200H5z"/></svg><em>X</em></a></span></p>
   </div>
 </div></section>
@@ -346,9 +350,9 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
   <p><a href="zasady.html">Prywatność, cookies, regulamin i usuwanie treści</a> · <a href="https://github.com/noongarD/exile-dispatch/issues">Kontakt i zgłoszenia</a> · <a href="https://github.com/noongarD/exile-dispatch">Kod na GitHubie</a></p>
 </div></footer>
 
-<script src="tree-data.js"></script>
+<script src="tree-data.js?v=1.0.0"></script>
 <script src="glossary.js"></script>
-<script src="wiki-node.js"></script>
+<script src="wiki-node.js?v=1.0.0"></script>
 <script src="gems-data.js"></script>
 <script>
 (function(){
@@ -365,7 +369,7 @@ const gic=(ic,sz,cls)=>'<span class="ic '+(cls||'')+'" style="width:'+sz+'px;hei
 
 /* countdown */
 const launch=Date.UTC(2026,11,11,19,0,0);
-function tick(){let d=launch-Date.now();const el=$('#cd');if(d<=0){el.textContent='Już po premierze';return}
+function tick(){let d=launch-Date.now();const el=$('#cd');if(d<=0){el.hidden=true;return}
  const D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4),S=Math.floor(d%6e4/1e3);
  el.textContent=D+' d '+String(H).padStart(2,'0')+':'+String(M).padStart(2,'0')+':'+String(S).padStart(2,'0')}
 tick();setInterval(tick,1000);
@@ -383,7 +387,7 @@ N.forEach((n,i)=>{
 });
 const startFor=ci=>classStarts.get(ci)??-1;
 const ascStart={};N.forEach((n,i)=>{if(n[2]===5&&n[5])ascStart[n[5]]=i});
-const classAsc=cn=>Object.keys(T.asc).filter(k=>k.startsWith(cn)).sort();
+const classAsc=cn=>Object.keys(T.asc).filter(k=>k.startsWith(cn)&&ascStart[k]!==undefined).sort();
 const ascLabel=k=>T.asc[k]||('Ascendancy '+k.replace(/\D/g,'')+' (bez nazwy w danych)');
 let cls=0,asc='',alloc=new Set();
 const isStart=i=>i===startFor(cls)||i===ascStart[asc];
@@ -481,7 +485,7 @@ function toggle(i){
   if(hitN<0)return;let c=i;while(c!==-1&&!have.has(c)){alloc.add(c);c=prev.get(c)}
  }
  update()}
-const buildHash=()=>'#c='+cls+'&a='+asc+'&n='+[...alloc].map(i=>i.toString(36)).join('.');
+const buildHash=()=>'#v=2&c='+encodeURIComponent(CLS[cls].name)+'&a='+encodeURIComponent(asc)+'&n='+[...alloc].map(i=>T.ids[i]).join('.');
 function update(syncUrl=true){
  const m=[...alloc].filter(i=>!ascOf(i)&&N[i][2]!==5),as=[...alloc].filter(i=>ascOf(i)&&N[i][2]!==5);
  $('#pMain').textContent=m.length;$('#pAsc').textContent=as.length;$('#pKs').textContent=[...alloc].filter(i=>N[i][2]===2).length;
@@ -565,20 +569,20 @@ N.forEach((n,i)=>wikiGroups[n[2]===2?'keystones':n[2]===1?'notables':'passives']
 function wikiList(container, indices){
  const pageSize=40;
  let offset=0;
- container.innerHTML='<input class="q" type="search" placeholder="Szukaj po nazwie, typie lub efekcie" aria-label="Szukaj pasywów">'+
-  '<table class="tbl"><thead><tr><th aria-label="Ikona"></th><th>Węzeł</th><th>Efekt</th></tr></thead><tbody></tbody></table>'+
+ container.innerHTML='<table class="tbl"><thead><tr><th aria-label="Ikona"></th><th>Węzeł</th><th>Efekt</th></tr></thead><tbody></tbody></table>'+
   '<div class="wiki-pages"><button type="button">Poprzednia</button><button type="button">Następna</button><span role="status"></span></div>';
- const input=container.querySelector('input'),body=container.querySelector('tbody'),status=container.querySelector('[role=status]');
+ const body=container.querySelector('tbody'),status=container.querySelector('[role=status]');
  const [previous,next]=container.querySelectorAll('.wiki-pages button');
  function drawList(){
-  const q=input.value.trim().toLowerCase();
+  const q=wikiSearch.value.trim().toLowerCase();
   const list=q?indices.filter(i=>[nodeWiki.name(i),nodeWiki.kinds[N[i][2]],ascOf(i)?ascLabel(ascOf(i)):'',...N[i][4]]
-   .some(s=>s.toLowerCase().includes(q))):indices;
+   .some(s=>s.toLowerCase().includes(q))).sort((a,b)=>Number(nodeWiki.name(b).toLowerCase()===q)-Number(nodeWiki.name(a).toLowerCase()===q)):indices;
   const page=list.slice(offset,offset+pageSize);
   const rows=page.map(i=>{
    const n=N[i],type=nodeWiki.kinds[n[2]]+(n[5]?' · '+ascLabel(n[5]):'');
+   const url=nodeWiki.url(i)+(q?'&amp;szukaj='+encodeURIComponent(wikiSearch.value.trim()):'');
    return '<tr><td class="i">'+pic(n[7],44,n[2]===2?'k':n[2]===1?'n':'')+'</td>'+
-    '<td class="nm"><a href="'+nodeWiki.url(i)+'">'+esc(nodeWiki.name(i))+'</a><small>'+esc(type)+'</small></td>'+
+    '<td class="nm"><a href="'+url+'">'+esc(nodeWiki.name(i))+'</a><small>'+esc(type)+'</small></td>'+
     '<td class="mm" lang="en"></td></tr>';
   });
   effectGlossary.hide();
@@ -594,7 +598,6 @@ function wikiList(container, indices){
   next.disabled=offset+pageSize>=list.length;
   status.textContent=list.length?(offset+1)+'–'+Math.min(offset+pageSize,list.length)+' z '+list.length:'Brak wyników';
  }
- input.addEventListener('input',()=>{offset=0;drawList()});
  previous.onclick=()=>{offset-=pageSize;drawList();if(previous.disabled)next.focus()};
  next.onclick=()=>{offset+=pageSize;drawList();if(next.disabled)previous.focus()};
  drawList();
@@ -624,23 +627,18 @@ function wiki(w){const b=$('#wikiBody');effectGlossary.hide();
  else if(wikiGroups[w])wikiList(b,wikiGroups[w]);
  else{b.innerHTML='<p class="soon">Dalej w planach: gemy wsparcia, przedmioty bazowe, waluty i crafting, mechaniki endgame, słownik pojęć. Dane do pobrania z plików gry, kolejność ustalimy po premierze.</p>'}
 }
-document.querySelectorAll('.tabs [data-w]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs [data-w]').forEach(x=>x.setAttribute('aria-selected',x===b));wiki(b.dataset.w)}));
-wiki('classes');
-
-/* poradniki */
-const facts=[
-['Rattlecage the Earthbreaker','Pierwsze zabicie tego bossa daje Uncut Spirit Gem.'],
-['Dual wield','Szybkość ataku przy dwóch broniach liczona jest ze średniej z obu.'],
-['Jakość przedmiotów','Limit jakości to 50%, wcześniej 40%.'],
-['Sunder','100% bazowej szybkości ataku (było 40%) i 0,7 s dodatkowego czasu ataku.'],
-['Bossowie pinnacle lig','Dają 3 punkty Atlasu, wcześniej 6.'],
-['Ritual','Usunięto cztery omeny: Chaotic Rarity, Quantity, Monsters i Effectiveness.'],
-['Omeny Abyss','Działają tylko na szansę.'],
-['Delirium','Simulacrum Splinters wypadają od razu.'],
-['Akty 5 i 6','Pełna kampania ma sześć aktów. Akty 5 i 6 dodają razem 24 obszary i 18 nowych unikalnych bossów.'],
-['Alpha\'s Howl','Unikat daje teraz +60 do Spirit (było +100).']];
-$('#facts').innerHTML=facts.map(f=>'<dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd>').join('');
-
+const wikiSearch=$('#wiki-search');
+const wikiTabs=[...document.querySelectorAll('.tabs [data-w]')];
+let wikiTab='classes';
+function renderWiki(){
+ const searching=!!wikiSearch.value.trim();
+ wikiTabs.forEach(tab=>tab.setAttribute('aria-selected',!searching&&tab.dataset.w===wikiTab));
+ if(searching)wikiList($('#wikiBody'),N.map((_,i)=>i));else wiki(wikiTab);
+}
+wikiTabs.forEach(tab=>tab.addEventListener('click',()=>{wikiTab=tab.dataset.w;wikiSearch.value='';renderWiki()}));
+wikiSearch.addEventListener('input',renderWiki);
+wikiSearch.value=new URLSearchParams(location.search).get('szukaj')||'';
+renderWiki();
 
 /* import z Path of Building 2 */
 const idIdx=new Map((T.ids||[]).map((k,i)=>[k,i]));
@@ -674,7 +672,7 @@ async function importPob(){
  const ok=reachable();let cut=0;[...alloc].forEach(i=>{if(!ok.has(i)){alloc.delete(i);cut++}});
  update();
  const m=[...alloc].filter(i=>!ascOf(i)).length,a2=[...alloc].filter(i=>ascOf(i)).length;
- say('Zaimportowano '+m+' węzłów drzewka i '+a2+' ascendancy ('+CLS[ci].name+(ak?', '+T.asc[ak]:'')+').'+(unknown?' Pominięto '+unknown+' węzłów, których nie ma w naszych danych (wersja drzewka 0.5.5).':'')+(cut?' Pominięto '+cut+' węzłów bez połączenia ze startem.':'')+(other?' Pominięto '+other+' z innej ascendancy.':''));
+ say('Zaimportowano '+m+' węzłów drzewka i '+a2+' ascendancy ('+CLS[ci].name+(ak?', '+T.asc[ak]:'')+').'+(unknown?' Pominięto '+unknown+' węzłów bez odpowiednika w drzewku '+T.version+'.':'')+(cut?' Pominięto '+cut+' węzłów bez połączenia ze startem.':'')+(other?' Pominięto '+other+' z innej ascendancy.':''));
 }
 $('#pobGo').onclick=importPob;
 
@@ -697,8 +695,43 @@ document.querySelectorAll('.gu details').forEach((d,i)=>{const gb=d.querySelecto
  const c=document.createElement('div');c.className='cov';c.setAttribute('role','img');c.setAttribute('aria-label','Okładka poradnika: '+t);
  c.innerHTML='<svg viewBox="0 0 32 32" aria-hidden="true">'+GL[i%GL.length]+'</svg><b>'+esc(t)+'</b>';gb.insertBefore(c,gb.firstChild)});
 /* start */
-function restore(){const h=location.hash.slice(1);const m=h.match(/c=(\d+)&a=([^&]*)&n=([^#]*)/);
- if(m&&CLS[+m[1]]){cls=+m[1];selC.value=cls;fillAsc();asc=m[2];selA.value=asc;alloc=new Set(m[3].split('.').filter(Boolean).map(s=>parseInt(s,36)).filter(i=>i>=0&&i<N.length))}else{cls=1;selC.value=1;fillAsc()}}
+function restore(){
+ const params=new URLSearchParams(location.hash.slice(1));
+ const legacy=!params.has('v')&&params.has('n');
+ const current=params.get('v')==='2';
+ const savedClass=params.get('c');
+ const className=legacy&&/^\d+$/.test(savedClass)?T.legacy.classes[Number(savedClass)]:savedClass;
+ const index=CLS.findIndex(c=>c.name===className);
+ cls=index>=0&&(legacy||current)?index:CLS.findIndex(c=>c.name==='Witch');
+ const savedAsc=params.get('a')||'';
+ asc=classAsc(CLS[cls].name).includes(savedAsc)?savedAsc:'';
+ selC.value=cls;fillAsc();
+ if(!params.has('n'))return;
+ const message=$('#buildMsg');
+ message.hidden=false;
+ if(index<0||(!legacy&&!current)){message.textContent='Nie można odczytać tego linku do buildu.';return}
+ let missing=0,disconnected=0;
+ for(const token of new Set(params.get('n').split('.').filter(Boolean))){
+  const id=legacy?(/^[0-9a-z]+$/i.test(token)?T.legacy.ids[parseInt(token,36)]:undefined):token;
+  const i=idIdx.get(id);
+  if(i===undefined||skip(i)||N[i][2]===5||(ascOf(i)&&ascOf(i)!==asc)){missing++;continue}
+  alloc.add(i);
+ }
+ const connected=reachable();
+ for(const i of alloc)if(!connected.has(i)){alloc.delete(i);disconnected++}
+ const notes=[];
+ if(legacy)notes.push('Wczytano link z wersji 0.5.5.');
+ if(savedAsc&&!asc)notes.push('Ta ascendancy jest niedostępna w aktualnym drzewku.');
+ if(missing)notes.push('Pominięte pasywy niedostępne dla tego buildu: '+missing+'.');
+ if(disconnected)notes.push('Pominięte pasywy bez połączenia ze startem: '+disconnected+'.');
+ message.textContent=notes.join(' ');message.hidden=!notes.length;
+}
+function openFirstHour(){
+ if(location.hash==='#pierwsza-godzina')$('#pierwsza-godzina').open=true;
+}
+window.addEventListener('hashchange',openFirstHour);
+document.querySelector('.hero a[href="#pierwsza-godzina"]').addEventListener('click',()=>{$('#pierwsza-godzina').open=true});
+openFirstHour();
 restore();who();resize();goHome();update(false);
 const target=new URLSearchParams(location.search).get('wezel');
 const targetIndex=T.ids.indexOf(target);

@@ -1,5 +1,6 @@
 # Buduje atlasy ikon i dane drzewka/klejnotow z lokalnego eksportu gry.
 import json, os, re, sys
+from pathlib import Path
 from PIL import Image
 X = sys.argv[1]            # extract-20261210
 ROOT = sys.argv[2]         # site folder
@@ -63,6 +64,12 @@ for a in AS:
         asc[a['Id']] = nm
 data = {'ids': ids, 'nodes': nodes, 'edges': edges, 'classes': classes, 'starts': rootout, 'asc': asc,
         'bounds': [d['min_x'], d['min_y'], d['max_x'], d['max_y']], 'iconCols': 32, 'iconSize': 48}
+tree_path = Path(ROOT) / 'tree-data.js'
+data['version'] = (Path(ROOT) / 'data/ggg-export/VERSION').read_text(encoding='utf-8').splitlines()[0]
+if tree_path.exists():
+    previous = json.loads(tree_path.read_text(encoding='utf-8').strip().removeprefix('window.TREE=').removesuffix(';'))
+    if 'legacy' in previous:
+        data['legacy'] = previous['legacy']
 open(f'{ROOT}/tree-data.js', 'w', encoding='utf8').write('window.TREE=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';')
 print('wezly', len(nodes), 'z ikona', sum(1 for n in nodes if n[7] >= 0), 'unikalne ikony', len(icons))
 atlas(icons, 48, 32, f'{ROOT}/img/passives.webp')

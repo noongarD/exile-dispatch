@@ -22,11 +22,20 @@
   const article = document.querySelector('#node-article');
   if (!article) return;
   const byId = new Map(tree.ids.map((id, i) => [String(id), i]));
-  const id = new URLSearchParams(location.search).get('id');
+  const params = new URLSearchParams(location.search);
+  const id = params.get('id');
+  const search = params.get('szukaj');
+  if (search) {
+    const back = document.querySelector('#wiki-return');
+    back.href = 'index.html?szukaj=' + encodeURIComponent(search) + '#wiki';
+    back.textContent = 'Wróć do wyników wyszukiwania';
+  }
   const index = byId.get(id);
   if (index === undefined) {
     document.querySelector('h1').textContent = 'Nie znaleziono węzła';
-    article.textContent = 'Otwórz aktualne hasło z listy pasywów w wiki.';
+    article.textContent = tree.legacy?.ids.includes(id)
+      ? 'Ten pasyw był dostępny w eksporcie 0.5.5. Brakuje go w drzewku ' + tree.version + '.'
+      : 'Otwórz aktualne hasło z listy pasywów w wiki.';
     return;
   }
 
