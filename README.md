@@ -3,8 +3,8 @@
 Fan-made companion site for **Path of Exile 2** 1.0, built for the Exile Dispatch YouTube and TikTok channels:
 an interactive passive tree planner, a wiki, guides, trivia and build pages.
 
-> Status: live prototype. Guides come from the official 1.0.0 patch notes and are marked "to verify in game".
-> Builds are not published: drafts live in `drafts/` and stay off the site until tested in the game (1.0 launch: 11 December 2026).
+> Status: live prototype. Launch coverage draws on GGG's patch notes and announcements.
+> The build guide index links to poe.ninja league data and third-party guides. In-house drafts live in `drafts/` pending in-game testing.
 
 ## What it does
 
