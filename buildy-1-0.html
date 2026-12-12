@@ -3,70 +3,670 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Popularne buildy PoE 2 1.0 · Exile Dispatch</title>
-  <meta name="description" content="Popularne buildy Path of Exile 2 w lidze Conquerors of Wraeclast. Umiejętności graczy z poe.ninja, poradniki kampanii i konfiguracje na mapy.">
+  <title>Buildy PoE 2 1.0 · Exile Dispatch</title>
+  <meta name="description" content="Katalog buildów PoE 2 1.0. Znajdź poradniki do kampanii i map według klasy lub stylu gry.">
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="articles.css">
+  <link rel="stylesheet" href="builds.css">
+  <script src="builds.js" defer></script>
 </head>
-<body>
-<header><nav aria-label="Nawigacja"><a href="./">Exile Dispatch</a><a href="index.html#planer">Planer</a><a href="index.html#poradniki">Poradniki</a><a href="aktualizacja-1-0.html">Co nowego w 1.0</a></nav></header>
+<body class="build-page">
+<header>
+  <nav aria-label="Nawigacja">
+    <a class="build-brand" href="./">Exile Dispatch</a>
+    <a href="index.html#planer">Planer</a>
+    <a href="index.html#poradniki">Poradniki</a>
+    <a href="aktualizacja-1-0.html">Co nowego w 1.0</a>
+  </nav>
+</header>
 <main>
-  <h1>Popularne buildy PoE 2 1.0</h1>
-  <p>Wybierz styl gry i otwórz poradnik z gemami, sprzętem i drzewkiem. Linki do poe.ninja pokazują konfiguracje postaci z ligi.</p>
-  <p class="note"><strong>Conquerors of Wraeclast · Softcore z handlem.</strong> Odczyt <time datetime="2026-12-12">12 grudnia 2026</time>, około 108 tys. indeksowanych postaci. Procent przy nazwie to udział specjalizacji w całej próbce. Procenty przy umiejętnościach dotyczą postaci danej specjalizacji i mogą się nakładać. To wybory graczy z początku ligi. <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast">Aktualne dane poe.ninja</a></p>
-  <h2>Najczęściej wybierane specjalizacje</h2>
-  <div class="build-grid">
-    <article id="master-at-arms">
-      <h3>Charged Slash / Cyclone Master at Arms</h3>
-      <p class="note">Duelist · 15% postaci</p>
-      <p>Miecz i walka w zwarciu. Poradnik zaczyna od Bloodied Blade i Charged Slash, potem przechodzi na Cyclone i Worldcutter. W próbce specjalizacji Charged Slash miało 38%, a Cyclone 35%.</p>
-      <p><a href="https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter">Poradnik Ronarraya</a> · <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Master+at+Arms">Postacie Master at Arms</a></p>
-    </article>
-    <article id="infiltrator">
-      <h3>Freezing Trap / Concussive Trap Infiltrator</h3>
-      <p class="note">Shadow · 13% postaci</p>
-      <p>Freezing Trap zamraża cel, a Concussive Trap wykorzystuje zamrożenie do mocnego uderzenia. Umiejętności miały odpowiednio 58% i 46% w próbce Infiltratora.</p>
-      <p><a href="https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide">Poradnik Fubguna</a> · <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Infiltrator">Postacie Infiltratora</a></p>
-    </article>
-    <article id="acolyte-of-chayula">
-      <h3>Null Trap / Concussive Trap Acolyte of Chayula</h3>
-      <p class="note">Monk · 8% postaci</p>
-      <p>Wariant pułapek z obrażeniami chaosu. Jungroan używa Null Trap do rozbijania grup, a Concussive Trap przeciw mocniejszym celom. W próbce tej specjalizacji Concussive Trap miało 23%, a Null Trap 20%.</p>
-      <p><a href="https://mobalytics.gg/poe-2/builds/chaos-trapper-chayula-league-starter">Poradnik Jungroana</a> · <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Acolyte+of+Chayula">Postacie Acolyte of Chayula</a></p>
-    </article>
-    <article id="assassin">
-      <h3>Blade of Night / Viper Strike Assassin</h3>
-      <p class="note">Shadow · 8% postaci</p>
-      <p>Sztylety z Blade of Night do czyszczenia i Viper Strike jako opcją na bossów. Umiejętności miały 40% i 36% w próbce Assassina. Jeśli poradnik opiera rotację na Shroud, uwzględnij <a href="aktualizacja-1-0.html#hotfixy">tymczasowe ograniczenie z Hotfixa 4</a>.</p>
-      <p><a href="https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter">Poradnik SiahZ</a> · <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Assassin">Postacie Assassina</a></p>
-    </article>
-    <article id="infernalist">
-      <h3>Essence Drain / Contagion Infernalist</h3>
-      <p class="note">Witch · 6% postaci</p>
-      <p>Obrażenia chaosu rozchodzą się między wrogami dzięki Contagion. Essence Drain występowało u 30% Infernalistów w próbce. Poradnik pokazuje wariant z Blackflame Covenant. Dla pierwszej postaci autor wskazuje też prostszą wersję Lich.</p>
-      <p><a href="https://mobalytics.gg/poe-2/profile/deadrabb1t/builds/1-0-edc-blackflame-infernalist-league-starter-level-1-to-endgame">Poradnik DEADRABB1T</a> · <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Infernalist">Postacie Infernalisty</a></p>
-    </article>
-    <article id="knight">
-      <h3>Charged Slash / Cyclone Knight</h3>
-      <p class="note">Duelist · 6% postaci</p>
-      <p>Charged Slash miało 57%, a Cyclone 33% w próbce Knighta. Big Ducks opisuje rozwijany wariant Cyclone pod wysoki blok. Przed zakupami sprawdź wymagane unikaty w poradniku.</p>
-      <p><a href="https://mobalytics.gg/poe-2/builds/bigducks-duelist-cyclone">Poradnik Big Ducks</a> · <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Knight">Postacie Knighta</a></p>
-    </article>
-    <article id="deadeye">
-      <h3>Ice Shot / Snipe Deadeye</h3>
-      <p class="note">Ranger · 5% postaci</p>
-      <p>Ice Shot do grup i Snipe na pojedynczy cel. W próbce Deadeye umiejętności miały 61% i 57%. Poradnik kampanii prowadzi od Lightning Arrow i Lightning Rod do przesiadki na Ice Shot.</p>
-      <p><a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide">Kampania według Fubguna</a> · <a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye">Konfiguracja na mapy</a> · <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Deadeye">Postacie Deadeye</a></p>
-    </article>
+  <div class="build-hero">
+    <div>
+      <p class="build-league">Conquerors of Wraeclast · Softcore z handlem</p>
+      <h1>Buildy PoE 2 <span>1.0</span></h1>
+      <p>Wybierz klasę albo styl gry. Poradniki prowadzą przez kampanię, pierwsze mapy lub przesiadkę na docelowy build.</p>
+    </div>
+    <div class="build-hero-art" aria-hidden="true">
+      <img src="img/builds/infiltrator.webp" width="416" height="416" alt="">
+      <img src="img/builds/master-at-arms.webp" width="416" height="416" alt="">
+      <img src="img/builds/deadeye.webp" width="416" height="416" alt="">
+    </div>
   </div>
-  <h2>Trzy inne opcje na pierwszą postać</h2>
-  <ul>
-    <li><strong>Essence Drain / Contagion Lich.</strong> Czarująca Witch. Do pojedynczych celów dołóż Dark Effigy i Despair. <a href="https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit">Poradnik DEADRABB1T</a></li>
-    <li><strong>Shield Wall Warbringer.</strong> Warrior z tarczą. Przy wymianie sprzętu zacznij od tarczy. <a href="https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide">Poradnik Maxroll</a></li>
-    <li><strong>Permafrost Bolts Witchhunter.</strong> Mercenary z kuszą. Zamrażaj wrogów i zużywaj zamrożenie przez Fragmentation Rounds. <a href="https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide">Poradnik aer0</a></li>
-  </ul>
-  <p class="note">Opisy opierają się na statystykach i poradnikach autorów. Exile Dispatch nie testował tych konfiguracji w grze.</p>
-  <p><a href="index.html#planer">Otwórz planer drzewka 1.0</a> · <a href="aktualizacja-1-0.html#hotfixy">Sprawdź poprawki po premierze</a></p>
+  <form class="build-filters" aria-label="Filtry buildów" hidden>
+    <label>Szukaj <input name="search" type="search" placeholder="np. Cyclone lub Lich"></label>
+    <label>Klasa
+      <select name="character">
+        <option value="">Wszystkie klasy</option>
+        <option>Druid</option>
+        <option>Duelist</option>
+        <option>Huntress</option>
+        <option>Mercenary</option>
+        <option>Monk</option>
+        <option>Ranger</option>
+        <option>Shadow</option>
+        <option>Sorceress</option>
+        <option>Warrior</option>
+        <option>Witch</option>
+      </select>
+    </label>
+    <label>Styl gry
+      <select name="style">
+        <option value="">Wszystkie style</option>
+        <option>Ataki dystansowe</option>
+        <option>Czary</option>
+        <option>Miniony</option>
+        <option>Pułapki</option>
+        <option>Zwarcie</option>
+      </select>
+    </label>
+    <button type="reset">Wyczyść</button>
+    <output aria-live="polite"></output>
+  </form>
+  <details class="build-sources">
+    <summary>Co oznaczają procenty i skąd pochodzą buildy?</summary>
+    <p>Procent przy karcie to udział ascendancy wśród 108 140 postaci indeksowanych przez poe.ninja w Conquerors Softcore w odczycie z <time datetime="2026-12-12">12 grudnia 2026</time>. Udział dotyczy całej specjalizacji. Każdy link poe.ninja otwiera aktualne postacie danej specjalizacji.</p>
+    <p>Opisy opracowaliśmy na podstawie poradników autorów i danych ligi. Konfiguracje czekają na testy Exile Dispatch w grze.</p>
+    <p><a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast">Dane poe.ninja</a> · <a href="https://mobalytics.gg/poe-2/starter-builds">Mobalytics</a> · <a href="https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list">Maxroll</a> · <a href="https://poe2source.com/builds">PoE Source</a> · <a href="https://www.poebuilds.cc/poe2">PoEBuilds.cc</a></p>
+  </details>
+  <p class="build-empty" hidden>Brak buildów pasujących do tych filtrów.</p>
+  <section class="build-section" aria-labelledby="popularne">
+    <h2 id="popularne">Najczęściej wybierane ascendancy</h2>
+    <div class="build-grid">
+      <article class="build-card" id="master-at-arms" data-class="Duelist" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/master-at-arms.webp" width="416" height="416" alt="" decoding="async">
+          <div>
+            <p class="build-ascendancy">Master at Arms <span class="build-share" title="Udział ascendancy w lidze">· 15% ligi</span></p>
+            <h3>Charged Slash / Cyclone</h3>
+            <p class="build-meta">Duelist</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Kampania → mapy</span></p>
+          <p>Dwuręczny miecz. W kampanii zacznij od Bloodied Blade i Charged Slash, potem dołóż Cyclone i Worldcutter.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter">Mobalytics · Ronarray</a>
+          <a href="https://www.youtube.com/watch?v=XUIGGkWFEbI">P4wnyhof na YouTube</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Master+at+Arms" aria-label="Postacie Master at Arms na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="infiltrator" data-class="Shadow" data-style="Pułapki">
+        <div class="build-card-heading">
+          <img src="img/builds/infiltrator.webp" width="416" height="416" alt="" decoding="async">
+          <div>
+            <p class="build-ascendancy">Infiltrator <span class="build-share" title="Udział ascendancy w lidze">· 13% ligi</span></p>
+            <h3>Freezing Trap / Concussive Trap</h3>
+            <p class="build-meta">Shadow</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Pułapki</span><span>Kampania → mapy</span></p>
+          <p>Freezing Trap zamraża cel. Concussive Trap wykorzystuje zamrożenie do mocnego uderzenia.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide">Mobalytics · Fubgun</a>
+          <a href="https://mobalytics.gg/poe-2/builds/allie-s-trapper-starting-guide">Mobalytics · Allie</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Infiltrator" aria-label="Postacie Infiltrator na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="acolyte-of-chayula" data-class="Monk" data-style="Pułapki">
+        <div class="build-card-heading">
+          <img src="img/builds/acolyte-of-chayula.webp" width="416" height="416" alt="" decoding="async">
+          <div>
+            <p class="build-ascendancy">Acolyte of Chayula <span class="build-share" title="Udział ascendancy w lidze">· 8% ligi</span></p>
+            <h3>Null Trap / Concussive Trap</h3>
+            <p class="build-meta">Monk</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Pułapki</span><span>Kampania → mapy</span></p>
+          <p>Null Trap zadaje obrażenia chaosu grupom, a Concussive Trap pomaga przeciw mocniejszym celom.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/chaos-trapper-chayula-league-starter">Mobalytics · Jungroan</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Acolyte+of+Chayula" aria-label="Postacie Acolyte of Chayula na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="assassin" data-class="Shadow" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/assassin.webp" width="416" height="416" alt="" decoding="async">
+          <div>
+            <p class="build-ascendancy">Assassin <span class="build-share" title="Udział ascendancy w lidze">· 8% ligi</span></p>
+            <h3>Blade of Night / Viper Strike</h3>
+            <p class="build-meta">Shadow</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Kampania → mapy</span></p>
+          <p>Dwa sztylety. Blade of Night służy do czyszczenia grup, a Viper Strike do mocniejszych celów. Zobacz <a href="aktualizacja-1-0.html#hotfixy">poprawki dotyczące Shroud</a>.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter">Mobalytics · Lazy Exile</a>
+          <a href="https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter">Mobalytics · SiahZ</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Assassin" aria-label="Postacie Assassin na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="infernalist" data-class="Witch" data-style="Czary">
+        <div class="build-card-heading">
+          <img src="img/builds/infernalist.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Infernalist <span class="build-share" title="Udział ascendancy w lidze">· 6% ligi</span></p>
+            <h3>Essence Drain / Contagion</h3>
+            <p class="build-meta">Witch</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Czary</span><span>Kampania → mapy</span></p>
+          <p>Contagion roznosi obrażenia w czasie między wrogami. Poradnik pokazuje przejście na wariant oparty na Blackflame Covenant.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/profile/deadrabb1t/builds/1-0-edc-blackflame-infernalist-league-starter-level-1-to-endgame">Mobalytics · DEADRABB1T</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Infernalist" aria-label="Postacie Infernalist na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="knight" data-class="Duelist" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/knight.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Knight <span class="build-share" title="Udział ascendancy w lidze">· 6% ligi</span></p>
+            <h3>Cyclone / Echoing Strikes</h3>
+            <p class="build-meta">Duelist</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Przesiadka na mapach</span></p>
+          <p>Plan pod wysoki blok z Svalinn i Giant’s Blood. Przed zakupami sprawdź aktualną listę wymaganego sprzętu.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/bigducks-duelist-cyclone">Mobalytics · Big Ducks</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Knight" aria-label="Postacie Knight na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="deadeye" data-class="Ranger" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/deadeye.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Deadeye <span class="build-share" title="Udział ascendancy w lidze">· 5% ligi</span></p>
+            <h3>Ice Shot / Snipe</h3>
+            <p class="build-meta">Ranger</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Ice Shot czyści grupy, Snipe służy do walki z pojedynczym celem. W kampanii zaczynasz od Lightning Arrow i Lightning Rod.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide">Mobalytics · Fubgun – kampania</a>
+          <a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye">Mobalytics · Fubgun – mapy</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Deadeye" aria-label="Postacie Deadeye na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="build-section" aria-labelledby="pozostale">
+    <h2 id="pozostale">Więcej buildów i wariantów</h2>
+    <div class="build-grid">
+      <article class="build-card" id="essence-drain-lich" data-class="Witch" data-style="Czary">
+        <div class="build-card-heading">
+          <img src="img/builds/lich.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Lich <span class="build-share" title="Udział ascendancy w lidze">· 3% ligi</span></p>
+            <h3>Essence Drain / Contagion</h3>
+            <p class="build-meta">Witch</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Czary</span><span>Kampania → mapy</span></p>
+          <p>Obrażenia chaosu w czasie. Na pojedyncze cele poradnik DEADRABB1T dokłada Dark Effigy i Despair.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit">Mobalytics · DEADRABB1T</a>
+          <a href="https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Lich" aria-label="Postacie Lich na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="shield-wall-warbringer" data-class="Warrior" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/warrior.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Warbringer <span class="build-share" title="Udział ascendancy w lidze">· 1,0% ligi</span></p>
+            <h3>Shield Wall</h3>
+            <p class="build-meta">Warrior</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Kampania → mapy</span></p>
+          <p>Walka oparta na tarczy. Przy ulepszaniu sprzętu zacznij od tarczy, która wpływa na obrażenia Shield Wall.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Warbringer" aria-label="Postacie Warbringer na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="permafrost-witchhunter" data-class="Mercenary" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/witchhunter.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Witchhunter <span class="build-share" title="Udział ascendancy w lidze">· 0,9% ligi</span></p>
+            <h3>Permafrost Bolts</h3>
+            <p class="build-meta">Mercenary</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Zamrażaj wrogów kuszą. Fragmentation Rounds zużywa zamrożenie, aby zadać dodatkowe obrażenia.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Witchhunter" aria-label="Postacie Witchhunter na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="grenade-tactician" data-class="Mercenary" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/tactician.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Tactician <span class="build-share" title="Udział ascendancy w lidze">· 3% ligi</span></p>
+            <h3>Explosive Grenade</h3>
+            <p class="build-meta">Mercenary</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Kampania na granatach z kuszy. Poradnik rozpisuje rozwój od początku gry do pierwszych map.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://poe2source.com/build-guides/grenade-gemling">PoE Source</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Tactician" aria-label="Postacie Tactician na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="stormblast-tactician" data-class="Mercenary" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/tactician.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Tactician <span class="build-share" title="Udział ascendancy w lidze">· 3% ligi</span></p>
+            <h3>Stormblast Bolts</h3>
+            <p class="build-meta">Mercenary</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Błyskawiczna kusza dla graczy, którzy wolą bełty od granatów. Poradnik rozpisuje gemy i sprzęt pod Stormblast Bolts.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/stormblast-bolts-tactician">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Tactician" aria-label="Postacie Tactician na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="minion-spirit-walker" data-class="Huntress" data-style="Miniony">
+        <div class="build-card-heading">
+          <img src="img/builds/spirit-walker.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Spirit Walker <span class="build-share" title="Udział ascendancy w lidze">· 2% ligi</span></p>
+            <h3>Minion Army</h3>
+            <p class="build-meta">Huntress</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Miniony</span><span>Kampania → mapy</span></p>
+          <p>Wariant Huntress oparty na przywołanych jednostkach. Poradnik rozpisuje rozwój armii i rezerwację Spirit.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Spirit+Walker" aria-label="Postacie Spirit Walker na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="spear-spirit-walker" data-class="Huntress" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/spirit-walker.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Spirit Walker <span class="build-share" title="Udział ascendancy w lidze">· 2% ligi</span></p>
+            <h3>Lightning Spear</h3>
+            <p class="build-meta">Huntress</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Lightning Spear na grupy. Poradnik używa Explosive Spear do mocniejszych celów i pokazuje grę z włócznią oraz puklerzem.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://poe2source.com/build-guides/twister-huntress">PoE Source</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Spirit+Walker" aria-label="Postacie Spirit Walker na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="entangle-oracle" data-class="Druid" data-style="Czary">
+        <div class="build-card-heading">
+          <img src="img/builds/oracle.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Oracle <span class="build-share" title="Udział ascendancy w lidze">· 0,8% ligi</span></p>
+            <h3>Entangle / Plants</h3>
+            <p class="build-meta">Druid</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Czary</span><span>Kampania → mapy</span></p>
+          <p>Kombinacja roślin i deszczu. Entangle zatrzymuje grupy, a Thunderstorm wspiera rozrastanie roślin.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/deadrabbit-spellcaster-druid">Mobalytics · DEADRABB1T</a>
+          <a href="https://maxroll.gg/poe2/build-guides/entangle-oracle-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Oracle" aria-label="Postacie Oracle na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="poisonburst-pathfinder" data-class="Ranger" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/pathfinder.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Pathfinder <span class="build-share" title="Udział ascendancy w lidze">· 2% ligi</span></p>
+            <h3>Poisonburst Arrow</h3>
+            <p class="build-meta">Ranger</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Łuk z trucizną. Rozwijaj obrażenia fizyczne i chaos, a przed przesiadką na obrażenia żywiołów sprawdź wymagane rękawice.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Pathfinder" aria-label="Postacie Pathfinder na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="poisonburst-acolyte" data-class="Monk" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/acolyte-of-chayula.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Acolyte of Chayula <span class="build-share" title="Udział ascendancy w lidze">· 8% ligi</span></p>
+            <h3>Poisonburst Arrow</h3>
+            <p class="build-meta">Monk</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Wariant Monka z łukiem. Poisonburst Arrow i Plague Bearer służą do grup, a na bossów dochodzą umiejętności roślinne.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://poe2source.com/build-guides/poisonburst-arrow-acolyte-of-chayula">PoE Source</a>
+          <a href="https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Acolyte+of+Chayula" aria-label="Postacie Acolyte of Chayula na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="lightning-spear-amazon" data-class="Huntress" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/amazon.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Amazon <span class="build-share" title="Udział ascendancy w lidze">· 0,9% ligi</span></p>
+            <h3>Lightning Spear</h3>
+            <p class="build-meta">Huntress</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Włócznia z obrażeniami od błyskawic. Aktualizuj broń w trakcie kampanii i korzystaj z rozpiski gemów pod kolejne etapy.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/lightning-spear-amazon">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Amazon" aria-label="Postacie Amazon na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="falling-thunder-martial-artist" data-class="Monk" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/martial-artist.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Martial Artist <span class="build-share" title="Udział ascendancy w lidze">· 2% ligi</span></p>
+            <h3>Falling Thunder</h3>
+            <p class="build-meta">Monk</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Kampania → mapy</span></p>
+          <p>Walka w zwarciu z mocnymi uderzeniami Falling Thunder. Zwróć uwagę na generowanie Power Charges między atakami.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Martial+Artist" aria-label="Postacie Martial Artist na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="whirling-martial-artist" data-class="Monk" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/martial-artist.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Martial Artist <span class="build-share" title="Udział ascendancy w lidze">· 2% ligi</span></p>
+            <h3>Whirling Assault</h3>
+            <p class="build-meta">Monk</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Kampania → mapy</span></p>
+          <p>Kostur i ataki obszarowe. Sprawdź bieżący wariant Maxroll, który osobno kataloguje starszą konfigurację Hollow Form.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Martial+Artist" aria-label="Postacie Martial Artist na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="minion-infernalist" data-class="Witch" data-style="Miniony">
+        <div class="build-card-heading">
+          <img src="img/builds/infernalist.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Infernalist <span class="build-share" title="Udział ascendancy w lidze">· 6% ligi</span></p>
+            <h3>Minion Army</h3>
+            <p class="build-meta">Witch</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Miniony</span><span>Kampania → mapy</span></p>
+          <p>Wariant Witch nastawiony na armię i rozkazy dla minionów. Dobieraj Spirit do zestawu przywoływanych jednostek.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/minion-army-infernalist-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Infernalist" aria-label="Postacie Infernalist na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="minion-lich" data-class="Witch" data-style="Miniony">
+        <div class="build-card-heading">
+          <img src="img/builds/lich.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Lich <span class="build-share" title="Udział ascendancy w lidze">· 3% ligi</span></p>
+            <h3>Minion Army</h3>
+            <p class="build-meta">Witch</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Miniony</span><span>Kampania → mapy</span></p>
+          <p>Wariant Lich na armię zamiast czaru Essence Drain. Sprawdź kolejność przywołań i koszt rezerwacji Spirit przy zmianie sprzętu.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/minion-army-lich-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Lich" aria-label="Postacie Lich na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="minion-varashta" data-class="Sorceress" data-style="Miniony">
+        <div class="build-card-heading">
+          <img src="img/builds/disciple-of-varashta.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Disciple of Varashta <span class="build-share" title="Udział ascendancy w lidze">· 0,4% ligi</span></p>
+            <h3>Minion Army / Djinn</h3>
+            <p class="build-meta">Sorceress</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Miniony</span><span>Kampania → mapy</span></p>
+          <p>Sorceress z przywołaniami. Poradnik omawia dobór minionów i rozwój specjalizacji opartej na dżinach.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Disciple+of+Varashta" aria-label="Postacie Disciple of Varashta na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="earthshatter-warbringer" data-class="Warrior" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/warrior.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Warbringer <span class="build-share" title="Udział ascendancy w lidze">· 1,0% ligi</span></p>
+            <h3>Earthshatter</h3>
+            <p class="build-meta">Warrior</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Kampania → mapy</span></p>
+          <p>Dwuręczna maczuga. Earthshatter stawia filary, a Infernal Cry pomaga je rozbić podczas czyszczenia grup.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://poe2source.com/build-guides/earthshatter-warbringer">PoE Source</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Warbringer" aria-label="Postacie Warbringer na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="boneshatter-titan" data-class="Warrior" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/titan.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Titan <span class="build-share" title="Udział ascendancy w lidze">· 1% ligi</span></p>
+            <h3>Boneshatter</h3>
+            <p class="build-meta">Warrior</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Kampania</span></p>
+          <p>Ścieżka kampanii dla Titana na ogłuszenia. Poradnik prowadzi przez etapy wymiany broni i doboru gemów.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/boneshatter-titan-leveling-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Titan" aria-label="Postacie Titan na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="arc-stormweaver" data-class="Sorceress" data-style="Czary">
+        <div class="build-card-heading">
+          <img src="img/builds/stormweaver.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Stormweaver <span class="build-share" title="Udział ascendancy w lidze">· 2% ligi</span></p>
+            <h3>Arc</h3>
+            <p class="build-meta">Sorceress</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Czary</span><span>Kampania → mapy</span></p>
+          <p>Łańcuchowe błyskawice na grupy przeciwników. Zobacz w poradniku osobne ustawienia do czyszczenia i walk z pojedynczym celem.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/arc-stormweaver-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Stormweaver" aria-label="Postacie Stormweaver na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="ember-stormweaver" data-class="Sorceress" data-style="Czary">
+        <div class="build-card-heading">
+          <img src="img/builds/stormweaver.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Stormweaver <span class="build-share" title="Udział ascendancy w lidze">· 2% ligi</span></p>
+            <h3>Ember Fusillade</h3>
+            <p class="build-meta">Sorceress</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Czary</span><span>Kampania → mapy</span></p>
+          <p>Po otwarciu kampanii na Spark poradnik przechodzi na Ember Fusillade i Orb of Storms.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://poe2source.com/build-guides/spark-stormweaver">PoE Source</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Stormweaver" aria-label="Postacie Stormweaver na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="frost-wall-chronomancer" data-class="Sorceress" data-style="Czary">
+        <div class="build-card-heading">
+          <img src="img/builds/chronomancer.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Chronomancer <span class="build-share" title="Udział ascendancy w lidze">· 1% ligi</span></p>
+            <h3>Ember Fusillade / Frost Wall</h3>
+            <p class="build-meta">Sorceress</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Czary</span><span>Kampania</span></p>
+          <p>Trasa Fubguna używa Ember Fusillade przed odblokowaniem Frost Wall. Autor proponuje przejście na Stormweaver pod koniec kampanii.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://mobalytics.gg/poe-2/builds/sorceress-league-starter-leveling-guide">Mobalytics · Fubgun</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Chronomancer" aria-label="Postacie Chronomancer na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="lightning-arrow-deadeye" data-class="Ranger" data-style="Ataki dystansowe">
+        <div class="build-card-heading">
+          <img src="img/builds/deadeye.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Deadeye <span class="build-share" title="Udział ascendancy w lidze">· 5% ligi</span></p>
+            <h3>Lightning Arrow</h3>
+            <p class="build-meta">Ranger</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Ataki dystansowe</span><span>Kampania → mapy</span></p>
+          <p>Wariant łucznika, który zostaje przy błyskawicach. Lightning Arrow czyści grupy, a Lightning Rod wspiera walkę z bossami.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://poe2source.com/build-guides/lightning-arrow-deadeye">PoE Source</a>
+          <a href="https://maxroll.gg/poe2/build-guides/lightning-arrow-deadeye">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Deadeye" aria-label="Postacie Deadeye na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="walking-calamity-shaman" data-class="Druid" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/shaman.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Shaman <span class="build-share" title="Udział ascendancy w lidze">· 1% ligi</span></p>
+            <h3>Walking Calamity</h3>
+            <p class="build-meta">Druid</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Kampania → mapy</span></p>
+          <p>Druid w formie niedźwiedzia. Poradnik pokazuje, jak generować Glory potrzebne do Walking Calamity.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/walking-calamity-shaman-build-guide">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Shaman" aria-label="Postacie Shaman na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="thorns-ritualist" data-class="Huntress" data-style="Zwarcie">
+        <div class="build-card-heading">
+          <img src="img/builds/ritualist.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Ritualist <span class="build-share" title="Udział ascendancy w lidze">· 0,4% ligi</span></p>
+            <h3>Thorns</h3>
+            <p class="build-meta">Huntress</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Zwarcie</span><span>Przesiadka na mapach</span></p>
+          <p>Docelowy wariant wymaga dwóch pierścieni Prized Pain. Poradnik prowadzi kampanię jako Spirit Walker.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/thorns-ritualist">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Ritualist" aria-label="Postacie Ritualist na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+      <article class="build-card" id="comet-oracle" data-class="Druid" data-style="Czary">
+        <div class="build-card-heading">
+          <img src="img/builds/oracle.webp" width="416" height="416" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="build-ascendancy">Oracle <span class="build-share" title="Udział ascendancy w lidze">· 0,8% ligi</span></p>
+            <h3>Frostbolt / Cast on Crit Comet</h3>
+            <p class="build-meta">Druid</p>
+          </div>
+        </div>
+        <div class="build-card-body">
+          <p class="build-tags"><span>Czary</span><span>Przesiadka na mapach</span></p>
+          <p>Comet wyzwalany trafieniami krytycznymi. Przed zmianą sprawdź w poradniku progi krytyka i sposoby generowania energii.</p>
+        </div>
+        <div class="build-links">
+          <a href="https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle">Maxroll</a>
+          <a class="build-ladder" href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Oracle" aria-label="Postacie Oracle na poe.ninja">poe.ninja</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <footer class="build-footer">
+    <p><a href="index.html#planer">Planer drzewka 1.0</a> · <a href="aktualizacja-1-0.html#hotfixy">Poprawki po premierze</a></p>
+    <p class="note">Ilustracje postaci © Grinding Gear Games. <a href="https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0">Oficjalny eksport drzewka</a></p>
+  </footer>
 </main>
 </body>
 </html>

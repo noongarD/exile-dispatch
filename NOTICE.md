@@ -8,6 +8,9 @@ This product isn't affiliated with or endorsed by Grinding Gear Games in any way
   developers ([poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export)).
   It stays their property and keeps their terms.
 - Path of Exile and all game artwork, icons, names and text belong to Grinding Gear Games.
-  The icon sheets and data in `img/`, `tree-data.js` and `gems-data.js` were generated from the author's own
+  Build card portraits in `img/builds/` are resized crops of the `background-*` atlases from the
+  [official 1.0.0 tree export](https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0).
+  Cards for Warbringer use the Warrior portrait because the export uses the same illustration for both.
+  The other icon sheets and data in `img/`, `tree-data.js` and `gems-data.js` were generated from the author's own
   game installation and are published on the author's responsibility. Grinding Gear Games gave no permission.
   They will be removed on request of the rights holder: open an issue or write to the repository owner.

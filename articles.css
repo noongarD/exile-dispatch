@@ -13,7 +13,3 @@ li+li{margin-top:8px}
 a{color:#efc76f;text-underline-offset:.18em}
 a:focus-visible{outline:2px solid #efc76f;outline-offset:3px}
 .note{color:#c0af94}
-.build-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
-.build-grid article{min-width:0;padding:16px;border:1px solid #51402b;background:#181410}
-.build-grid h3{margin:0;color:#e4d9bf;font:700 19px/1.3 "Cinzel",Georgia,serif}
-.build-grid p:last-child{margin-bottom:0}

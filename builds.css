@@ -1,0 +1,359 @@
+.build-page {
+  --gold: #efc76f;
+  --muted: #c9b99d;
+  --line: #52402d;
+  background: #120f0d;
+  font-size: 17px;
+}
+
+.build-page nav,
+.build-page main {
+  max-width: 1580px;
+  padding-inline: clamp(16px, 3vw, 48px);
+}
+
+.build-page nav {
+  align-items: center;
+}
+
+.build-page .build-brand {
+  font: 700 16px/1.3 "Cinzel", Georgia, serif;
+  margin-right: auto;
+  text-decoration: none;
+}
+
+.build-page main {
+  padding-top: 24px;
+}
+
+.build-page [hidden] {
+  display: none !important;
+}
+
+.build-hero {
+  isolation: isolate;
+  position: relative;
+  min-height: 270px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding: clamp(20px, 3.2vw, 48px);
+  border: 1px solid var(--line);
+  background: radial-gradient(ellipse at 75% 15%, #3b251c, transparent 64%), #1a1510;
+}
+
+.build-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #1a1510 30%, #1a1510e8 43%, transparent 76%);
+}
+
+.build-hero h1 {
+  font-size: clamp(36px, 6vw, 77px);
+  margin: 8px 0 12px;
+}
+
+.build-hero h1 span,
+.build-league {
+  color: var(--gold);
+}
+
+.build-league {
+  font-weight: 600;
+}
+
+.build-hero p {
+  max-width: 42ch;
+  margin: 0;
+}
+
+.build-hero-art {
+  position: absolute;
+  z-index: -2;
+  right: -2%;
+  top: 50%;
+  width: 61%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  pointer-events: none;
+}
+
+.build-hero-art img {
+  width: 39%;
+  height: auto;
+  margin-left: -9%;
+  opacity: .73;
+}
+
+.build-hero-art img:nth-child(2) {
+  position: relative;
+  z-index: 1;
+  width: 50%;
+  opacity: 1;
+}
+
+.build-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)) auto auto;
+  gap: 12px;
+  align-items: end;
+  padding: 16px 0 0;
+}
+
+.build-filters label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  color: var(--muted);
+}
+
+.build-filters input,
+.build-filters select,
+.build-filters button {
+  min-height: 44px;
+  min-width: 0;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #211a15;
+  color: #eee0c4;
+  color-scheme: dark;
+  font: inherit;
+}
+
+.build-filters input::placeholder {
+  color: var(--muted);
+}
+
+.build-filters button,
+.build-sources summary {
+  cursor: pointer;
+}
+
+.build-filters :focus-visible,
+.build-sources summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.build-filters output {
+  min-width: 7ch;
+  align-self: end;
+  padding: 8px 0;
+  color: var(--muted);
+  white-space: nowrap;
+  text-align: right;
+}
+
+.build-sources {
+  margin: 12px 0 22px;
+  color: var(--muted);
+}
+
+.build-sources summary {
+  width: fit-content;
+  max-width: 100%;
+}
+
+.build-sources p {
+  max-width: 85ch;
+}
+
+.build-page .build-section h2 {
+  margin: 28px 0 12px;
+  padding-top: 12px;
+  font-size: clamp(19px, 2.8vw, 26px);
+}
+
+.build-page .build-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 324px), 1fr));
+  gap: clamp(12px, 1.4vw, 22px);
+}
+
+.build-page .build-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: linear-gradient(155deg, #251c16, #181411 62%);
+  overflow: hidden;
+}
+
+.build-card-heading {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: 162px;
+  padding: 18px 16px 12px;
+  border-bottom: 1px solid #392e23;
+  overflow: hidden;
+}
+
+.build-card-heading::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #251c16 23%, #251c16ee 37%, #251c164a 68%, transparent);
+}
+
+.build-card-heading img {
+  position: absolute;
+  z-index: -2;
+  top: 50%;
+  right: -10px;
+  transform: translateY(-50%);
+  width: clamp(140px, 51%, 210px);
+  height: auto;
+}
+
+.build-card-heading > div {
+  max-width: min(81%, 21ch);
+}
+
+.build-card .build-ascendancy {
+  font-size: 15px;
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: .04em;
+  margin: 0 0 4px;
+}
+
+.build-share {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.build-card .build-meta {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 5px 0 0;
+}
+
+.build-page .build-card h3 {
+  margin: 0;
+  color: #f5e9d1;
+  font: 700 clamp(17px, 1.4vw, 21px)/1.22 "Cinzel", Georgia, serif;
+  overflow-wrap: anywhere;
+}
+
+.build-card-body {
+  padding: 12px 16px 16px;
+  line-height: 1.45;
+}
+
+.build-card-body p {
+  margin: 0;
+}
+
+.build-card .build-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.build-tags span {
+  padding: 3px 7px;
+  border: 1px solid #57422e;
+  border-radius: 3px;
+  color: #dfc7a6;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.build-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: auto;
+  padding: 8px 16px;
+  border-top: 1px solid #392e23;
+  background: #171310;
+}
+
+.build-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 33px;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.build-links .build-ladder {
+  color: #d3bda0;
+}
+
+.build-footer {
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
+  padding-top: 12px;
+}
+
+@media (max-width: 860px) {
+  .build-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .build-filters label:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .build-hero-art {
+    right: -12%;
+    width: 82%;
+  }
+}
+
+@media (max-width: 620px) {
+  .build-page nav {
+    gap: 5px 16px;
+  }
+
+  .build-page .build-brand {
+    flex-basis: 100%;
+  }
+
+  .build-page main {
+    padding-top: 14px;
+  }
+
+  .build-hero {
+    align-items: end;
+    min-height: 236px;
+  }
+
+  .build-hero h1 {
+    font-size: clamp(25px, 8vw, 36px);
+  }
+
+  .build-hero::before {
+    background: linear-gradient(0deg, #1a1510 32%, #1a1510d9 54%, transparent 96%);
+  }
+
+  .build-hero-art {
+    top: 25%;
+    right: -5%;
+    width: 108%;
+  }
+
+  .build-card-heading {
+    min-height: 132px;
+  }
+
+  .build-links a {
+    min-height: 40px;
+  }
+}
