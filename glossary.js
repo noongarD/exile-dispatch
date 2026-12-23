@@ -3,6 +3,8 @@
 (() => {
   // Definitions in plain Polish, based on poe2wiki.net/wiki/List_of_keywords.
   // The Luck and Critical hit articles provide the two-roll and critical hit rules.
+  // Desync: poewiki.net/wiki/Desync (the same idea in any online game). Giant's Blood: GGG tree export.
+  // Charm, Support Gem, Keystone and Ascendancy: their articles on poe2wiki.net.
   const entries = [
     [['Unlucky'], 'Gra losuje wynik dwa razy i bierze gorszy dla wykonującego. Przy szansie na trafienie krytyczne oba losowania muszą dać krytyk, żeby trafienie było krytyczne.'],
     [['Lucky'], 'Gra losuje wynik dwa razy i bierze lepszy dla wykonującego. Przy szansie na krytyk wystarczy, że powiedzie się jedno losowanie.'],
@@ -35,7 +37,13 @@
     [['Leech', 'Leeched', 'Leeching'], 'Odzyskujesz wskazany zasób, np. życie, w oparciu o obrażenia zadane wrogowi. Odzysk zwykle rozkłada się w czasie.'],
     [['Recoup', 'Recouped'], 'Odzyskujesz wskazany zasób stopniowo na podstawie obrażeń, które przyjąłeś od trafień.'],
     [['Recently'], 'W ciągu ostatnich 4 sekund.'],
-    [['Cooldown Recovery Rate'], 'Tempo, w jakim mija czas oczekiwania na ponowne użycie umiejętności. Wyższe tempo pozwala użyć jej wcześniej.']
+    [['Cooldown Recovery Rate'], 'Tempo, w jakim mija czas oczekiwania na ponowne użycie umiejętności. Wyższe tempo pozwala użyć jej wcześniej.'],
+    [['Ascendancy'], 'Specjalizacja klasy z własnym, małym drzewkiem. Odblokowujesz ją w próbach (Trials), pierwszy raz w Akcie 2 albo 3. Łącznie można zdobyć 8 punktów.'],
+    [['Charm', 'Charms'], 'Mały przedmiot w pasku obok flaszek. Włącza się sam, gdy spełni się jego warunek, np. gdy coś zaczyna cię mrozić. Ładunki wracają za zabijanie, przy studniach i punktach kontrolnych.'],
+    [['Desync'], 'Gra na twoim komputerze i na serwerze na chwilę się rozjeżdża: postać albo potwory są naprawdę gdzie indziej, niż widzisz. Potem wszystko przeskakuje na właściwe miejsce.'],
+    [['Giant\'s Blood'], 'Keystone: dwuręczne topory, buławy i miecze możesz trzymać w jednej ręce. W zamian wymagania atrybutów broni (Martial Weapons) są potrojone, a życie z siły o połowę mniejsze.'],
+    [['Keystone', 'Keystones'], 'Duży węzeł drzewka pasywnego, który mocno zmienia sposób gry. Zwykle coś daje i zarazem coś zabiera.'],
+    [['Support Gem', 'Support Gems'], 'Gem wsparcia. Dokładasz go do gniazda umiejętności i zmienia jej działanie. Sam nie jest umiejętnością do użycia.']
   ];
 
   const definitions = new Map();

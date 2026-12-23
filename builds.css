@@ -329,6 +329,22 @@
   margin-top: 8px;
 }
 
+.pob-howto {
+  margin-top: 16px;
+  max-width: 85ch;
+}
+
+.pob-howto summary {
+  min-height: 44px;
+  padding: 10px 0;
+  color: var(--gold);
+  cursor: pointer;
+}
+
+.pob-howto li {
+  margin-bottom: 6px;
+}
+
 .starter-note {
   color: var(--muted);
   font-size: 15px;

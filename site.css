@@ -139,6 +139,7 @@ canvas.drag{cursor:grabbing}
 .steps small{font:600 13px var(--ui);color:var(--dim)}
 .steps span{color:var(--dim);font-size:16px;line-height:1.5}
 .steps em{margin-top:auto;font-style:normal;font-weight:600;color:var(--gold2)}
+.steps.sheets{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .more{margin:18px 0 0;color:var(--dim);font-size:16px}
 #faq{border-bottom:1px solid #000;padding-bottom:44px}
 #faq .head{padding-top:44px}

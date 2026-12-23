@@ -16,7 +16,12 @@ an interactive passive tree planner, a wiki, guides, trivia and build pages.
 - **Patch news.** Launch coverage and post-launch fixes up to 1.0.0c, with links to GGG's notes.
 - **Guides and trivia.** Short guides with a patch number and source each, plus film links once a film is published.
 - **Cheat sheets for new players.** Campaign rewards checklist (saved only in the browser), currency items,
-  a searchable gem list and first trials and maps.
+  a searchable gem list, first trials and maps, and copy-ready phrases for the in-game search fields
+  (not tested in game).
+- **Site search.** One field on `szukaj.html` searches the guides, questions, builds, gems, passive tree keystones and notables,
+  glossary and videos. It runs in the browser; the planner's "basics" articles and the roadmap page are not indexed.
+- **Starter builds.** Each of the four starter cards links to a Path of Building 2 code on pobb.in by another author
+  (credited on the card, not tested in game).
 - **Static site.** No framework, external fonts or tracking.
 
 ## Stack

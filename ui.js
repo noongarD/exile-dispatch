@@ -1,4 +1,4 @@
-/* Wspólne UI: menu na telefonie, zaznaczenie bieżącego działu, zwijanie listy filmów. Bez JS strona pokazuje pełne menu i wszystkie filmy. */
+/* Wspólne UI: menu na telefonie, link do wyszukiwarki, zaznaczenie bieżącego działu, zwijanie listy filmów. Bez JS strona pokazuje pełne menu i wszystkie filmy. */
 (function () {
   'use strict';
   const top = document.querySelector('.site-top');
@@ -24,6 +24,13 @@
     nav.before(btn);
     document.documentElement.classList.add('has-menu');
 
+    const find = document.createElement('a');
+    find.className = 'find';
+    find.href = 'szukaj.html';
+    find.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.800-3.800"/></svg><span>Szukaj</span>';
+    if (/\/szukaj\.html$/.test(location.pathname)) find.setAttribute('aria-current', 'page');
+    nav.after(find);
+
     const links = [...nav.querySelectorAll('a[href^="#"]')];
     const parts = links.map(a => document.getElementById(a.hash.slice(1)));
     if (links.length) {
@@ -40,6 +47,27 @@
       };
       addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(mark); } }, { passive: true });
       mark();
+    }
+  }
+
+  /* Wynik wyszukiwarki prowadzi tu przez ?pokaz=nagłówek: otwórz zwinięte pytanie i przewiń do niego. */
+  window.headingText = heading => {
+    const copy = heading.cloneNode(true);
+    copy.querySelectorAll('.sx-tag,.sx-count').forEach(extra => extra.remove());
+    return copy.textContent.replace(/\s+/g, ' ').trim();
+  };
+  const params = new URLSearchParams(location.search);
+  const want = params.get('pokaz');
+  if (want) {
+    const hit = [...document.querySelectorAll('main :is(h1,h2,h3,h4,summary)')]
+      .filter(h => window.headingText(h) === want)[Number(params.get('nr')) || 0];
+    if (hit) {
+      for (let box = hit.closest('details'); box; box = box.parentElement.closest('details')) box.open = true;
+      hit.setAttribute('data-found', '');
+      /* Na karcie buildu nazwa ascendancy stoi nad nagłówkiem, więc przewijamy do początku karty. */
+      const go = () => (hit.closest('.build-card') || hit).scrollIntoView({ behavior: 'instant', block: 'start' });
+      go();
+      addEventListener('load', go, { once: true });
     }
   }
 

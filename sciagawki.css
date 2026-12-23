@@ -1,4 +1,4 @@
-/* Ściągawki dla nowych graczy: nagrody, waluty, gemy, endgame. Ładuj po site.css, przed ui.css. */
+/* Ściągawki dla nowych graczy: nagrody, waluty, gemy, endgame, szukanie w grze, wyszukiwarka strony. Ładuj po site.css, przed ui.css. */
 .sx{padding-bottom:64px}
 .sx .wrap.sx-col{max-width:900px}
 .sx h2{font-size:clamp(22px,2.6vw,28px);margin:44px 0 10px}
@@ -67,8 +67,22 @@
 .sx .sx-card .sx-meta{font-size:15px;color:var(--dim)}
 .sx-card summary{padding:10px 0 4px;cursor:pointer;font-size:15px;color:var(--dim)}
 
+.sx-phrase{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 0}
+.sx-phrase code{flex:1 1 240px;min-width:0;padding:10px 12px;border:1px solid var(--seam);border-radius:4px;background:var(--coal2);font:15px/1.5 Consolas,monospace;overflow-wrap:anywhere;user-select:all}
+.sx-phrase [role=status]{font-size:15px;color:var(--gold2)}
+
+.sf label{display:block;margin:20px 0 6px;font-weight:700}
+.sf input{width:100%;min-height:52px;padding:0 14px;border:1px solid #6d5a37;border-radius:4px;background:var(--coal2);color:var(--bone);font:18px var(--serif)}
+.sx .sf-tip{margin:8px 0 0;font-size:15px;color:var(--dim)}
+.sf-examples{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}
+.sf-examples[hidden]{display:none}
+.sx #sf-count{margin:14px 0 0;font-weight:600}
+.sx .sf-list{list-style:none;display:grid;gap:10px;padding:0;margin:0 0 12px}
+.sf-list a{display:inline-block;padding:4px 0}
+.sf-list mark{background:#5a4417;color:#fff6e0;border-radius:2px}
+
 .sx-src{font-size:15px;color:var(--dim)}
-.sx .sx-other{padding:0;margin:12px 0 0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.sx .sx-other{padding:0;margin:12px 0 0;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .sx .sx-other li{max-width:none;margin:0}
 
 @media(max-width:560px){

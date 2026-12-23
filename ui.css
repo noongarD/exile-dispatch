@@ -31,12 +31,23 @@ header.site-top{position:sticky;top:0;z-index:30;background:var(--ui-bg);border-
 .site-top nav a[aria-current]{border-bottom-color:var(--ui-red);color:#fff6e0}
 .site-top .menu-btn{display:none}
 .site-top .soc{flex:none}
+.site-top .find{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;margin-left:-12px;padding:0 12px;border:1px solid var(--ui-line);border-radius:4px;color:var(--ui-text);font:600 16px "Source Sans 3",system-ui,sans-serif;text-decoration:none}
+.site-top .find:hover{border-color:var(--ui-gold);color:var(--ui-gold)}
+.site-top .find[aria-current]{border-color:var(--ui-red);color:#fff6e0}
+[data-found]{outline:2px solid var(--ui-gold);outline-offset:4px}
+@media(max-width:359px){.site-top .site-logo{font-size:18px}}
+/* Sama lupa, gdy na napis „Szukaj” brakuje miejsca */
+@media(max-width:399px),(min-width:861px) and (max-width:960px){
+  .site-top .find{justify-content:center;min-width:44px;padding:0 10px}
+  .site-top .find span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
 @media(max-width:1180px){.site-top .soc{display:none}}
 @media(max-width:860px){
-  .site-top .site-bar{flex-wrap:wrap;gap:0 24px;padding:0 16px}
-  .site-top nav{flex-wrap:wrap}
+  .site-top .site-bar{flex-wrap:wrap;gap:0 8px;padding:0 16px}
+  .site-top nav{flex-wrap:wrap;order:2}
+  .site-top .find{margin-left:auto}
   .site-top nav a{min-height:44px}
-  .has-menu .site-top .menu-btn{display:block;min-height:44px;margin-left:auto;padding:0 16px;border:1px solid var(--ui-line);border-radius:4px;background:none;color:var(--ui-text);font:600 16px "Source Sans 3",system-ui,sans-serif;cursor:pointer}
+  .has-menu .site-top .menu-btn{display:block;order:1;min-height:44px;padding:0 16px;border:1px solid var(--ui-line);border-radius:4px;background:none;color:var(--ui-text);font:600 16px "Source Sans 3",system-ui,sans-serif;cursor:pointer}
   .has-menu .site-top nav{display:none;flex-basis:100%;max-height:calc(100vh - var(--ui-top));overflow:auto;padding-bottom:10px}
   .has-menu .site-top.open nav{display:grid;grid-template-columns:1fr 1fr}
   .has-menu .site-top nav a{min-height:48px;padding:0 8px;border-bottom:1px solid #2f261c}

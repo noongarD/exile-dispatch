@@ -19,9 +19,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="glossary.css">
-<link rel="stylesheet" href="site.css?v=20261223">
-<link rel="stylesheet" href="ui.css?v=20261223-2">
-<script defer src="ui.js?v=20261223"></script>
+<link rel="stylesheet" href="site.css?v=20261223b">
+<link rel="stylesheet" href="ui.css?v=20261223-3">
+<script defer src="ui.js?v=20261223b"></script>
 </head>
 <body>
 <a class="skip" href="#top">Przejdź do treści</a>
@@ -92,7 +92,7 @@
   <p><a href="zasady.html">Prywatność, cookies, regulamin i usuwanie treści</a> · <a href="https://github.com/noongarD/exile-dispatch/issues">Kontakt i zgłoszenia</a> · <a href="https://github.com/noongarD/exile-dispatch">Kod na GitHubie</a></p>
 </div></footer>
 <script src="tree-data.js?v=1.0.0"></script>
-<script src="glossary.js?v=1.0.1"></script>
+<script src="glossary.js?v=1.0.2"></script>
 <script src="wiki-node.js?v=1.0.3"></script>
 <script src="build-path.js?v=20261223"></script>
 <script>
@@ -101,7 +101,7 @@
 const T=window.TREE,N=T.nodes,CLS=T.classes;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const ART=new Set(['witch','ranger','warrior','sorceress','huntress','mercenary','monk','druid']);
+const ART=new Set(['witch','ranger','warrior','sorceress','huntress','mercenary','monk','druid','duelist','shadow']);
 const medal=n=>{const t=(n||'?').charAt(0).toUpperCase();return 'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0b0908"/><circle cx="100" cy="100" r="74" fill="#15110d" stroke="#8a6a35" stroke-width="3"/><circle cx="100" cy="100" r="64" fill="none" stroke="#4b3b22" stroke-width="2"/><path d="M100 22v16M100 162v16M22 100h16M162 100h16" stroke="#8a6a35" stroke-width="3"/><text x="100" y="124" text-anchor="middle" font-family="Cinzel,serif" font-weight="700" font-size="72" fill="#c9a96a">'+t+'</text></svg>')};
 const art=n=>ART.has(n.toLowerCase())?'img/class-'+n.toLowerCase()+'.webp':'';
 /* icons as css sprites */
@@ -398,7 +398,7 @@ function wiki(w){const b=$('#wikiBody');effectGlossary.hide();
   b.innerHTML='<div class="doc">'+BASICS.map(([title,body,page],i)=>'<details'+(i?'':' open')+'><summary>'+title+'</summary>'+body+'<p><a href="https://www.poe2wiki.net/wiki/'+page+'" rel="noopener noreferrer">Źródło: poe2wiki</a></p></details>').join('')+'<p class="soon">Stan na 23.12.2026, według poe2wiki. Nie sprawdzaliśmy tego w grze.</p></div>';
  }
  else if(w==='glossary'){
-  b.innerHTML='<div class="doc"><p>Angielskie pojęcia z efektów pasywów, po polsku.</p><dl>'+[...effectGlossary.entries].sort((x,y)=>x[0][0].localeCompare(y[0][0])).map(([names,text])=>'<dt lang="en">'+esc(names[0])+'</dt><dd>'+esc(text)+'</dd>').join('')+'</dl></div>';
+  b.innerHTML='<div class="doc"><p>Angielskie pojęcia z efektów pasywów i z poradników, po polsku.</p><dl>'+[...effectGlossary.entries].sort((x,y)=>x[0][0].localeCompare(y[0][0])).map(([names,text])=>'<dt lang="en">'+esc(names[0])+'</dt><dd>'+esc(text)+'</dd>').join('')+'</dl></div>';
  }
 }
 const wikiSearch=$('#wiki-search');
