@@ -325,6 +325,124 @@
   margin-bottom: 0;
 }
 
+.build-page .tier-list h2 {
+  margin: 28px 0 8px;
+  font-size: clamp(21px, 2.8vw, 28px);
+}
+
+.tier-list > p {
+  max-width: 85ch;
+}
+
+.tier-hint {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.tier {
+  --tier: #e0785a;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--tier);
+  border-radius: 6px;
+  background: #181411;
+}
+
+.tier-a { --tier: #e6a95c; }
+.tier-b { --tier: #e6d36c; }
+.tier-c { --tier: #9fc27a; }
+.tier-d { --tier: #7fb0c4; }
+
+.build-page .tier h3,
+.tier summary {
+  margin: 0;
+  font-size: 17px;
+}
+
+.tier summary {
+  min-height: 44px;
+  align-content: center;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.tier-letter {
+  display: inline-block;
+  min-width: 2ch;
+  color: var(--tier);
+  font: 700 26px/1 "Cinzel", Georgia, serif;
+}
+
+.tier-count {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.tier ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tier li {
+  margin: 0;
+}
+
+.tier li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
+  padding: 6px 10px;
+  border: 1px solid #392e23;
+  border-radius: 4px;
+  background: #211a15;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.tier li a:hover {
+  border-color: var(--gold);
+}
+
+.tier a:focus-visible,
+.tier summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.tier img,
+.tier-noimg {
+  flex: none;
+  width: 44px;
+  height: 44px;
+}
+
+.tier li a > span:last-child {
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.tier small {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tier em {
+  padding: 1px 5px;
+  border: 1px solid var(--gold);
+  border-radius: 3px;
+  color: var(--gold);
+  font-size: 12px;
+  font-style: normal;
+  white-space: nowrap;
+}
+
 .build-footer {
   border-top: 1px solid var(--line);
   margin-top: 32px;
