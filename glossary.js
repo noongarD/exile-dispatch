@@ -99,7 +99,9 @@
     position();
   }
 
-  function append(parent, text) {
+  function append(parent, raw) {
+    // Eksport GGG owija nazwy przyznawanych umiejętności znacznikiem <underline>{...}.
+    const text = raw.replace(/<underline>\{([^}]*)\}/g, '$1');
     let cursor = 0;
     let found = false;
     for (const match of text.matchAll(pattern)) {
@@ -164,5 +166,5 @@
   window.addEventListener('resize', position);
   document.addEventListener('scroll', position, true);
 
-  window.effectGlossary = { append, hide };
+  window.effectGlossary = { append, hide, entries };
 })();

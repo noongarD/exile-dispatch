@@ -22,6 +22,8 @@ def build():
             extra["skill"] = node["grantedSkill"]["typeLine"]
         if node.get("flavourText"):
             extra["flavour"] = node["flavourText"]
+        if node.get("recipe"):
+            extra["recipe"] = node["recipe"]
         if extra:
             details[node_id] = extra
     data = {"version": version, "revision": revision, "nodes": details}

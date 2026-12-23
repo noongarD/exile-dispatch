@@ -68,6 +68,55 @@
     description += ' Start klas: ' + startingClasses.map(c => tree.classes[c].name).join(', ') + '.';
   }
   add(section, 'p', description);
+  const explanations = [
+    'Mały pasyw daje niewielki bonus. Zwykle leży na drodze do notable.',
+    'Notable to mocniejszy pasyw, zwykle na końcu grupy małych pasywów.',
+    'Keystone mocno zmienia zasady gry: daje dużą korzyść, często z wadą. Przeczytaj cały efekt, zanim go weźmiesz.',
+    '',
+    'W to gniazdo wkładasz klejnot. Możesz go później wyjąć lub wymienić.',
+    'Od tego miejsca zaczyna się drzewko.'
+  ];
+  if (explanations[kind]) add(section, 'p', explanations[kind]);
+
+  if (!ascendancy && kind !== 3 && kind !== 5 && !extra.unlock) {
+    // Te same zasady drogi co w planerze: bez mastery, ascendancy i przechodzenia przez starty. Dodatkowo bez węzłów z warunkiem odblokowania.
+    const open = i => tree.nodes[i][2] !== 3 && tree.nodes[i][2] !== 5 && !tree.nodes[i][5] &&
+      !data.nodes[tree.ids[i]]?.unlock;
+    const adjacent = tree.nodes.map(() => []);
+    for (const [a, b] of tree.edges) {
+      adjacent[a].push(b);
+      adjacent[b].push(a);
+    }
+    const distance = new Map([[index, 0]]);
+    const queue = [index];
+    const found = [];
+    for (let head = 0; head < queue.length; head++) {
+      const current = queue[head];
+      for (const next of adjacent[current]) {
+        if (distance.has(next)) continue;
+        distance.set(next, distance.get(current) + 1);
+        const starts = tree.nodes[next][6];
+        const classes = (Array.isArray(starts) ? starts : Number.isInteger(starts) && starts >= 0 ? [starts] : [])
+          .map(c => tree.classes[c].name).filter(n => n !== 'Marauder' && n !== 'Templar');
+        if (classes.length) found.push([classes.join(' / '), distance.get(next)]);
+        if (open(next)) queue.push(next);
+      }
+    }
+    if (found.length) {
+      add(section, 'h2', 'Ile punktów od startu');
+      add(section, 'p', 'Najkrótsza droga w drzewku, razem z tym węzłem. Im mniej, tym łatwiej po niego sięgnąć.');
+      const list = add(section, 'ul');
+      for (const [label, points] of found) add(list, 'li', label + ': ' + points);
+    }
+  }
+  if (extra.recipe) {
+    add(section, 'h2', 'Bez wydawania punktu: amulet');
+    add(section, 'p', 'Ten notable można dodać do amuletu (instilling) z trzech Liquid Emotions, które wypadają z mechaniki Delirium. Przepis z eksportu gry, w tej kolejności:');
+    const list = add(section, 'ol');
+    list.lang = 'en';
+    for (const emotion of extra.recipe) add(list, 'li', emotion.replace(/([a-z])([A-Z])/g, '$1 $2'));
+    link(add(section, 'p'), 'Jak działa instilling (poe2wiki)', 'https://www.poe2wiki.net/wiki/Instilling');
+  }
   if (id === '34313') {
     add(section, 'h2', 'W praktyce');
     add(section, 'p', 'Wrogowie rzadziej trafiają cię krytycznie. Gra sprawdza ich szansę na krytyk dwa razy. Oba losowania muszą się powieść, więc zwykłe 10% szansy spada do 1%.');
@@ -107,7 +156,17 @@
   if (neighbors.size) {
     add(section, 'h2', 'Połączenia w eksporcie');
     const list = add(section, 'ul');
-    for (const neighbor of neighbors) nodeLink(add(list, 'li'), neighbor);
+    for (const neighbor of neighbors) {
+      const item = add(list, 'li');
+      nodeLink(item, neighbor);
+      const effects = tree.nodes[neighbor][4];
+      if (effects.length) {
+        item.append(': ');
+        const text = add(item, 'span');
+        text.lang = 'en';
+        window.effectGlossary.append(text, effects.join('; '));
+      }
+    }
   }
   if (kind !== 3) link(add(section, 'p'), 'Pokaż na drzewku', 'index.html?wezel=' + encodeURIComponent(id) + '#planer');
 
@@ -140,5 +199,15 @@
       add(facts, 'p', 'Najedź na podkreślony termin lub go wybierz, aby zobaczyć objaśnienie.').className = 'glossary-hint';
     }
   } else add(facts, 'p', 'Brak tekstu efektu w eksporcie.');
+  const terms = window.effectGlossary.entries.filter(([names]) =>
+    stats.some(stat => names.some(term => new RegExp('\\b' + term + '\\b', 'i').test(stat))));
+  if (terms.length) {
+    add(facts, 'h2', 'Pojęcia z tego efektu');
+    for (const [names, text] of terms) {
+      const line = add(facts, 'p');
+      add(line, 'b', names[0]).lang = 'en';
+      line.append(': ' + text);
+    }
+  }
   add(facts, 'p', 'ID węzła: ' + id);
 })();

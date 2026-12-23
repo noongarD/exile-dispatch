@@ -131,6 +131,14 @@ canvas.drag{cursor:grabbing}
 .attr .s b{color:#d4614a}.attr .d b{color:#7fbf6a}.attr .i b{color:#6c8fe0}
 .clv p{margin:0 0 10px;color:var(--dim)}
 .clv ul.as{margin:0;padding-left:18px}
+.ascd{grid-column:1/-1}
+.ascd details,.doc details{border-top:1px solid var(--seam);padding:10px 0}
+.ascd summary,.doc summary{cursor:pointer;font:600 19px var(--serif)}
+.ascd ul,.doc ul{padding-left:18px}
+.ascd li{margin:8px 0}
+.doc{max-width:75ch}
+.doc dt{font-weight:700;margin-top:12px}
+.doc dd{margin:2px 0 0}
 .tbl{width:100%;border-collapse:collapse;font:15px/1.45 var(--ui)}
 .tbl td,.tbl th{padding:9px 10px;border-bottom:1px solid var(--seam);text-align:left;vertical-align:middle}
 .tbl th{color:var(--dim);font-weight:400;font-size:13px}
@@ -298,15 +306,17 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 </section>
 
 <section id="wiki">
-  <div class="wrap"><div class="head"><h2>Wiki</h2><p>Kliknij nazwę pasywu, aby otworzyć jego kartę z efektami, warunkami odblokowania i połączeniami.</p></div></div>
+  <div class="wrap"><div class="head"><h2>Wiki</h2><p>Klasy i ich Ascendancy, podstawy drzewka, słownik pojęć i karta każdego pasywu. Kliknij nazwę pasywu, żeby zobaczyć efekt, liczbę punktów od startu i połączenia.</p></div></div>
   <div class="wiki">
     <label for="wiki-search">Szukaj pasywu w całej wiki</label>
     <input class="q" id="wiki-search" type="search" placeholder="Nazwa, typ lub efekt">
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-w="classes">Klasy</button>
+      <button role="tab" aria-selected="false" data-w="basics">Podstawy</button>
       <button role="tab" aria-selected="false" data-w="keystones">Keystone’y</button>
       <button role="tab" aria-selected="false" data-w="notables">Notable</button>
       <button role="tab" aria-selected="false" data-w="passives">Pozostałe pasywy</button>
+      <button role="tab" aria-selected="false" data-w="glossary">Słownik pojęć</button>
     </div>
     <div id="wikiBody"></div>
   </div>
@@ -361,8 +371,8 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 </div></footer>
 
 <script src="tree-data.js?v=1.0.0"></script>
-<script src="glossary.js"></script>
-<script src="wiki-node.js?v=1.0.0"></script>
+<script src="glossary.js?v=1.0.1"></script>
+<script src="wiki-node.js?v=1.0.1"></script>
 <script src="gems-data.js"></script>
 <script>
 (function(){
@@ -605,13 +615,36 @@ function wikiList(container, indices){
  next.onclick=()=>{offset+=pageSize;drawList();if(next.disabled)previous.focus()};
  drawList();
 }
-let wc=0,gcol=0,gsel=-1,gq='';
+function ascList(box,cn){
+ for(const k of classAsc(cn)){
+  const nodes=N.map((_,i)=>i).filter(i=>N[i][5]===k&&(N[i][2]===1||N[i][2]===2)&&N[i][4].length);
+  const d=document.createElement('details');
+  d.innerHTML='<summary>'+esc(T.asc[k])+' · notable: '+nodes.length+'</summary><ul></ul>';
+  for(const i of nodes){
+   const li=document.createElement('li'),link=document.createElement('a'),text=document.createElement('div');
+   link.href=nodeWiki.url(i);link.textContent=nodeWiki.name(i);text.lang='en';
+   N[i][4].forEach((stat,line)=>{if(line)text.append(document.createElement('br'));effectGlossary.append(text,stat)});
+   li.append(link,text);d.lastChild.append(li);
+  }
+  box.append(d);
+ }
+}
+const BASICS=[
+ ['Rodzaje węzłów','<ul><li><b>Węzeł atrybutu:</b> +5 do siły, zręczności albo inteligencji, do wyboru.</li><li><b>Mały pasyw:</b> niewielki bonus.</li><li><b>Notable:</b> mocniejszy bonus, zwykle na końcu grupy małych.</li><li><b>Keystone:</b> mocno zmienia zasady gry, często z wadą.</li><li><b>Gniazdo na klejnot:</b> miejsce na klejnot z dodatkowymi bonusami.</li></ul>','Passive_skill'],
+ ['Skąd są punkty pasywne','<p>Jeden punkt za każdy nowy poziom (do 99) oraz do 24 punktów z zadań, razem 123. Zaplanuj build tak, żeby działał także bez ostatnich 10–20 punktów, bo ostatnie poziomy zdobywa się długo.</p>','Passive_skill'],
+ ['Dwa zestawy broni','<p>Punkty Weapon Set z zadań (do 24) możesz przypisać osobno do każdego z dwóch zestawów broni. Nie dotyczy to keystone’ów i gniazd na klejnoty. Możesz ich też użyć jak zwykłych punktów.</p>','Passive_skill'],
+ ['Cofanie punktów','<p>Pomyłkę da się cofnąć za złoto. Robi to The Hooded One, a później Doryani. Cena za punkt rośnie z poziomem: 98 na 10., 470 na 30., 1550 na 60. i 5081 na 90. poziomie. Zmiana atrybutu na węźle kosztuje połowę.</p>','Passive_skill'],
+ ['Ascendancy, czyli specjalizacja','<p>Wybierasz ją po pierwszej próbie Ascension. Ma osobne, małe drzewko. Każdy z czterech progów prób daje 2 punkty, razem 8.</p>','Ascendancy_class'],
+ ['Notable z amuletu (instilling)','<p>Trzy Liquid Emotions (z mechaniki Delirium) mogą dodać do amuletu wybrany notable, bez wydawania punktu. Ten sam notable wzięty też w drzewku nie działa podwójnie. Przepis znajdziesz na karcie notable.</p>','Instilling']
+];
+let wc=CLS.findIndex(c=>c.name==='Witch'),gcol=0,gsel=-1,gq='';
 const GC={1:['Siła','#d4614a'],2:['Zręczność','#7fbf6a'],3:['Inteligencja','#6c8fe0']};
 function wiki(w){const b=$('#wikiBody');effectGlossary.hide();
  if(w==='classes'){
   b.innerHTML='<div class="cl"><ul id="cll">'+CLS.map((c,i)=>'<li><button data-i="'+i+'" aria-current="'+(i===wc)+'">'+esc(c.name)+'<small>'+(art(c.name)?'z ilustracją':'medalion')+'</small></button></li>').join('')+'</ul><div class="clv" id="clv"></div></div>';
   const show=()=>{const c=CLS[wc],a=art(c.name)||medal(c.name);
-   $('#clv').innerHTML='<div class="art">'+'<img src="'+a+'" alt="'+(art(c.name)?'Ilustracja klasy ':'Medalion klasy ')+esc(c.name)+'">'+'</div><div><h3>'+esc(c.name)+'</h3><div class="attr"><div class="s"><b>'+c.str+'</b><span>siła</span></div><div class="d"><b>'+c.dex+'</b><span>zręczność</span></div><div class="i"><b>'+c.int+'</b><span>inteligencja</span></div></div><p>Ascendancy w danych:</p><ul class="as">'+(classAsc(c.name).map(k=>'<li>'+esc(T.asc[k]||'bez nazwy w eksporcie')+'</li>').join('')||'<li>brak w danych drzewka</li>')+'</ul><p style="margin-top:14px"><a href="#planer" id="gop">Otwórz w planerze</a></p></div>';
+   $('#clv').innerHTML='<div class="art">'+'<img src="'+a+'" alt="'+(art(c.name)?'Ilustracja klasy ':'Medalion klasy ')+esc(c.name)+'">'+'</div><div><h3>'+esc(c.name)+'</h3><div class="attr"><div class="s"><b>'+c.str+'</b><span>siła</span></div><div class="d"><b>'+c.dex+'</b><span>zręczność</span></div><div class="i"><b>'+c.int+'</b><span>inteligencja</span></div></div><p>'+(classAsc(c.name).length?'Ascendancy (specjalizacje) opisane są niżej.':'Tej klasy nie ma jeszcze w grze (według poe2wiki).')+'</p><p style="margin-top:14px"><a href="#planer" id="gop">Otwórz w planerze</a></p></div><div class="ascd" id="ascd"></div>';
+   ascList($('#ascd'),c.name);
    $('#gop').onclick=()=>{setClass(wc)};
    document.querySelectorAll('#cll button').forEach(x=>x.setAttribute('aria-current',+x.dataset.i===wc))};
   document.querySelectorAll('#cll button').forEach(x=>x.onclick=()=>{wc=+x.dataset.i;show()});show()}
@@ -628,6 +661,12 @@ function wiki(w){const b=$('#wikiBody');effectGlossary.hide();
     $('#gg').querySelectorAll('button').forEach(y=>y.setAttribute('aria-pressed',+y.dataset.i===gsel))})};
   draws()}
  else if(wikiGroups[w])wikiList(b,wikiGroups[w]);
+ else if(w==='basics'){
+  b.innerHTML='<div class="doc">'+BASICS.map(([title,body,page],i)=>'<details'+(i?'':' open')+'><summary>'+title+'</summary>'+body+'<p><a href="https://www.poe2wiki.net/wiki/'+page+'" rel="noopener noreferrer">Źródło: poe2wiki</a></p></details>').join('')+'<p class="soon">Stan na 23.12.2026, według poe2wiki. Nie sprawdzaliśmy tego w grze.</p></div>';
+ }
+ else if(w==='glossary'){
+  b.innerHTML='<div class="doc"><p>Angielskie pojęcia z efektów pasywów, po polsku.</p><dl>'+[...effectGlossary.entries].sort((x,y)=>x[0][0].localeCompare(y[0][0])).map(([names,text])=>'<dt lang="en">'+esc(names[0])+'</dt><dd>'+esc(text)+'</dd>').join('')+'</dl></div>';
+ }
  else{b.innerHTML='<p class="soon">Dalej w planach: gemy wsparcia, przedmioty bazowe, waluty i crafting, mechaniki endgame, słownik pojęć. Dane do pobrania z plików gry.</p>'}
 }
 const wikiSearch=$('#wiki-search');
