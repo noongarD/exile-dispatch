@@ -137,7 +137,9 @@ const WEAPON={bow:/\bBow\b/,crossbow:/Crossbow/,spear:/Spear/,quarterstaff:/Quar
 const WEAPON_PL=[['Any Melee Martial Weapon or Unarmed','dowolna broń do walki wręcz albo gołe ręce'],['Any Melee Martial Weapon','dowolna broń do walki wręcz'],['Any Martial Weapon, Unarmed','dowolna broń bojowa albo gołe ręce'],['Any Martial Weapon','dowolna broń bojowa'],['Armoured Shield','tarcza z pancerzem'],['Any Shield','dowolna tarcza']];
 /* „sluga” ma znaleźć „sługa” */
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');
-const gems=window.GEMS.gems.map(g=>({...g,kind:g.k==='s'?'support':[4,8,14].includes(g.t)?'spirit':'skill',text:plain(g.n+' '+g.p+' '+g.d)}));
+/* w polskim opisie obcina końcową samogłoskę, żeby „sługa” znalazło „sługi”; angielskie słowa muszą pasować w całości */
+const stem=w=>w.length>=4&&/[aeiouy]$/.test(w)?w.slice(0,-1):w;
+const gems=window.GEMS.gems.map(g=>({...g,kind:g.k==='s'?'support':[4,8,14].includes(g.t)?'spirit':'skill',pl:plain(g.p),en:plain(g.n+' '+g.d)}));
 let kind='',shown=PAGE;
 
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
@@ -163,7 +165,7 @@ function render(){
   const words=plain($('gem-q').value).split(/\s+/).filter(Boolean);
   const attr=$('gem-attr').value,weapon=WEAPON[$('gem-weapon').value];
   const level=kind?Number($('gem-level').value):0;
-  const hits=gems.filter(g=>(!kind||g.kind===kind)&&(!attr||g.c.includes(attr))&&(!weapon||(g.w&&weapon.test(g.w)))&&(!level||g.t<=level)&&words.every(w=>g.text.includes(w)));
+  const hits=gems.filter(g=>(!kind||g.kind===kind)&&(!attr||g.c.includes(attr))&&(!weapon||(g.w&&weapon.test(g.w)))&&(!level||g.t<=level)&&words.every(w=>g.en.includes(w)||g.pl.includes(stem(w))));
   $('gem-count').textContent=hits.length?'Znaleziono: '+hits.length:'Nic nie pasuje. Zmień filtry albo wpisz krótsze słowo.';
   $('gem-grid').replaceChildren(...hits.slice(0,shown).map(card));
   $('gem-more').hidden=hits.length<=shown;
