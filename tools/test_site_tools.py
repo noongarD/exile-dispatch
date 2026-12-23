@@ -42,7 +42,7 @@ def create_minimal_valid_site(root: pathlib.Path) -> None:
         encoding="utf-8",
     )
     (root / "gems-data.js").write_text(
-        "window.GEMS=" + json.dumps({"gems": [{"n": "Fireball", "c": 1, "l": 1, "d": "Boom"}]}) + ";\n",
+        "window.GEMS=" + json.dumps({"gems": [{"n": "Fireball", "k": "a", "t": 3, "p": "Kula ognia."}]}) + ";\n",
         encoding="utf-8",
     )
     (root / "videos-data.js").write_text(
@@ -143,6 +143,17 @@ class SiteToolsTests(unittest.TestCase):
             self.assertFalse(report["ok"])
             self.assertTrue(any("legacy" in e for e in report["errors"]))
             self.assertTrue(any("Version mismatch" in e for e in report["errors"]))
+
+    def test_incomplete_or_test_gem_entries_fail(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            create_minimal_valid_site(root)
+            gems = [{"n": "[DNT] Test", "k": "a", "t": 1, "p": "x"}, {"n": "Spark", "k": "a", "t": 0}]
+            (root / "gems-data.js").write_text("window.GEMS=" + json.dumps({"gems": gems}) + ";", encoding="utf-8")
+            report = validate_site.validate_repo(root)
+            self.assertFalse(report["ok"])
+            self.assertTrue(any("[DNT] Test" in e for e in report["errors"]))
+            self.assertTrue(any("Spark" in e for e in report["errors"]))
 
     def test_duplicate_video_id_and_missing_thumb_fail(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

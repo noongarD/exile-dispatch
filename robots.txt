@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /drafts/
 Disallow: /tools/
 
 Sitemap: https://noongard.github.io/exile-dispatch/sitemap.xml

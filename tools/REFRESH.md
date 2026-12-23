@@ -1,7 +1,8 @@
 # Refreshing the data after the 1.0 export
 
 The tree layout comes from GGG's public export (`grindinggear/poe2-skilltree-export`, `data.json`).
-Names, icons and gems come from the author's own game install. Nothing here runs by itself.
+Names and icons come from the author's own game install. The gem list comes from Path of Building Community
+(MIT license) plus our own Polish descriptions. Nothing here runs by itself.
 
 1. `python tools/check_export.py` tells you if a newer export exists (exit code 10 = yes).
 2. Download the new `data.json` from a tagged release into a temporary file. To reuse matching
@@ -15,6 +16,14 @@ Names, icons and gems come from the author's own game install. Nothing here runs
 5. Update the version notes and script query parameters in `planer.html` and `wezel.html`.
    Confirm the point limit in game before changing the text about it.
 6. Commit and push to `main`. The page republishes in about a minute.
+
+## Gem list
+
+1. Download [PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) into a folder outside
+   this repository. The script only reads its data files as text.
+2. Run `python -I tools/build_gems.py <PathOfBuilding-PoE2>/src/Data . --date YYYY-MM-DD`. A new gem without a Polish
+   description stops the build: add a line to `tools/gems_pl.tsv`.
+3. Update the date and script query parameter in `gemy.html`.
 
 ## Weekly: dated numbers and videos
 

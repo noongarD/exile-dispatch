@@ -1,4 +1,4 @@
-# Buduje atlasy ikon i dane drzewka/klejnotow z lokalnego eksportu gry.
+# Buduje atlas ikon i dane drzewka z lokalnego eksportu gry.
 import json, os, re, sys
 from pathlib import Path
 from PIL import Image
@@ -73,25 +73,6 @@ if tree_path.exists():
 open(f'{ROOT}/tree-data.js', 'w', encoding='utf8').write('window.TREE=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';')
 print('wezly', len(nodes), 'z ikona', sum(1 for n in nodes if n[7] >= 0), 'unikalne ikony', len(icons))
 atlas(icons, 48, 32, f'{ROOT}/img/passives.webp')
-
-# --- klejnoty (aktywne umiejetnosci)
-A = T('ActiveSkills'); B = T('BaseItemTypes'); S = T('SkillGems')
-act = {a['DisplayedName']: a for a in A if a.get('DisplayedName') and a.get('Icon_DDSFile')}
-gems, gp, seen = [], [], set()
-for g in S:
-    bi = B[g['BaseItemType']]
-    name = bi['Name']
-    nm = re.sub(r'^(Skill|Support|Spirit|Uncut)\s*Gem:\s*', '', name)
-    if g.get('IsVaalVariant') or nm in seen: continue
-    a = act.get(nm)
-    if not a or not os.path.exists(png(a['Icon_DDSFile'])): continue
-    seen.add(nm)
-    gp.append(png(a['Icon_DDSFile']))
-    gems.append({'n': nm, 'c': g['GemColour'], 'l': g['MinLevelReq'], 'd': clean(a.get('Description') or ''), 'i': len(gp) - 1})
-gems.sort(key=lambda x: x['n'])
-open(f'{ROOT}/gems-data.js', 'w', encoding='utf8').write('window.GEMS=' + json.dumps({'gems': gems, 'cols': 24, 'size': 64}, ensure_ascii=False, separators=(',', ':')) + ';')
-print('klejnoty', len(gems))
-atlas(gp, 64, 24, f'{ROOT}/img/gems.webp')
 
 # --- ilustracje klas
 for c in ['witch','ranger','warrior','sorceress','huntress','mercenary','monk','druid']:

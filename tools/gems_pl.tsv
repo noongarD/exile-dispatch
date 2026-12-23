@@ -1,0 +1,775 @@
+# Krótkie polskie opisy gemów: nazwa z gry<TAB>opis. Tłumaczone z opisów w danych gry (patrz build_gems.py).
+Alchemist's Boon	Gdy aktywne, flaszki same się ładują, a ich leczenie życia i many działa też na sojuszników obok ciebie.
+Ancestral Cry	Okrzyk bojowy zasilany Chwałą z podpalania wrogów. Na chwilę stajesz się wcieleniem Kaoma, a twoje ciosy wywołują wybuchy wulkaniczne.
+Ancestral Warrior Totem	Zużywa 3 ładunki Endurance i stawia totem z duchami wojowników. Każdy raz używa włożonej umiejętności na buławę i znika.
+Arc	Łuk błyskawicy trafia wskazanego wroga i przeskakuje na kolejnych. Infusion błyskawic daje mocniejsze uderzenie i więcej przeskoków.
+Arcane Parry	Z czasem ładuje parowanie magiczną mocą. Gdy jest pełne, udane parowanie wypuszcza falę i przez chwilę daje broni wysysanie many.
+Archmage	Zaklęcia bez kanałowania kosztują więcej many i zadają dodatkowe obrażenia od błyskawic, zależnie od maksymalnej many.
+Arctic Armour	Lodowa osłona, która z czasem nabiera warstw. Cios wroga wręcz zdejmuje warstwę i razi go wybuchem lodu.
+Arctic Howl	Zmieniasz się w wilkołaka i wyjesz lodowato: ranisz wrogów i zamrażasz podatnych. Trafiając zamrożonych, wzmacniasz ataki zimnem.
+Armour Breaker	Mocny cios, który odrzuca wrogów i osłabia ich pancerz.
+Armour Piercing Rounds	Ładuje kuszę magazynkiem szybkich bełtów, które kruszą pancerz wrogów.
+Artillery Ballista	Stawia balistę, która zasypuje obszar bełtami przygważdżającymi i kaleczącymi wrogów.
+Attrition	Im dłużej walczysz z rzadkim lub unikatowym wrogiem, tym mocniej go bijesz, a w końcu możesz go dobić.
+Ball Lightning	Powolna kula przelatuje przez wrogów i wielokrotnie razi prądem tych w pobliżu. Z Infusion ognia zwalnia, podpala ziemię i wybucha.
+Barkskin	Gdy wrogowie biją w twoją tarczę energii, przez chwilę zyskujesz pancerz (najwyżej tyle, ile dają założone zbroje).
+Barrage	Wzmacnia następny atak z łuku lub rzut włócznią, który powtarza się kilka razy. Zużyte ładunki Frenzy dodają powtórzenia.
+Barrier Invocation	Zbiera energię, gdy wrogowie trafiają w twoją tarczę energii, a potem odpala włożone zaklęcia.
+Berserk	Wzmacnia twoją Wściekłość, ale tracisz życie, gdy Wściekłość nie spada.
+Blade Conduit	Przez miecz ściągasz błyskawicę: wybuch wokół ciebie zostawia porażającą ziemię.
+Blade Plunge	Wbijasz ostrze w ziemię: pęknięcia zostawiają zakopane ostrza, które wybuchają po zakończeniu. Dłuższe trzymanie to mocniejsze wybuchy.
+Blade Vortex	Trzymając przycisk, wyciągasz z wrogów nadzienia (Impale) jako ostrza, które krążą wokół ciebie i ranią.
+Blade of Night	Tnie sztyletem i wywołuje uchwyt ciemności. Atakując z ukrycia, doskakujesz i trafiasz wszystkich w szerokim łuku.
+Blasphemy	Zamienia włożone klątwy w aury działające na wszystkich pobliskich wrogów.
+Blink	Zastępuje przewrót krótką teleportacją na średni dystans.
+Blood Hunt	Doskok i przebicie celu. Jeśli stracił dużo krwi, wybucha, a jego krwawienie zostaje zużyte.
+Blood Rage	Zużywa całą Wściekłość i zamienia ją w ładunki Frenzy.
+Bloodhound's Mark	Znaczy cel: utrata krwi zbliża go do ciężkiego ogłuszenia. Ogłuszenie lub śmierć po dużym krwawieniu wywołuje krwawy wybuch.
+Bloodied Blade	Dwa wirujące cięcia w przód. Na sparowanym wrogu robią krwawy wybuch, który powoduje krwawienie.
+Bone Cage	Stawia wokół ciebie pierścień kościanych kolców, które ranią i przygważdżają dotykających je wrogów.
+Bone Offering	Nabija szkieleta na kościany kolec: dopóki stoi, twoje sługi dostają mniej obrażeń i mają osłonę przed mocnymi ciosami.
+Boneshatter	Cios, który ciężko ogłusza podatnych wrogów. Ogłuszenie daje falę uderzeniową i ładunek Endurance.
+Bonestorm	Trzymając, tworzysz rój kościanych kolców, a po puszczeniu strzelasz nimi. Ładunki Power powiększają wybuchy.
+Briarpatch	Zbiera część obrażeń z ataków, a następne zaklęcie zamienia je w cierniste podłoże raniące idących wrogów.
+Cast on Critical	Trafienia krytyczne dają energię; po naładowaniu same odpalają włożone zaklęcia.
+Cast on Dodge	Przewroty dają energię; po naładowaniu same odpalają włożone zaklęcia.
+Cast on Elemental Ailment	Zamrażanie, porażanie i podpalanie wrogów daje energię, która sama odpala włożone zaklęcia.
+Cast on Minion Death	Śmierć stałych sług daje energię, która odpala włożone zaklęcia (bez zaklęć przywołujących).
+Charge Regulation	Mocne wzmocnienia zależne od posiadanych ładunków, ale co kilka sekund je zużywa.
+Charged Slash	Porażające cięcie przed sobą. Z postawy gotowości robi obrót i wysyła przeskakujące pociski prądu.
+Charged Staff	Zużywa wszystkie ładunki Power i ładuje kij prądem: więcej obrażeń od błyskawic i fala przy atakach.
+Cloak of Darkness	Otula cię cieniem: zużywana Ciemność zamienia się w osłonę (Guard).
+Cluster Grenade	Odbijający się granat, który po wybuchu rozrzuca krąg małych granatów.
+Cluster Trap	Pułapka strzelająca masą małych bomb, które wybuchają i nadziewają wrogów odłamkami.
+Cobra Lash	Rzuca wężowy pocisk karmiący się trucizną; zatrutym zamienia ją w silniejszą (nekrotyczną). Z ukrycia przeskakuje dalej.
+Combat Frenzy	Daje ładunek Frenzy, gdy zamrozisz, sparaliżujesz prądem lub przygwoździsz wroga (nie częściej niż co kilka sekund).
+Comet	Ściąga z nieba bryłę lodu o dużych obrażeniach. Z Infusion ognia robi wielki wybuch lodu i ognia.
+Concussive Trap	Pułapka z falą uderzeniową, która mocno zbliża do ogłuszenia. Rozbija zamrożonych, rozrzuca ogień i powiększa chmury gazu.
+Contagion	Zaraża wroga obrażeniami od chaosu w czasie; po jego śmierci zaraza, klątwy i trucizny przechodzą na innych.
+Contingency Plan	Na chwilę pozwala rzucać więcej pułapek (każda zużywa jedno użycie).
+Convalescence	Daje przycisk, który od razu zaczyna odnawiać tarczę energii i chroni to odnawianie przed przerwaniem.
+Cross Slash	Jako wilkołak odskakujesz, drapiąc ziemię obiema łapami. Trafienie oznaczonego celu obiema odpala znak i dodatkową falę.
+Cull The Weak	Doskok i przebicie: dobija słabych wrogów i przeskakuje na kolejnych do dobicia. Daje ładunki Frenzy.
+Cyclone	Wirujesz, raniąc wszystko wokół i idąc naprzód. Przejmuje żywioł z podłoża.
+Dark Effigy	Stawia totem, który ostrzeliwuje wrogów cierpiących od chaosu w czasie.
+Defiance Banner	Ataki zbierają Chwałę. Gdy jest pełna, stawiasz sztandar dający tobie i sojusznikom pancerz, unikanie i szybkość ruchu.
+Despair	Klątwa obszarowa obniżająca odporność wrogów na chaos.
+Detonate	Odpala wszystkie rozstawione pułapki po kolei.
+Detonate Dead	Wysadza zwłoki, raniąc wrogów wokół.
+Detonating Arrow	Naciągasz i wypuszczasz płonącą strzałę; przy pełnym naładowaniu wybucha na końcu lotu.
+Devour	Jako wiwerna pożerasz zwłoki lub słabego wroga: odzyskujesz życie i zyskujesz ładunki Power. Z daleka doskakujesz.
+Disengage	Odskakujesz, rozrywając ziemię włócznią. Na sparowanym wrogu daje falę i ładunek Frenzy.
+Dread Banner	Ataki zbierają Chwałę. Sztandar daje tobie i sojusznikom odporność na statusy żywiołów, wyższe maksymalne odporności i ładunki flaszek.
+Duplicity	Przygotowujesz pułapkę na atak: następny cios pochłania cień zamiast ciebie, a ty pojawiasz się w ukryciu za wrogiem.
+Earthquake	Uderzenie w ziemię: rani obszar i zostawia spowalniające podłoże, które po chwili wybucha.
+Earthrend	Orze ziemię mieczem: powstaje raniące pęknięcie z ostrzem na końcu.
+Earthshatter	Uderzenie, które wysyła pęknięcie i stawia kamienny słup. Okrzyk obok rozbija słup i rani wrogów.
+Echoing Strikes	Zużywa ładunki Frenzy: następny cios powtarza się jako widma w innych miejscach.
+Eclipse	Zbierasz Chwałę z Ciemności. Po naładowaniu każdy atak liczy się jak z ukrycia, a cienie nie znikają, ale Ciemność szybko ucieka.
+Electrocuting Arrow	Strzała wybucha i wbija w wroga pręt, przez który błyskawice zbliżają go do paraliżu prądem.
+Electrocution Trap	Pułapka z wyładowaniem, które paraliżuje prądem; nadzienia na celach zadają dodatkowe obrażenia od błyskawic.
+Elemental Conflux	Losowo mocno zwiększa obrażenia jednego żywiołu, a żywioł często się zmienia.
+Elemental Invocation	Zamrażanie, porażanie i podpalanie dają energię, którą zużywasz, by odpalić włożone zaklęcia.
+Elemental Sundering	Wbijasz włócznię: impuls zużywa zamrożenia, porażenia i podpalenia wokół, a każde wybucha swoim żywiołem.
+Elemental Weakness	Klątwa obszarowa obniżająca odporności wrogów na żywioły.
+Ember Fusillade	Tworzy nad tobą żarzące kule, które po chwili lecą w wrogów. Z Infusion błyskawic wszystkie wysyłają przeskakujące promienie.
+Emergency Reload	Natychmiast przeładowuje wszystkie magazynki kuszy i na chwilę je wzmacnia.
+Enfeeble	Klątwa obszarowa: wrogowie zadają mniej obrażeń.
+Engage	Dźgnięcie, które odrzuca i zbliża do ogłuszenia. Na sparowanym wrogu daje wybuch i ładunek Frenzy.
+Entangle	Pełznące pęknięcie z korzeniami, a pnącza łapią pobliskich wrogów, raniąc i spowalniając ich.
+Escape Shot	Odskok i lodowa strzała, która wychładza lub zamraża wrogów w miejscu, z którego uciekasz.
+Essence Drain	Pocisk, który nakłada mocne obrażenia od chaosu w czasie.
+Eternal Rage	Stale odnawia Wściekłość.
+Ethereal Knives	Salto w tył i wachlarz sztyletów, które ranią i nadziewają. Z ukrycia nie przerywa ukrycia i nakłada widmowe nadzienia.
+Eviscerate	Za ładunki Frenzy teleportujesz się między wrogami i tniesz ich; każde zabicie przedłuża serię.
+Explosive Grenade	Odbijający się granat z potężnym ognistym wybuchem.
+Explosive Shot	Ładuje kuszę płonącymi bełtami, które wybuchają i detonują granaty w zasięgu.
+Explosive Spear	Rzut włócznią z ładunkiem, która wbija się i po chwili wybucha. Ładunek Frenzy daje natychmiastowy, mocniejszy wybuch.
+Eye of Winter	Lecące oko bez przerwy wypuszcza raniące odłamki po spirali; przejmuje żywioł z podłoża.
+Falling Thunder	Ładujesz kij prądem i uderzasz w ziemię przed sobą. Ładunki Power dodają pociski błyskawic.
+Fangs of Frost	Lodowe dźgnięcie; na sparowanym wrogu daje mroźny wybuch i lód na ziemi.
+Feral Invocation	Zbiera energię z wydawanej many, a potem tworzy widma, które atakują włożoną umiejętnością zmiany postaci.
+Ferocious Roar	Jako niedźwiedź ryczysz: zyskujesz Wściekłość, a następne ataki kruszą pancerz.
+Fire Trap	Pułapka z ogniem, bardzo dobra do podpalania.
+Fireball	Duża kula ognia wybuchająca po trafieniu; z Infusion ognia rozrzuca mniejsze kule.
+Firestorm	Deszcz ognistych pocisków na obszar. Infusion (ogień, błyskawice, zimno) dodaje mu efekty.
+Flame Breath	Jako wiwerna wzlatujesz i ziejesz ogniem; Wściekłość wydłuża zionięcie.
+Flame Wall	Ściana ognia, która podpala i dodaje ogień pociskom przelatującym przez nią.
+Flameblast	Trzymając, gromadzisz energię; po puszczeniu wielki wybuch, tym większy, im dłużej trzymasz.
+Flash Grenade	Odbijający się granat, który oślepia i ogłusza.
+Flicker Strike	Teleport do wroga i cios. Ładunki Power dają kolejne teleporty i ciosy.
+Forge Hammer	Ciskasz płonący młot, który wbija się w ziemię; można go przywołać z powrotem albo rozbić okrzykiem na fale lawy.
+Fortifying Cry	Okrzyk dający osłonę (Guard); kolejne ataki tarczą wysyłają falę.
+Fragmentation Rounds	Przebijające bełty rozpadające się w locie; rozbijają zamrożonych i lodowe kryształy.
+Freezing Mark	Oznaczony cel łatwiej zamrozić; po zamrożeniu dostajesz bonus obrażeń od zimna.
+Freezing Salvo	Z czasem zbiera pieczęcie; strzał zużywa je i powtarza się za każdą.
+Freezing Trap	Pułapka z lodowym wybuchem i serią mniejszych; mocno zamraża.
+Frost Bomb	Pulsująca kula mrozu osłabia odporności wrogów, a na końcu wybucha i zostawia Infusion zimna.
+Frost Darts	Lodowe pociski; na wychłodzonych lub zamrożonych tworzą dodatkowe bryły lodu.
+Frost Wall	Ściana lodowych kryształów, która zatrzymuje wrogów i wybucha po zniszczeniu.
+Frostbolt	Powolny przebijający pocisk lodu, który dobrze wychładza i wybucha na ścianie.
+Frozen Locus	Odskok i lodowy kryształ, który po rozbiciu wybucha.
+Furious Slam	Jako niedźwiedź walisz w ziemię podwójną falą; Wściekłość powiększa fale.
+Fury of the Mountain	Jako niedźwiedź raz po raz walisz w ziemię, a od uderzeń rozchodzą się pęknięcia z lawą.
+Galvanic Rounds	Bełty z prądem, które po trafieniu strzelają przeskakującymi błyskawicami.
+Gas Arrow	Strzała tworzy chmurę łatwopalnego gazu trującego; umiejętność detonująca ją wysadza.
+Gas Grenade	Granat z trującym gazem, który rośnie; można go zdetonować.
+Gathering Storm	Salto w tył, ładowanie kija prądem i doskok przez wrogów; puszczenie w idealnym momencie dodaje fale.
+Ghost Dance	Co jakiś czas dostajesz osłony, które po trafieniu przywracają tarczę energii zależnie od unikania.
+Glacial Bolt	Lodowe bełty, które na końcu lotu stawiają dwie ściany kryształów.
+Glacial Cascade	Lodowe pęknięcie zakończone wielkim kolcem; zamrożonym zadaje duże obrażenia i zużywa zamrożenie.
+Glacial Lance	Przebijająca włócznia zostawia lodowe odłamki, które wychładzają; z ładunkiem Frenzy odłamki wybuchają.
+Gladiator's Prowess	Obrót z dwoma mieczami; reaguje na parowanie, krwawienie i ogłuszenie, i wprowadza w postawy.
+Grim Bargain	Pakt z Prosperem: trafienia krytyczne odnawiają Ciemność, a ona jest mocniejsza.
+Grim Feast	Gdy twoje odradzające się sługi giną, zbierasz część ich życia, by przywrócić je przez Grim Resurrection.
+Haemorrhage	Trzy długie cięcia; na krwawiących przyspieszają krwawienie i wywołują krwawy wybuch.
+Hailstorm Rounds	Zbiera lodowe bełty, a potem wystrzeliwuje je wszystkie naraz jako deszcz nad celem.
+Hammer of the Gods	Ciężkie ogłuszenia zbierają Chwałę. Po naładowaniu z nieba spada ogromny młot.
+Hand of Chayula	Doskok i cios, który odpala włożone znaki mocniej i klątwy na dłużej.
+Herald of Ash	Mocne „przebicie” zabijającym ciosem wywołuje wybuch, który podpala wrogów wokół.
+Herald of Blood	Krwawienie boli bardziej, a zabity wykrwawiony wróg wybucha krwią.
+Herald of Ice	Rozbicie zamrożonego wroga atakiem robi lodowy wybuch.
+Herald of Plague	Zabicie zatrutego wroga przenosi truciznę na innych i czasem ich spowalnia.
+Herald of Thunder	Po zabiciu porażonych twoje kolejne ataki puszczają pioruny we wszystkich wokół.
+Hexblast	Wysadza klątwy na wrogach, zadając chaos; klątwy trwające ponad połowę czasu wybuchają mocniej.
+High Velocity Rounds	Przebijające bełty; wrogom z całkiem zniszczonym pancerzem zadają dodatkowe obrażenia.
+Ice Nova	Fala lodu we wszystkie strony, która odrzuca wrogów; można ją wywołać z lecącego Frostbolta.
+Ice Shards	Bełty zostawiają na ziemi lodowe miny, które wybuchają pod stopami, tym mocniej, im dłużej leżą.
+Ice Shot	Lodowa strzała, która po trafieniu rozsypuje stożek odłamków.
+Ice Strike	Szybkie lodowe dźgnięcie; trzecie z serii jest wolniejsze i mocniejsze.
+Ice-Tipped Arrows	Następne ataki z łuku lub włóczni zamieniają obrażenia fizyczne na zimno i rzucają odłamki lodu.
+Incendiary Shot	Płonące bełty rozpadające się w locie, które podpalają.
+Incinerate	Wydana mana daje paliwo; potem ziejesz z ręki strumieniem ognia, tym silniejszym, im dłużej.
+Infernal Cry	Okrzyk wzmacnia ataki wręcz, a wrogowie w zasięgu wybuchają ogniem po śmierci.
+Intimidate	Okrzyk zastrasza wrogów; następne ciosy wysyłają fale uderzeniowe.
+Iron Ward	Zbiera część obrażeń zatrzymanych przez pancerz i oddaje je jako krąg kolców.
+Jagged Edge	Wyciąganie nadzień pokrywa broń odłamkami, które dodają obrażenia fizyczne wręcz.
+Killing Palm	Doskok i cios, który dobija słabych wrogów i daje ładunki Power.
+Leap Slam	Skok z uderzeniem buławy, które rani i odrzuca wrogów.
+Lightning Arrow	Naładowana strzała; po trafieniu strzela błyskawicami w pobliskich wrogów.
+Lightning Conduit	Piorun w stożku przed tobą; dużo mocniejszy na porażonych.
+Lightning Rod	Strzała spada z góry, wybucha prądem i zostaje w ziemi; przeskakujące błyskawice ładują ją ponownie.
+Lightning Spear	Włócznia po trafieniu rozpryskuje pioruny na innych wrogów.
+Lightning Warp	Teleport do słabego wroga, który go rozsadza; silniejszemu nakłada znak na później. Zostawia Infusion błyskawic.
+Lingering Illusion	Każdy przewrót zostawia twoją iluzję; zniszczona przez wroga daje ładunek Power.
+Living Bomb	Zasiewasz ogień w wrogu; po dużych obrażeniach lub śmierci wybucha.
+Lunar Assault	Jako wilkołak tniesz pazurami łuk światła księżyca i lodu.
+Lunar Blessing	Jako wilkołak ofiarujesz Wściekłość księżycowi: bonus zimna dla ciebie i wilków.
+Magma Barrier	Zwiększa szansę bloku i ładuje tarczę lawą; pełna wyrzuca lawę przy bloku i daje ładunek Endurance.
+Magnetic Salvo	Pociski w górę szukają bełtów i strzał z innych ataków błyskawic i wysadzają je.
+Mana Remnants	Zabijanie i krytyki na wrogach z efektami żywiołów zostawiają orby many; mana może przekroczyć maksimum.
+Mana Tempest	Burza, która wzmacnia twoje zaklęcia za manę, póki w niej stoisz, ale stale tę manę pożera.
+Mantra of Destruction	Po uzbieraniu Combo następny atak kijem zadaje dodatkowy chaos.
+Molten Blast	Wyrywasz płonącą skałę i ciskasz ją; wybucha i rozrzuca odłamki.
+Molten Forge	Z nieba spada kowadło; uderzanie w nie daje fale i wzmacnia twoje uderzenia ogniem.
+Mortar Cannon	Totem-armata strzelający włożonymi granatami, z dużo szybszym odnawianiem.
+Nightmare	Zbierasz Chwałę z tworzenia cieni, a potem zamieniasz je w niezniszczalne demony, które walczą same.
+Null Trap	Pułapka rozrywa przestrzeń, zadając chaos i wywołując uchwyt ciemności.
+Oil Barrage	Jako wiwerna plujesz olejem; z ładunkami Power zamiast tego strzelasz naelektryzowanym olejem.
+Oil Grenade	Granat rozlewa olej, który potem można podpalić.
+Orb of Storms	Kula prądu strzelająca błyskawicami; po wygaśnięciu zostawia Infusion błyskawic.
+Overwhelming Presence	Aura: pobliskich wrogów łatwiej ogłuszyć i nałożyć na nich statusy żywiołów.
+Pain Offering	Nabija szkieleta na kolec: pobliskie sługi atakują szybciej i mocniej.
+Perfect Strike	Ładujesz broń ogniem; puszczenie w idealnym momencie daje falę ognia.
+Perforate	Trzy szybkie dźgnięcia, ostatnie wierci i powoduje krwawienie.
+Permafrost Bolts	Lodowe bełty rozpadające się w locie, bardzo dobre do zamrażania.
+Pestilent Volley	Odskok i rzut nożami, które po chwili wybuchają; w zatrutych tworzą chmurę gazu.
+Plague Bearer	Gromadzi część obrażeń z twoich trucizn, a potem uwalnia je wokół.
+Plasma Blast	Długo ładowany, niszczycielski bełt, który przebija wrogów i wybucha na ścianie.
+Poison Trap	Pułapka z trującym gazem; można go zdetonować.
+Poisonburst Arrow	Strzała z wybuchem trucizny na obszarze.
+Pounce	Jako wilkołak skaczesz w cel; odpala znak na najrzadszym trafionym wrogu.
+Primal Strikes	Do trzech naładowanych prądem dźgnięć; na porażonych przyzywa duchy.
+Profane Ritual	Znaczysz zwłoki runą, która rani chaosem, a po zakończeniu daje ładunek Power.
+Projected Mirage	Przewrót zostawia na chwilę miraż, który używa włożonych ataków dystansowych.
+Raging Spirits	Zaklęcia ognia przywołują latające płonące czaszki atakujące wrogów.
+Rain of Arrows	Deszcz strzał z góry; ładunek Frenzy dodaje strzały.
+Rain of Steel	Ciężkie ogłuszenia zbierają Chwałę; po naładowaniu deszcz mieczy.
+Raise Zombie	Z zwłok lub ładunku Power tworzy krótko żyjącego zombie.
+Rake	Doskok i rozdzierające cięcie, które powoduje krwawienie.
+Rampage	Jako niedźwiedź szarżujesz, waląc w ziemię; Wściekłość wydłuża szarżę.
+Rapid Assault	Sześć szybkich dźgnięć; ostatnie zostawia w celu grot, który można wysadzić.
+Rapid Shot	Duży magazynek gorących bełtów; nagrzaną kuszę wykorzystują inne umiejętności.
+Ravenous Swarm	Z ciała wylatują roje owadów, które trują wrogów i kruszą ich pancerz.
+Reaper's Invocation	Zabójstwa wręcz dają energię, którą zużywasz, by odpalić włożone zaklęcia.
+Rending Dash	Przebijający doskok przez wrogów, który dobija słabych i daje ładunki Frenzy.
+Resonating Shield	Walisz bronią w tarczę, wysyłając fale; trzymając, blokujesz ataki.
+Rhoa Mount	Rhoa, której możesz dosiąść z łukiem lub włócznią; pieszo walczy obok ciebie.
+Rolling Magma	Jako wiwerna rzucasz kulę magmy, która odbija się naprzód.
+Rolling Slam	Uderzenie, które ogłusza i odrzuca, a potem drugie, mocniejsze.
+Sacrifice	Twoje odradzające się nieumarłe sługi mogą służyć zamiast zwłok, ale wracają wolniej.
+Sand Scour	Krok w tył, cięcie i piasek w oczy: oślepia i ogłusza podatnych.
+Sandblast	Trafienia zbierają Chwałę; po naładowaniu krąży wokół ciebie dysk piasku.
+Savage Fury	Zbierasz szał atakując, a po użyciu w formie zwierzęcia zadajesz więcej, ale tracisz życie.
+Scavenged Plating	Kruszenie pancerza wrogów daje ci kawałki zbroi: więcej pancerza i cierni.
+Scrap Collector	Pułapki i granaty zostawiają złom, który daje dodatkowe użycia.
+Seething Metal	Zakopane ostrza zmieniają się w latające miecze, które potem wystrzeliwujesz.
+Seismic Cry	Raniący okrzyk, który odrzuca i ogłusza podatnych; może wzmocnić uderzenia w ziemię.
+Shadow Assault	Trzy szybkie ciosy, ostatni tworzy cień, który dalej atakuje.
+Shadow Extraction	Obrót z dwoma trafieniami; wrogów w Ciemności dźga w plecy dodatkowy cień.
+Shard Scavenger	Zużywanie zamrożeń, porażeń, podpaleń lub zniszczonego pancerza przeładowuje kuszę i odnawia granaty.
+Shattering Palm	Doskok i cios pokrywający wrogów lodem, który po obrażeniach pęka i wybucha.
+Shield Charge	Szarża z tarczą, blokując po drodze, z uderzeniem na końcu.
+Shield Wall	Stawia kamienny mur, który twoje uderzenia i okrzyki rozbijają, raniąc wrogów.
+Shock and Awe	Porażanie zbiera Chwałę; po naładowaniu broń dostaje błyskawice i wyładowania.
+Shockburst Shards	Naładowane bełty; na wrogach z efektem błyskawic wywołują impulsy.
+Shockchain Arrow	Strzała naprowadzana na porażonych, z falami i przeskokami, na końcu zostaje jako pręt.
+Shockwave Totem	Totem, który raz po raz wali w ziemię wokół siebie.
+Shroud	Doskok w cieniu i wejście w ukrycie; zostawiony cień oślepia wrogów.
+Siege Ballista	Balista strzelająca w górę bełtami, które wybuchają po spadnięciu.
+Siege Cascade	Bełty lecące w górę spadają obok każdego wroga na obszarze i wybuchają.
+Siphon Elements	Zamrażanie, porażanie i podpalanie czasem zostawia Infusion.
+Siphoning Strike	Doskok i cios kijem; z porażonego wysysa prąd i daje ładunek Power.
+Skeletal Arsonist	Przywołuje szkielety rzucające bomby, które na rozkaz wysadzają inne sługi.
+Skeletal Brute	Przywołuje silne szkielety, które ogłuszają i na rozkaz krzyczą bojowo.
+Skeletal Cleric	Przywołuje szkielety leczące inne sługi i wskrzeszające poległych.
+Skeletal Frost Mage	Przywołuje szkielety magów lodu, które na rozkaz osłaniają twoje sługi lodem.
+Skeletal Reaver	Przywołuje agresywne szkielety wojowników, które na rozkaz wpadają w szał.
+Skeletal Sniper	Przywołuje szkielety łuczników dalekiego zasięgu, na rozkaz strzelające gazem.
+Skeletal Storm Mage	Przywołuje szkielety magów burzy, na rozkaz ciskające piorun w poległe szkielety.
+Skewer	Doskok i rozprucie, które zadaje cięższą ranę (Weakness), mocniejszą na ogłuszonych.
+Slicing Winds	Za ładunki Frenzy miecz otacza się wiatrem: więcej obrażeń i wietrzne ostrza.
+Snap	Zużywa zamrożenie, porażenie lub podpalenie, robi wybuch żywiołu i zostawia Infusion.
+Snipe	Długie naciąganie i potężny strzał; idealne puszczenie daje wybuch.
+Sniper's Mark	Następny krytyk w oznaczony cel zadaje więcej i daje ładunek Frenzy.
+Soul Extraction	Trzymając, wyrywasz dusze wrogów przed tobą, zadając chaos.
+Soul Offering	Nabija szkieleta na kolec: dopóki stoi, masz mocne wzmocnienie zaklęć.
+Spark	Garść iskier chaotycznie pełznących po ziemi; z Infusion zimna wiele naraz dookoła.
+Spear of Solaris	Po naładowaniu Chwały rzut włócznią bogini Solaris: wielkie uderzenie i słup światła.
+Spearfield	Z ziemi wyrastają włócznie, które wybuchają po dotknięciu i kaleczą.
+Spell Totem	Za 3 ładunki Power lub Endurance stawia totem rzucający włożone zaklęcia.
+Spiral Volley	Obrót i krąg zaklętych strzał we wrogów wokół; ładunki Frenzy wzmacniają.
+Spirits of Solerai	Zaklęcia ognia przyzywają na chwilę niezniszczalne duchy, które rzucają ogień.
+Staggering Palm	Doskok i cios, który ciężko ogłusza podatnych i przeskakuje dalej.
+Stampede	Szarża z pękającą ziemią, zakończona skokiem, który wysadza pęknięcia.
+Storm Lance	Naelektryzowana włócznia wbija się i co chwilę razi wrogów.
+Storm Wave	Zamach kijem posyła błyskawicę długim pęknięciem przed siebie.
+Stormblast Bolts	Bełty wokół celu, które wybuchają od detonacji lub błyskawicy.
+Stormcaller Arrow	Strzała wbija się i po chwili ściąga piorun, który często poraża.
+Sunder	Uderzenie z falującym pęknięciem; wrogowie bez pancerza dostają więcej obrażeń fizycznych.
+Supercharged Slam	Długie ładowanie i ogromne uderzenie z wstrząsami wtórnymi.
+Tame Beast	Oplata rzadką bestię duchami; pokonana trafia do gema jako twój towarzysz.
+Tempest Bell	Po uzbieraniu Combo upuszczasz wielki dzwon; uderzanie w niego wysyła fale.
+Tempest Flurry	Seria agresywnych ciosów; czwarte użycie z rzędu ściąga porażający piorun.
+Temporal Chains	Klątwa spowalniająca wrogów i wydłużająca efekty na nich.
+Thrashing Vines	Z ziemi wyskakują wielkie pnącza i walą w pobliskich wrogów.
+Thunderous Leap	Skok i wbicie włóczni z falą prądu.
+Thunderstorm	Burza z piorunami i deszczem; moczy wrogów, więc łatwiej ich porazić i zamrozić.
+Time of Need	Co jakiś czas leczy cię i zdejmuje klątwy i efekty żywiołów.
+Tornado	Wir, który wciąga wrogów i rani w czasie; przejmuje żywioł z podłoża.
+Tornado Shot	Strzał tworzy tornado; pociski wpadające w nie rozpryskują się pierścieniem.
+Toxic Domain	Toksyczne podłoże: wyższe koszty, ale odnawianie życia i trujące pęcherze z ataków.
+Toxic Growth	Deszcz trujących pęcherzy, które po chwili wybuchają.
+Trail of Caltrops	Przewroty i skoki zostawiają za tobą kolczatki.
+Trinity	Zbiera powinowactwo z ogniem, zimnem i błyskawicami, wzmacniając obrażenia od żywiołów.
+Twister	Trąba powietrzna idąca przed siebie, która oślepia i wielokrotnie trafia.
+Unearth	Kolce z kości ranią, a kości zwłok składają się w krótko żyjące konstrukty.
+Vaulting Impact	Skok i uderzenie z falą; oszołomionym łamie postawę, więc dostają więcej.
+Vine Arrow	Strzała wypuszcza roślinę, której pnącza spowalniają i ranią chaosem.
+Viper Strike	Trujące dźgnięcie, z daleka z doskokiem i wybuchem trucizny.
+Viper's Bite	Jadowite dźgnięcie; mocno zatrutych atakuje dodatkowo wielki wąż.
+Volcanic Fissure	Uderzenie tworzy rozgałęzione pęknięcie z lawą, które zostaje na chwilę.
+Volcano	Wulkan strzelający płonącymi pociskami; uderzenia w niego dają kolejne.
+Voltaic Grenade	Granat z wyładowaniem, po którym błyskawice zbliżają wrogów do paraliżu.
+Voltaic Mark	Oznaczony cel łatwiej sparaliżować prądem, co daje bonus błyskawic.
+Vulnerability	Klątwa: twoje trafienia omijają część pancerza wrogów.
+Walking Calamity	Po naładowaniu Chwały wokół spadają meteory, a ty dostajesz ogień i Wściekłość.
+War Banner	Sztandar dający tobie i sojusznikom obrażenia, szybkość i celność ataków.
+Wave of Frost	Salto w tył i fala mrozu, która zamraża podatnych.
+Weaver's Trap	Rzuca naraz wszystkie włożone pułapki.
+Whirling Assault	Idziesz naprzód, wirując i bijąc wrogów wokół.
+Whirling Blades	Obrót i spirala noży, które nadziewają wrogów.
+Whirling Slash	Okrężne cięcie z wichrem, który spowalnia i oślepia.
+Whirlwind Lance	Rzut włócznią tworzy wir, który spowalnia i oślepia; wejście w niego go rozrywa.
+Whispers of the Damned	Łączy przeklętych wrogów: chaos zadany jednemu zabiera życie pozostałym.
+Wind Blast	Podmuch wiatru z zamachu, który oszałamia i odrzuca.
+Wind Dancer	Zbiera stopnie większego unikania; po trafieniu zużywa je i odrzuca wrogów.
+Wind Serpent's Fury	Za ładunki Frenzy gigantyczne pchnięcie włócznią z wężami z wiatru.
+Wing Blast	Jako wiwerna odskakujesz machnięciem skrzydeł, odrzucając wrogów.
+Withering Presence	Aura, która co jakiś czas osłabia pobliskich wrogów na chaos (Wither).
+Wolf Pack	Przywołuje watahę wilków jako towarzyszy.
+Worldcutter	Ładujesz miecz mocą i rozcinasz świat: uderzenie rośnie z każdym stopniem.
+Abiding Hex	Klątwy rzucane przez ciebie zużywają ładunek Power i wtedy trwają dużo dłużej.
+Abundant Remnants I	Umiejętności zostawiające Remnant (kulkę do zebrania) tworzą ich więcej.
+Abundant Remnants II	Umiejętności zostawiające Remnant (kulkę do zebrania) tworzą ich więcej.
+Accelerated Growth	Umiejętności roślinne po przerośnięciu (Overgrow) wypuszczają wybuchający kwiat.
+Acrimony	Obrażenia w czasie (poza efektami jak podpalenie) są większe i spowalniają odnawianie życia u wrogów. Nie działa na umiejętności sług.
+Acute Affliction	Efekty trwające najwyżej sekundę zadają więcej obrażeń w czasie (poza efektami jak podpalenie).
+Adhesive Grenades I	Granaty nie odbijają się, tylko zatrzymują tam, gdzie spadną.
+Adhesive Grenades II	Granaty zatrzymują się tam, gdzie spadną, i biją mocniej, im dłużej leżą.
+Advancing Storm	Burze pojawiają się przy tobie i suną w stronę celu.
+Aftershock I	Twoje uderzenia w ziemię (Slam) mogą wywołać wstrząs wtórny.
+Aftershock II	Twoje uderzenia w ziemię (Slam) mogą wywołać wstrząs wtórny.
+Alignment I	Ataki z łuku pokazują jeden z czterech kierunków; strzał w ten kierunek bije dużo mocniej. Nie działa na umiejętności kanałowane.
+Alignment II	Ataki z łuku pokazują jeden z czterech kierunków; strzał w ten kierunek bije dużo mocniej. Nie działa na umiejętności kanałowane.
+Ambrosia I	Umiejętność zużywa ładunki flaszki many i w zamian dodaje obrażenia od błyskawic.
+Ambrosia II	Umiejętność zużywa ładunki flaszki many i w zamian dodaje obrażenia od błyskawic.
+Ammo Conservation I	Strzelając z kuszy, czasem nie zużywasz bełtu.
+Ammo Conservation II	Strzelając z kuszy, czasem nie zużywasz bełtu.
+Amplification	Porażenia z tej umiejętności są silniejsze.
+Ancestral Advantage	Po zużyciu sparowania następny cios lub uderzenie w ziemię jest wzmocnione przez przodków.
+Ancestral Call I	Co kilka sekund twój cios wręcz dostaje mocne wzmocnienie przodków. Nie dla sług ani umiejętności z warunkiem użycia.
+Ancestral Call II	Co kilka sekund twój cios wręcz dostaje mocne wzmocnienie przodków. Nie dla sług ani umiejętności z warunkiem użycia.
+Ancestral Crescendo	Ostatni cios kończący serię ataków jest wzmocniony przez przodków.
+Ancestral Inferno	Co kilka sekund twoje zaklęcie ognia dostaje mocne wzmocnienie przodków.
+Arcane Surge	Gdy wydasz dość many na zaklęcia, na chwilę szybciej odnawiasz manę i rzucasz czary.
+Armour Demolisher I	Kruszenie pancerza przez tę umiejętność jest silniejsze.
+Armour Demolisher II	Kruszenie pancerza przez tę umiejętność jest silniejsze.
+Armour Explosion	Ataki i okrzyki wywołują ognisty wybuch, gdy do końca skruszą pancerz wroga.
+Armour Implosion	Trafienie wroga ze skruszonym pancerzem wywołuje implozję, ale ta umiejętność sama pancerza już nie kruszy.
+Astral Projection	Nova wybucha w miejscu, w które celujesz, a nie wokół ciebie.
+Atmospheric Mana	Gdy masz mało many, przez chwilę brak many nie blokuje rzucania zaklęć.
+Barbs I	Po odwecie cierniami (Thorns) twoje ciosy przez chwilę zadają też obrażenia cierni.
+Barbs II	Po odwecie cierniami (Thorns) twoje ciosy przez chwilę zadają też obrażenia cierni.
+Battershout	Okrzyk zużywa do końca skruszony pancerz i robi fizyczne wybuchy, ale sam pancerza nie kruszy.
+Beguiling Shades	Gdy ktoś ma wykryć cię w ukryciu, poświęcany jest najbliższy cień i zostajesz niewidoczny jeszcze chwilę. Może działać wielokrotnie.
+Behead I	Zabijając rzadkiego potwora, kradniesz mu jedną z jego właściwości.
+Behead II	Zabijając rzadkiego potwora, kradniesz mu dwie z jego właściwości.
+Bidding I	Słudzy biją mocniej, a ich umiejętności na rozkaz (Command) szybciej się odnawiają.
+Bidding II	Słudzy biją mocniej, a ich umiejętności na rozkaz (Command) szybciej się odnawiają.
+Biting Frost I	Mocniej bije zamrożonych, ale zużywa ich zamrożenie.
+Biting Frost II	Mocniej bije zamrożonych, zużywa zamrożenie i zostawia ich wychłodzonych.
+Blade Eruption	Trafienia wręcz wyrzucają z ziemi zakopane ostrze.
+Blazing Critical	Krytyk tą umiejętnością na chwilę dodaje ogień do wszystkich twoich ataków.
+Blinding Potency	Oślepienie z tej umiejętności jest silniejsze.
+Blood Reave	Zabicie krwawiącego wroga daje ci efekt „Blood-Soaked”, ale umiejętność nie wywołuje krwawienia.
+Bloodthirst	Trafienie krwawiącego wroga daje Wściekłość.
+Bone Shrapnel	Dobicie przygwożdżonego wroga wywołuje wybuch kościanych odłamków.
+Boundless Energy I	Umiejętności Meta (odpalające inne) dużo szybciej zbierają energię.
+Boundless Energy II	Umiejętności Meta (odpalające inne) dużo szybciej zbierają energię.
+Bounty	Zabici wrogowie dają ładunki flaszek i talizmanów (Charm).
+Brambleslam	Uderzenia w ziemię tworzą ciernisty krzew, który rani i kaleczy. Nie dla sług i totemów.
+Breaking Pin	Przygwożdżonym wrogom przy trafieniu kruszysz też pancerz.
+Brink I	Szybciej buduje ciężkie ogłuszenie, ale sama umiejętność ciężko nie ogłuszy.
+Brink II	Szybciej buduje ciężkie ogłuszenie, ale sama umiejętność ciężko nie ogłuszy.
+Brittle Armour	Na zamrożonych obrażenia fizyczne kruszą pancerz; po skruszeniu dostają też więcej obrażeń od zimna.
+Brutality I	Więcej obrażeń fizycznych kosztem wszystkich pozostałych typów.
+Brutality II	Więcej obrażeń fizycznych kosztem wszystkich pozostałych typów.
+Burgeon I	Im dłużej kanałujesz (trzymasz przycisk), tym mocniej bije.
+Burgeon II	Im dłużej kanałujesz (trzymasz przycisk), tym mocniej bije.
+Burning Inscription	Wygasające runiczne napisy (Runic Inscription) podpalają ziemię; siła zależy od maksymalnej many.
+Burst Nova	Dodatkowe pociski lecą w koło, ale biją słabiej, a umiejętność dostaje czas odnowienia.
+Bursting Plague	Zatruci wrogowie zbierają zarazę i po śmierci wybuchają. Nie działa na umiejętności sług.
+Cadence	Każde użycie przyspiesza ataki, ale używana zbyt często umiejętność na chwilę się blokuje.
+Calculated Traps	Wrogowie nie uruchamiają pułapek sami; wysadzasz je detonatorem i biją mocniej.
+Caltrops	Rzuty włócznią zostawiają kolczatki tam, gdzie pocisk kończy lot.
+Cannibalism I	Gdy wzmocnienie działa, zabijanie odnawia ci życie.
+Cannibalism II	Gdy wzmocnienie działa, zabijanie odnawia ci życie.
+Catalysing Elements	Umiejętności wzmocnione przez ziemię żywiołu dodatkowo wyładowują ten żywioł.
+Chain I	Pociski przeskakują na więcej celów.
+Chain II	Pociski przeskakują na więcej celów.
+Chain III	Pociski przeskakują na więcej celów.
+Chain Reaction	Przy zasadzce każda kolejna odpalona pułapka bije mocniej.
+Chaos Attunement	Dodaje obrażenia chaosu, ale zwiększa koszt many.
+Chaos Mastery	Umiejętności chaosu dostają jeden poziom więcej.
+Chaotic Freeze	Wrogowie ranieni twoimi efektami chaosu w czasie mogą zostać zamrożeni każdym trafieniem chaosu. Nie dla sług.
+Charge Inhibitor	Więcej obrażeń, gdy masz ładunek, ale umiejętność nie może zużywać ładunków.
+Charge Profusion I	Tworząc ładunek, umiejętność może dać jeszcze jeden.
+Charge Profusion II	Tworząc ładunek, umiejętność może dać jeszcze jeden, a czasem też losowego typu.
+Charged Mark	Aktywowany znak tworzy porażającą ziemię pod celem.
+Charged Shots I	Co trzeci strzał z łuku zwraca część many i dodaje obrażenia od błyskawic.
+Charged Shots II	Co trzeci strzał z łuku dodaje obrażenia od błyskawic.
+Charged Sparks	Zdobycie ładunku Power sprawia, że twoje następne zaklęcia wypuszczają iskry.
+Clarity I	Gdy wzmocnienie działa, szybciej odnawiasz manę.
+Clarity II	Gdy wzmocnienie działa, szybciej odnawiasz manę.
+Clash	Mocniej bije, gdy masz procentowo mniej życia niż wróg; słabiej, gdy masz więcej.
+Cleaving Stance	W postawie gotowości (Ready Stance) twoje umiejętności mają większy obszar.
+Close Combat I	Im bliżej stoi wróg, tym mocniej go bijesz.
+Close Combat II	Im bliżej stoi wróg, tym mocniej go bijesz.
+Cloud Of Vipers	W trujących chmurach pojawiają się żmije, które gryzą i spowalniają wrogów.
+Cold Attunement	Dodaje obrażenia od zimna, ale osłabia ogień i błyskawice.
+Cold Exposure	Zamrożenie dodatkowo osłabia odporności wroga.
+Cold Inhibitor	Więcej ognia i błyskawic, gdy masz Infusion zimna, ale zaklęcie jej nie zużywa.
+Cold Mastery	Umiejętności zimna dostają jeden poziom więcej.
+Combo Finisher I	Działa dopiero po uzbieraniu Combo, za to bije mocniej.
+Combo Finisher II	Działa dopiero po uzbieraniu Combo, za to bije dużo mocniej.
+Combustion	Zabicie podpalonego wroga na chwilę dodaje ogień do twoich ataków.
+Compound Fracture	Trafienie ciężko ogłuszonego nasila jego krwawienie.
+Compressed Duration I	Skraca czas trwania efektów umiejętności.
+Compressed Duration II	Skraca czas trwania efektów umiejętności.
+Conceal	Wchodząc w ukrycie, dostajesz Ciemność.
+Concentrated Area	Mniejszy obszar, ale większe obrażenia obszarowe.
+Concoct I	Zużywa ładunki flaszki życia i w zamian wywołuje mocniejsze krwawienie.
+Concoct II	Zużywa ładunki flaszki życia i w zamian wywołuje mocniejsze krwawienie.
+Concussive Spells	Fizyczne krytyki zaklęć oszałamiają (Daze).
+Considered Casting	Mocniejsze zaklęcia, ale rzucane wolniej.
+Controlled Destruction	Mocniejsze zaklęcia, ale bez trafień krytycznych.
+Controlled Hazard	Pułapki na ziemi (Hazards) przez 3 sekundy po stworzeniu nie mogą się uruchomić.
+Cool Headed	Gdy wzmocnienie działa, podpalenie na tobie trwa krócej.
+Cooldown Recovery I	Umiejętność szybciej się odnawia. Nie działa na umiejętności sług.
+Cooldown Recovery II	Umiejętność szybciej się odnawia. Nie działa na umiejętności sług.
+Corpse Conservation	Umiejętności zużywające zwłoki czasem działają bez ich niszczenia.
+Corrosion	Trucizna z tej umiejętności dodatkowo kruszy pancerz.
+Corrupting Cry I	Okrzyk nakłada na wrogów w zasięgu „skażoną krew” (Corrupted Blood), która ich rani.
+Corrupting Cry II	Okrzyk nakłada na wrogów w zasięgu „skażoną krew” (Corrupted Blood), która ich rani.
+Coursing Current	Porażenie lub paraliż prądem wysyła przeskakujące błyskawice w pobliskich przemoczonych wrogów.
+Crater	Twój skok wręcz robi krater przy lądowaniu.
+Crazed Minions	Odradzające się sługi biją dużo mocniej, jeśli niedawno wstały.
+Creeping Chill	Zużywa ładunek Power, by wokół lodowego kryształu powstała wychładzająca ziemia.
+Crescendo I	Ostatni cios serii możesz wykonać dwa razy z rzędu.
+Crescendo II	Ostatni cios serii możesz wykonać dwa razy, a wcześniejsze ciosy są szybsze.
+Crystalline Shards	Wybuchy lodowych kryształów nabijają wrogów na nadzienie (Impale).
+Culling Strike I	Trafienia dobijają rzadkich i unikatowych wrogów z resztką życia.
+Culling Strike II	Trafienia dobijają rzadkich i unikatowych wrogów, i to przy wyższym progu życia.
+Culmination I	Zbiera Combo z innych ataków wręcz; im więcej go masz, tym mocniejsze użycie.
+Culmination II	Zbiera Combo z innych ataków wręcz; im więcej go masz, tym mocniejsze użycie.
+Cursed Ground	Klątwa tworzy obszar, który przeklina każdego, kto w nim stoi.
+Danse Macabre	Ofiara (Offering) jest mocniejsza, ale bierze drugiego szkieleta. Bez niego nie da nic.
+Dark Torture	Ataki zużywają Ciemność, żeby liczyć się jak z ukrycia.
+Deadly Herald	Herald zadaje więcej obrażeń.
+Deadly Poison I	Mniej bezpośrednich obrażeń, ale silniejsza trucizna.
+Deadly Poison II	Mniej bezpośrednich obrażeń, ale silniejsza trucizna.
+Deadly Resolve	Podczas kanałowania zbierasz ładunki; gdy ktoś cię trafi, jeden wypuszcza w niego cięcie.
+Deatheater	Wchodząc w ukrycie, pochłaniasz pobliskie zwłoki i odzyskujesz życie i manę.
+Deathmarch	Ginący odradzający się słudzy leczą innych pobliskich i zdejmują z nich efekty jak podpalenie.
+Decay	Nakłada więcej Decay (efektu rozkładu), ale zadaje mniej obrażeń.
+Decaying Hex	Klątwa dodatkowo nakłada na cel rozkład (Decay).
+Deep Cuts I	Mniej bezpośrednich obrażeń, ale silniejsze krwawienie.
+Deep Cuts II	Mniej bezpośrednich obrażeń, ale silniejsze krwawienie.
+Deep Freeze	Zamrożenie z tej umiejętności trwa dłużej.
+Defensive Stance	Wchodząc w postawę gotowości (Ready Stance), zyskujesz osłonę (Guard).
+Defy I	Gdy wrogowie cię otaczają, obrażenia losują się dwa razy i liczy się lepszy wynik.
+Defy II	Gdy wrogowie cię otaczają, obrażenia losują się dwa razy i liczy się lepszy wynik.
+Delayed Gratification	Umiejętność z warunkiem użycia można użyć raz więcej, ale warunek trudniej spełnić.
+Delayed Reaction	Pułapki na ziemi działają tylko tuż po stworzeniu albo na koniec; trwają krócej, biją mocniej.
+Deliberation	Używając w ruchu, idziesz wolniej, ale bijesz mocniej.
+Derange	Więcej obrażeń w czasie, ale umiejętność kosztuje też tarczę energii (tyle co manę).
+Direstrike I	Gdy masz mało życia, twoje ataki biją mocniej.
+Direstrike II	Gdy masz mało życia, twoje ataki biją mocniej.
+Dismember I	Ataki odcinają kawałki ciała (Flesh Chunks) od rozczłonkowywanych wrogów.
+Dismember II	Ataki odcinają kawałki ciała (Flesh Chunks) od rozczłonkowywanych wrogów.
+Double Barrel I	Kusza ładuje dodatkowy bełt, ale przeładowuje się wolniej.
+Double Barrel II	Kusza ładuje dodatkowy bełt, ale przeładowuje się wolniej.
+Double Barrel III	Kusza ładuje dodatkowy bełt.
+Drain Ailments	Zaklęcie zadające obrażenia w czasie zużywa podpalenie i podobne efekty na celu i bije znacznie mocniej.
+Durability I	Stawiane obiekty wytrzymują więcej trafień. Nie działa na umiejętności sług.
+Durability II	Stawiane obiekty wytrzymują więcej trafień. Nie działa na umiejętności sług.
+Echoing Cry	Okrzyk powtarza się dwa razy z rosnącym zasięgiem, ale słabiej i dopiero po przejściu pewnej drogi.
+Efficiency I	Umiejętność kosztuje mniej. Nie działa na rezerwujące Spirit.
+Efficiency II	Umiejętność kosztuje mniej. Nie działa na rezerwujące Spirit.
+Electrocute	Obrażenia od błyskawic mogą paraliżować prądem.
+Electromagnetism	Trafienie obok porażonych otwiera wyrwę, która wciąga, spowalnia i razi wrogów.
+Elemental Armament I	Więcej obrażeń żywiołów (ogień, zimno, błyskawice) z ataków.
+Elemental Armament II	Więcej obrażeń żywiołów (ogień, zimno, błyskawice) z ataków.
+Elemental Army	Słudzy, których można zranić, dostają większe odporności na żywioły.
+Elemental Confluence	Więcej obrażeń żywiołów, jeszcze więcej za każdy efekt na wrogu; sama nie podpala, nie mrozi i nie poraża.
+Elemental Discharge	Zaklęcie zużywa efekty żywiołów na celu i robi wyładowanie. Nie dla sług.
+Elemental Focus	Więcej obrażeń żywiołów, ale bez podpaleń, zamrożeń i porażeń.
+Elemental Penetration	Trafienia częściowo przebijają odporności wrogów na żywioły.
+Embitter	Wszystkie dodatkowe („extra”) obrażenia tej umiejętności liczą się jako zimno.
+Encroaching Ground	Obszary na ziemi rosną z czasem.
+Enduring Impact I	Ciężkie ogłuszenie może dać ładunek Endurance.
+Enduring Impact II	Ciężkie ogłuszenie może dać ładunek Endurance.
+Energy Capacitor	Invocation mieści dużo więcej energii.
+Energy Retention	Umiejętność Meta czasem zwraca część energii po odpaleniu innej.
+Enraged Warcry I	Okrzyk może pominąć czas odnowienia, płacąc Wściekłością.
+Enraged Warcry II	Okrzyk może pominąć czas odnowienia, płacąc Wściekłością.
+Eroding Sands	Piaskowe dyski przy trafieniu kruszą pancerz.
+Escalating Poison	Można nałożyć jedną truciznę więcej, ale trucizny trwają krócej.
+Escalating Totems	Totemy stoją dłużej i z czasem działają coraz szybciej.
+Essence Harvest	Gdy ginie odradzający się sługa, odzyskujesz część many.
+Eternal Flame I	Podpalenia trwają dłużej.
+Eternal Flame II	Podpalenia trwają dłużej.
+Eternal Mark	Znak nie zużywa się przy pierwszej aktywacji.
+Excision	Ataki zdejmują jedno nadzienie (Impale) więcej.
+Execute I	Mocniej bije wrogów, którzy mają mało życia.
+Execute II	Mocniej bije wrogów, którzy mają mało życia.
+Execute III	Mocniej bije wrogów z małą ilością życia i mocniej, gdy tobie zostało mało.
+Expand	Zaklęcie z czasem zbiera pieczęcie, które przy rzuceniu powiększają obszar.
+Expanse	Dużo większy obszar, ale długi czas odnowienia.
+Exploit Weakness	Mocniej bije wrogów ze skruszonym pancerzem, ale sama pancerza nie kruszy.
+Explosive Retreat	Wchodząc w ukrycie, upuszczasz pod nogi bombę.
+Exposing Cry	Okrzyk osłabia odporności wrogów (Exposure).
+Extraction	Zaklęcie zabiera ci część życia i w zamian dodaje obrażenia chaosu.
+Fan The Flames I	Umiejętności wiatru wywołują na podpalonych wybuch, który rani też wrogów za nimi.
+Fan The Flames II	Umiejętności wiatru wywołują na podpalonych wybuch, który rani wrogów za nimi i przenosi na nich podpalenie.
+Feeding Frenzy I	Słudzy biją mocniej, ale też dostają większe obrażenia.
+Feeding Frenzy II	Słudzy biją mocniej, ale też dostają większe obrażenia.
+Fiery Death	Podpaleni wrogowie mogą wybuchnąć po śmierci.
+Find Weakness	Na wrogów z pełnym życiem nakłada słabość na trafienia krytyczne.
+Fire Attunement	Dodaje obrażenia od ognia, ale osłabia zimno i błyskawice.
+Fire Exposure	Podpalenie dodatkowo osłabia odporności wroga.
+Fire Inhibitor	Więcej zimna i błyskawic, gdy masz Infusion ognia, ale zaklęcie jej nie zużywa.
+Fire Mastery	Umiejętności ognia dostają jeden poziom więcej.
+Fist of War I	Co kilka sekund twoje uderzenie w ziemię dostaje mocne wzmocnienie przodków.
+Fist of War II	Co kilka sekund twoje uderzenie w ziemię dostaje mocne wzmocnienie przodków.
+Fist of War III	Rzadziej, ale bardzo mocne wzmocnienie przodków dla uderzeń w ziemię.
+Fluke	Odpalane umiejętności mają losowo większe lub mniejsze obrażenia i oddają losową część kosztu.
+Focused Curse	Klątwa szybciej zaczyna działać po rzuceniu.
+Font of Anger	Totemy tworzą źródło, które daje sojusznikom obok dodatkowy ogień.
+Font of Blood	Totemy tworzą źródło, w którym sojusznicy wysysają życie.
+Font of Mana	Totemy tworzą źródło, w którym sojusznicy wysysają manę.
+Fork	Pociski rozdwajają się.
+Fortress I	Ściany powstają w kręgu zamiast w linii, ale bezpośrednie trafienia są słabsze.
+Fortress II	Ściany powstają w kręgu, ale trafienia są słabsze i obszar mniejszy.
+Freeze	Łatwiej zamraża wrogów.
+Frenzied Riposte	Trafienie sparowanego wroga zdejmuje mu ten efekt i daje ładunek Frenzy.
+Fresh Clip	Kusza: więcej obrażeń za każdy bełt przeładowany w ostatnich 8 sekundach.
+From the Icy Brink	Niedawno odrodzone sługi są wzmocnione lodowym chłodem śmierci.
+Frost Nexus	Wokół zamrożonych powstaje wychładzająca ziemia.
+Frostfire	Podpalając zamrożonego, zużywa zamrożenie i wzmacnia podpalenie.
+Frozen Spite	Dobicie zamrożonego wroga wyrzuca lodowe odłamki. Nie dla sług i totemów.
+Galvanising Blades I	Zakopane ostrza w pobliżu dają tobie i sojusznikom więcej obrażeń.
+Galvanising Blades II	Im więcej zakopanych ostrzy obok, tym większe obrażenia twoje i sojuszników.
+Gambleshot	Pociski losowo rozdwajają się, przeskakują albo przebijają.
+Glacier	Lodowe kryształy mają więcej życia.
+Glorious Carnage	Zabijanie ładuje Chwałę.
+Gorge	Zużywanie zwłok daje ładunki flaszek.
+Gouge	Wywołując krwawienie, odcinasz kawałki ciała (Flesh Chunks).
+Grounding Rod	Sparaliżowani prądem stają się piorunochronem: trafienie ich łańcuchową błyskawicą wywołuje wybuch prądu.
+Growing Storm	Burze rosną z każdą sekundą.
+Haemocrystals	Nie wywołuje krwawienia; trafienie krwawiącego wystrzeliwuje wybuchające krwawe odłamki.
+Hardy Totems I	Totemy mają więcej życia.
+Hardy Totems II	Totemy mają więcej życia.
+Harmonic Remnants I	Kulki Remnant można zbierać z większej odległości.
+Harmonic Remnants II	Kulki Remnant można zbierać z większej odległości.
+Heavy Projectiles I	Pociski lecą wolniej, ale biją mocniej.
+Heavy Projectiles II	Pociski lecą wolniej, ale biją mocniej.
+Heavy Swing	Więcej obrażeń fizycznych wręcz, ale wolniejsze ataki.
+Heft	Podnosi górną granicę obrażeń fizycznych.
+Heightened Accuracy I	Większa celność ataków.
+Heightened Accuracy II	Większa celność; wrogów z pełnym życiem nigdy nie chybia.
+Heightened Charges	Zużywając ładunki, czasem dostajesz podwójną korzyść.
+Heightened Curse	Klątwa jest silniejsza.
+Herbalism I	Gdy wzmocnienie działa, flaszki życia leczą mocniej.
+Herbalism II	Gdy wzmocnienie działa, flaszki życia leczą mocniej.
+Hex Bloom	Gdy przeklęty wróg ginie, efekt klątwy rozchodzi się dalej.
+Hit and Run	Bardzo szybkie ataki, ale dopiero po przebyciu pewnej drogi. Nie dla umiejętności z czasem odnowienia.
+Holy Descent	Lądując po skoku, tworzysz poświęconą ziemię.
+Hourglass	Dużo więcej obrażeń, ale długi czas odnowienia.
+Hulking Minions	Słudzy są więksi, mają więcej życia i biją mocniej, ale rezerwują dużo więcej Spirit.
+Ice Bite I	Zamrożenie wroga na chwilę dodaje zimno do twoich obrażeń.
+Ice Bite II	Zamrożenie wroga na chwilę dodaje zimno do twoich obrażeń.
+Icicle	Lodowe kryształy mają mniej życia.
+Ignite I	Łatwiej podpala, a podpalenie zadaje obrażenia szybciej.
+Ignite II	Łatwiej podpala, a podpalenie zadaje obrażenia szybciej.
+Ignite III	Łatwiej podpala, a podpalenie zadaje obrażenia szybciej.
+Imminent Doom	Niedługo po zejściu klątwy z celu następuje wybuch zagłady (Doom Blast).
+Immolate	Dodatkowy ogień na podpalonych, ale sama nie podpala.
+Impact Shockwave	Ciężkie ogłuszenie wywołuje dodatkowy wstrząs raniący wrogów.
+Impale	Trafienia nabijają wrogów na nadzienie (Impale), ale ta umiejętność go nie wyciąga.
+Impaling Blade I	Co jakiś czas trafienie wysuwa z ziemi ogromny miecz.
+Impaling Blade II	Co jakiś czas z ziemi wyrasta ogromny miecz, który nadziewa wroga.
+Impaling Blade III	Co jakiś czas z ziemi wyrasta ogromny miecz, który nadziewa wroga.
+Impending Doom	Gdy przeklęty wróg ginie, następuje wybuch zagłady (Doom Blast).
+Infernal Empowerment	Wrogowie dobici wzmocnionymi atakami wręcz stają w płomieniach i wybuchają ogniem.
+Infernal Legion I	Słudzy płoną i podpalają wrogów obok; siła zależy od życia sługi (sami też się palą).
+Infernal Legion II	Słudzy płoną i podpalają wrogów obok; siła zależy od życia sługi (sami też się palą).
+Inferno	Trafienie krytyczne odnawia podpalenia.
+Infusion Inhibitor	Więcej obrażeń, gdy masz Infusion, ale zaklęcie jej nie zużywa.
+Inner Rage	Zużywając Ciemność, ataki dają Wściekłość.
+Innervate	Porażenie lub paraliż prądem na chwilę dodaje błyskawice do twoich obrażeń.
+Intense Agony	Na wrogów z pełnym życiem dużo mocniejsze efekty obrażeń w czasie, ale krótsze.
+Jagged Ground	Zużywa ładunki Endurance, by uderzenie w ziemię zostawiło poszarpany grunt.
+Knockback	Trafienia odrzucają wrogów.
+Last Gasp	Śmiertelnie ranne sługi walczą jeszcze przez chwilę.
+Lasting Shock	Poraża rzadziej, ale porażenie trwa dłużej.
+Life Drain	Dobijając wroga, odzyskujesz życie.
+Life Leech I	Obrażenia fizyczne wysysają życie.
+Life Leech II	Obrażenia fizyczne wysysają życie.
+Life Leech III	Obrażenia fizyczne wysysają życie, także gdy masz pełne życie (wysysanie nie przepada).
+Lifetap	Płacisz życiem zamiast maną. Nie działa na rezerwujące Spirit.
+Lightning Attunement	Dodaje obrażenia od błyskawic, ale osłabia zimno i ogień.
+Lightning Exposure	Porażenie dodatkowo osłabia odporności wroga.
+Lightning Inhibitor	Więcej ognia i zimna, gdy masz Infusion błyskawic, ale zaklęcie jej nie zużywa.
+Lightning Mastery	Umiejętności błyskawic dostają jeden poziom więcej.
+Living Lightning I	Obrażenia od błyskawic przyzywają żywe pioruny, które uderzają kilka razy. Nie dla sług.
+Living Lightning II	Obrażenia od błyskawic przyzywają żywe pioruny, które uderzają kilka razy. Nie dla sług.
+Long Fuse I	Wybuch następuje dużo później, ale jest mocniejszy.
+Long Fuse II	Wybuch następuje dużo później, ale jest mocniejszy.
+Longshot I	Im dalej stoi wróg, tym mocniej go bijesz.
+Longshot II	Im dalej stoi wróg, tym mocniej go bijesz.
+Loyalty	Słudzy przejmują część obrażeń, które dostałbyś ty, ale mają mniej życia.
+Lunar Bombardment	Zdobycie ładunku Frenzy sprawia, że twoje kolejne ataki wywołują księżycowe promienie.
+Magnified Area I	Większy obszar działania.
+Magnified Area II	Większy obszar działania.
+Maim	Trafienia kaleczą wrogów (Maim).
+Malignant Growth	Przerośnięte rośliny (Overgrow) po chwili wypuszczają kilka wybuchających kwiatów.
+Mana Flare	Krytyk wywołuje rozbłysk, który zużywa manę i zadaje obrażenia od ognia.
+Mana Leech	Obrażenia fizyczne wysysają manę.
+Mark for Death I	Kruszenie pancerza na oznaczonych celach jest skuteczniejsze.
+Mark for Death II	Kruszenie pancerza na oznaczonych celach jest skuteczniejsze.
+Mark of Siphoning I	Atakując oznaczony cel, wysysasz manę.
+Mark of Siphoning II	Atakując oznaczony cel, wysysasz życie i manę.
+Master's Will	Umiejętności sług na rozkaz (Command) odnawiają się dużo szybciej.
+Measured Ammo Conservation	Czasem nie zużywasz bełtu, ale przeładowujesz wolniej.
+Meat Shield I	Słudzy dostają mniejsze obrażenia, ale też biją słabiej.
+Meat Shield II	Słudzy dostają mniejsze obrażenia, ale też biją słabiej.
+Minion Instability	Sługa z małą ilością życia gwałtownie wybucha.
+Minion Mastery	Umiejętności sług dostają jeden poziom więcej.
+Minion Pact I	Zabiera życie jednemu słudze, żeby twoja umiejętność biła mocniej (musi mieć dość życia).
+Minion Pact II	Zabiera życie jednemu słudze, żeby twoja umiejętność biła mocniej (musi mieć dość życia).
+Minion Splash I	Ciosy sług wręcz ranią też wrogów obok celu.
+Minion Splash II	Ciosy sług ranią większy obszar, także wrogów obok celu.
+Mobility	Używając umiejętności w ruchu, poruszasz się szybciej.
+Momentum	Więcej obrażeń, jeśli w czasie użycia przebiegniesz kawałek (teleport się nie liczy).
+Multishot I	Więcej pocisków, ale wolniej i słabiej.
+Multishot II	Więcej pocisków, ale wolniej i słabiej.
+Multitrap	Rzucasz dodatkową pułapkę, ale każda bije słabiej i zużywa jedno użycie czasu odnowienia.
+Muster	Nieumarli słudzy biją mocniej, im więcej różnych ich rodzajów masz.
+Mysticism I	Z pełną tarczą energii zaklęcia biją mocniej (gdy wzmocnienie działa).
+Mysticism II	Z pełną tarczą energii zaklęcia biją mocniej (gdy wzmocnienie działa).
+Neural Overload	Pobliscy wrogowie „podatni” na paraliż są oznaczani; trafienie ich paraliżuje prądem.
+Nimble Reload	Kusza przeładowuje się dużo szybciej.
+Nova Projectiles	Pociski lecą w koło.
+Open Wound	Krwawiący od tej umiejętności dostają więcej obrażeń fizycznych ze wszystkich źródeł.
+Open Wound II	Dłuższe krwawienie, a krwawiący dostają więcej obrażeń fizycznych ze wszystkich źródeł.
+Opening Move	Doskok trafiający wroga z pełnym życiem oszałamia go (Daze).
+Overabundance I	Podnosi limit (np. liczbę aktywnych obiektów), ale skraca ich czas trwania.
+Overabundance II	Podnosi limit (np. liczbę aktywnych obiektów), ale skraca ich czas trwania.
+Overamplification	Silniejsze porażenia, które jednak odbijają się też na tobie.
+Overchannel	Długie kanałowanie daje więcej obrażeń; bonus przechodzi na następną umiejętność.
+Overpowering Fury	Ciężkie ogłuszenie na chwilę dodaje obrażenia fizyczne.
+Payload	Granaty czasem odpalają drugi raz, ale mają dłuższy czas odnowienia.
+Perfected Endurance	Trafienie w idealnym momencie daje ładunek Endurance.
+Perfection	Idealne wyczucie momentu daje mocny bonus do obrażeń, ale każde nieudane go kasuje.
+Perpetual Charge	Czasem ładunek nie znika, choć dostajesz korzyść z jego zużycia.
+Persistent Ground I	Obszary na ziemi trwają dużo dłużej.
+Persistent Ground II	Obszary na ziemi trwają dużo dłużej i znikają dopiero po upływie czasu.
+Pervasive Profanity	Zużywa zwłoki i wtedy zadaje więcej obrażeń chaosu.
+Phasing	Pociski lecą szybciej i nie zderzają się z celami tuż obok.
+Physical Mastery	Umiejętności fizyczne dostają jeden poziom więcej.
+Pierce I	Pociski przebijają cel, potem biją słabiej.
+Pierce II	Pociski przebijają cel.
+Pierce III	Pociski przebijają dowolnie wiele celów, słabnąc po drodze.
+Pin	Obrażenia fizyczne przygważdżają wrogów, ale nie ogłuszają.
+Pinned	Przygwożdżenie trwa dłużej.
+Planned Fuse	Granaty wybuchają tylko po detonacji, za to mocniej; można mieć ich ograniczoną liczbę.
+Poison Spores	Umiejętności roślinne wypuszczają trujący bąbel.
+Polar Sparks	Zdobycie ładunku Power sprawia, że twoje następne zaklęcia wypuszczają lodowe iskry.
+Potent Exposure	Osłabienie odporności (Exposure) jest silniejsze.
+Practical Magic	Po ciężkim ogłuszeniu zaklęcia biją mocniej przez chwilę.
+Practiced Combo	Trafienia czasem dają dodatkowe Combo.
+Precision I	Gdy wzmocnienie działa, masz większą celność.
+Precision II	Gdy wzmocnienie działa, masz większą celność.
+Profanity	Zużywa zwłoki i wtedy zadaje więcej obrażeń chaosu.
+Projectile Acceleration	Pociski lecą szybciej.
+Prolonged Duration I	Wydłuża czas trwania efektów umiejętności.
+Prolonged Duration II	Wydłuża czas trwania efektów umiejętności.
+Prolonged Electrocution	Paraliż prądem trwa dłużej i z czasem zwiększa obrażenia od błyskawic na celu.
+Punch Through	Odrzuceni wrogowie stają się łatwym celem dla następnego pocisku.
+Puppet Master I	Gdy sługa się odradza, możesz dostać ładunek „Puppet Master” (mistrza marionetek).
+Puppet Master II	Gdy sługa się odradza, możesz dostać ładunek „Puppet Master” (mistrza marionetek).
+Pure Brutality	Więcej obrażeń fizycznych kosztem wszystkich pozostałych typów.
+Pursuit I	Po trafieniu pociskiem twoje ataki wręcz biją mocniej; same nie zadają obrażeń pociskami.
+Pursuit II	Po trafieniu pociskiem twoje ataki wręcz biją mocniej; same nie zadają obrażeń pociskami.
+Pursuit III	Tuż po trafieniu pociskiem ataki wręcz biją mocniej; same nie zadają obrażeń pociskami.
+Quench	Dla zakopanych ostrzy: zużywa ładunek Frenzy, dodaje zimno i tworzy wychładzającą ziemię.
+Quill Burst	Po odwecie cierniami trafienia rozrzucają kolce, które zadają obrażenia cierni wokół. Nie dla sług.
+Rage I	Trafienia wręcz dają Wściekłość.
+Rage II	Trafienia wręcz dają Wściekłość.
+Rage III	Ataki wręcz dają Wściekłość i są dużo szybsze, dopóki nie masz jej pełnej.
+Rageforged I	Płaci Wściekłością za większe obrażenia; bez Wściekłości bonusu nie ma.
+Rageforged II	Płaci Wściekłością za większe obrażenia, czasem za darmo; bez Wściekłości bonusu nie ma.
+Raging Cry	Okrzyk daje Wściekłość zależnie od siły pobliskich potworów.
+Rapid Attacks I	Szybsze ataki.
+Rapid Attacks II	Szybsze ataki.
+Rapid Casting I	Szybsze rzucanie zaklęć.
+Rapid Casting II	Szybsze rzucanie zaklęć.
+Rapid Clip	Kusza: więcej obrażeń za każdy bełt przeładowany w ostatnich 4 sekundach.
+Rearm I	Pułapki na ziemi czasem uzbrajają się ponownie po odpaleniu.
+Rearm II	Pułapki na ziemi czasem uzbrajają się ponownie po odpaleniu.
+Refraction I	Sztandar daje ochronę: odbijanie ciosów (Deflection) i pancerz częściowo przeciw żywiołom.
+Refraction II	Sztandar daje ochronę: odbijanie ciosów (Deflection) i pancerz częściowo przeciw żywiołom.
+Relentless Stun	Dużo szybciej buduje ogłuszenie, ale kosztem obrażeń.
+Remnant Potency	Kulki Remnant są silniejsze.
+Remnant Resonance	Kulki Remnant są silniejsze, ale działają z opóźnieniem.
+Reprieve	Używając umiejętności, na chwilę spowalniasz pobliskich wrogów.
+Resilient Shades I	Cienie mają więcej życia.
+Resilient Shades II	Cienie mają więcej życia i większe odporności na żywioły.
+Retaliate I	Gdy zbiera ci się ciężkie ogłuszenie, twoje ciosy biją mocniej.
+Retaliate II	Gdy zbiera ci się ciężkie ogłuszenie, twoje ciosy biją mocniej i szybciej ogłuszają.
+Retreat I	Po trafieniu wręcz twoje pociski biją mocniej; same nie zadają obrażeń wręcz.
+Retreat II	Po trafieniu wręcz twoje pociski biją mocniej; same nie zadają obrażeń wręcz.
+Retreat III	Tuż po trafieniu wręcz twoje pociski biją mocniej; same nie zadają obrażeń wręcz.
+Ricochet I	Pociski mogą odbić się od ściany na wroga.
+Ricochet II	Pociski mogą odbić się od ściany na wroga.
+Rip	Dobicie krwawiącego zostawia krwawą kulkę (Remnant), która przyspiesza odnawianie życia.
+Rising Tempest	Im więcej różnych żywiołów ostatnio użyto, tym większe obrażenia żywiołów. Nie dla sług.
+Ritualistic Curse	Klątwa obejmuje większy obszar, ale działa z większym opóźnieniem.
+Sacrificial Lamb I	Twoje umiejętności celujące w sługi wybierają najpierw sługi z tej umiejętności.
+Sacrificial Lamb II	Twoje umiejętności celujące w sługi wybierają najpierw sługi z tej umiejętności i zawsze mogą je zdetonować.
+Sacrificial Offering	Ofiara (Offering) zużywa część twojego życia, za to bije dużo mocniej i daje silniejsze wzmocnienia.
+Salvo	Z czasem zbiera pieczęcie, które przy strzale dodają pociski lecące w losowe strony.
+Sand and Death	Dobicie oślepionego wroga wzmacnia cię piaskiem (Sand-Ingrained).
+Sandstorm	Piaskowe dyski zadają dodatkowe obrażenia od błyskawic.
+Searing Flame I	Silniejsze podpalenie, słabsze bezpośrednie trafienia.
+Searing Flame II	Silniejsze podpalenie, słabsze bezpośrednie trafienia.
+Searing Flame III	Silniejsze podpalenie, słabsze bezpośrednie trafienia.
+Second Wind I	Dodatkowe użycia, zanim trzeba czekać na odnowienie.
+Second Wind II	Dodatkowe użycia, zanim trzeba czekać na odnowienie.
+Second Wind III	Dodatkowe użycia przed odnowieniem, a przy tym odzyskujesz życie.
+Seismic Upheaval	Więcej szczelin w ziemi, ale słabiej i wolniej.
+Selfless Remnants	Zebrane kulki Remnant działają na sojuszników obok, nie na ciebie.
+Sharpened Blades	Rozczłonkowując wroga ostrzem, dostajesz dodatkowe obrażenia fizyczne.
+Shattering Parry	Sparowanie dodatkowo kruszy pancerz.
+Shifting Rapid Casting	Szybsze zaklęcia za każde inne zaklęcie rzucone w ostatnich 8 sekundach.
+Shock	Łatwiej poraża wrogów.
+Shock Conduction I	Porażając wroga, możesz porazić też tych obok.
+Shocking Leap	Skok z trafieniem krytycznym tworzy porażającą ziemię.
+Short Fuse I	Szybszy wybuch.
+Short Fuse II	Dużo szybszy wybuch, ale słabszy.
+Sitting Duck	Przygwożdżeni dostają więcej obrażeń fizycznych.
+Skitterbots	Pułapki dostają mechaniczne nóżki i biegną na wroga.
+Skittering Stone I	Rozbite skalne twory przyzywają kamienne stworki.
+Skittering Stone II	Rozbite skalne twory przyzywają kamienne stworki.
+Slow Potency	Spowolnienie jest silniejsze.
+Soul Drain	Dobijając wroga, odzyskujesz manę.
+Spectral Staggershot	Ataki z łuku lub włóczni zostawiają widmowe pociski, które strzelają kolejno po chwili przerwy.
+Spectral Twinshot	Słabszy strzał, ale po chwili strzela jeszcze widmowy pocisk.
+Spectral Volley	Ataki z łuku lub włóczni zostawiają widmowe pociski, które po chwili przerwy strzelają.
+Spell Cascade	Zaklęcie powtarza się po obu stronach celu.
+Spell Echo	Twoje zaklęcie powtarza się (Echo).
+Splinter Totem I	Tylko jeden totem, który po ataku dzieli się na mniejsze, słabsze. Nie dla sług.
+Splinter Totem II	Tylko jeden totem, który po ataku dzieli się na mniejsze, słabsze. Nie dla sług.
+Splintering Ice	Lodowe kryształy, gdy dostają obrażenia, wyrzucają odłamki.
+Static Shocks	Porażony wróg zaczyna wysyłać prąd w pobliskich.
+Steadfast I	Kanałując, trudniej cię ogłuszyć.
+Steadfast II	Kanałując, trudniej cię ogłuszyć, podpalić czy zamrozić.
+Stoicism I	Obrażenia rosną z czasem, aż zrobisz przewrót lub doskok.
+Stoicism II	Obrażenia rosną z czasem, aż zrobisz przewrót lub doskok.
+Stomping Ground	Podczas doskoku twoje kroki rozrywają ziemię i ranią falami.
+Stormfire	Porażeni dostają dodatkowe obrażenia od błyskawic, gdy płoną.
+Streamlined Rounds	Dużo szybsza kusza i większy magazynek, ale słabsze strzały i dłuższe przeładowanie.
+Strong Hearted	Gdy wzmocnienie działa, porażenie na tobie trwa krócej.
+Stun I	Szybciej ogłusza.
+Stun II	Szybciej ogłusza.
+Stunforged	Ciężko ogłuszeni twoimi ciosami po trafieniu wzmacniają cię ogniem (Forged in Flame).
+Subjugation	Wrogowie w zasięgu sztandaru mają niższe odporności na żywioły.
+Supercritical	Mocniejsze trafienia krytyczne, ale rzadsze.
+Surprise Attack	Oślepia wrogów z pełnym życiem.
+Swift Affliction I	Obrażenia w czasie są szybsze i mocniejsze, ale trwają krócej.
+Swift Affliction II	Obrażenia w czasie są szybsze i mocniejsze, ale trwają krócej.
+Tear	Efekty „po zabiciu” na krwawiących czasem działają dwa razy.
+Tectonic Ground	Wstrząsy wtórne zostawiają poszarpany grunt.
+Tectonic Slams	Uderzenie w ziemię od razu robi wstrząs za plecami, ale słabszy i mniejszy.
+Thornskin I	Gdy wzmocnienie działa, twoje ciernie biją mocniej.
+Thornskin II	Gdy wzmocnienie działa, twoje ciernie biją mocniej.
+Thrill of the Kill I	Dobicie porażonego na chwilę wzmacnia twoje błyskawice.
+Thrill of the Kill II	Dobicie porażonego na chwilę wzmacnia błyskawice i szansę na porażenie.
+Tireless	Wzmocnione ataki czasem nie zużywają licznika wzmocnienia.
+Unleash	Zaklęcie z czasem zbiera pieczęcie i przy rzuceniu powtarza się za każdą.
+Unstable Ground	Wrogowie stojący na poszarpanym gruncie dostają więcej obrażeń.
+Upheaval	Dodatkowa szczelina w ziemi, ale słabiej i wolniej.
+Urgent Totems I	Totemy stawiasz dużo szybciej.
+Urgent Totems II	Totemy stawiasz dużo szybciej.
+Vampirism	Co kilka sekund cios dostaje silne wampiryczne wzmocnienie. Nie dla sług.
+Vanguard I	Ogłuszając umiejętnością tarczy, zyskujesz osłonę (Guard).
+Vanguard II	Ogłuszając umiejętnością tarczy, zyskujesz osłonę (Guard).
+Verglas	Niszcząc lodowe kryształy, dostajesz dodatkowe obrażenia od zimna.
+Vitality I	Gdy wzmocnienie działa, życie samo się odnawia.
+Vitality II	Gdy wzmocnienie działa, życie samo się odnawia.
+Volatile Shades	Cienie po śmierci wybuchają.
+Volcanic Eruption	Trafienie podpalonego wroga wywołuje erupcję wulkaniczną.
+Volt	W ruchu zbierasz ładunek prądu, który następny atak dystansowy zużywa na dodatkowe błyskawice.
+Warm Blooded	Gdy wzmocnienie działa, zamrożenie na tobie trwa krócej.
+Wasting Hex	Klątwa dodatkowo nakłada raniący efekt (Wasting Torment).
+Wildfire	Podpalenie po chwili przenosi się na wrogów obok.
+Wildshards I	Zaklęcia pociskowe czasem wystrzeliwują dużo dodatkowych pocisków w koło.
+Wildshards II	Zaklęcia pociskowe czasem wystrzeliwują dużo dodatkowych pocisków w koło.
+Wind Blades	Trafienia ostrzem wywołują wirujące ostrza wiatru.
+Window of Opportunity I	Idealne puszczenie bije dużo mocniej, ale okno na trafienie w moment jest krótsze.
+Window of Opportunity II	Idealne puszczenie bije dużo mocniej, ale okno na trafienie w moment jest krótsze.
+Withering Touch	Trafienia czasem osłabiają wroga (Wither).
+Zenith I	Zaklęcia biją mocniej, gdy masz ponad 90% many. Nie dla sług.
+Zenith II	Zaklęcia są tańsze w manie i biją mocniej, gdy masz ponad 90% many. Nie dla sług.

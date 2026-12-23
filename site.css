@@ -84,7 +84,6 @@ canvas.drag{cursor:grabbing}
 .ctl button:hover{border-color:var(--gold2)}
 .ic{display:inline-block;flex:none;border-radius:50%;background-color:#0b0908;box-shadow:0 0 0 2px #6d5a37}
 .ic.n{box-shadow:0 0 0 2px var(--gold2)}.ic.k{box-shadow:0 0 0 2px var(--blood2),0 0 0 4px #3a1612}
-.ic.sq{border-radius:3px}
 .fine{max-width:1500px;margin:0 auto;padding:0 22px 40px;color:var(--dim);font:13.5px/1.5 var(--ui)}
 .fine p{margin:0;max-width:110ch;border-left:2px solid var(--blood);padding-left:12px}
 /* wiki */
@@ -152,18 +151,6 @@ canvas.drag{cursor:grabbing}
   .bar{gap:8px;padding:8px 14px}.bar small{display:none}
   .bar nav{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:18px;white-space:nowrap}.bar nav a{padding:10px 0}
 }
-.gm{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px}
-.gf{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
-.gf button{background:none;border:1px solid #4b3b22;color:var(--bone);padding:5px 12px;font:14px var(--ui);cursor:pointer;border-radius:3px}
-.gf button[aria-pressed=true]{background:var(--blood);border-color:var(--blood2)}
-.gf input{max-width:240px}
-.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px}
-.gg button{padding:0;border:0;background:none;cursor:pointer;aspect-ratio:1;position:relative}
-.gg .ic{width:100%;height:100%;border-radius:4px}
-.gg button[aria-pressed=true] .ic,.gg button:hover .ic{box-shadow:0 0 0 2px var(--gold2)}
-.gd{border:1px solid #4b3b22;background:var(--coal2);padding:16px;align-self:start;position:sticky;top:70px;font:14px/1.5 var(--ui);min-height:200px}
-.gd h4{margin:10px 0 4px;font:700 22px/1.2 var(--serif)}
-.gd .k{color:var(--dim);font-size:13px;margin-bottom:8px}
 .soon{color:var(--dim);max-width:60ch}
 /* parchment page */
 .page{background:var(--paper) var(--grain);color:var(--ink);border-top:4px double #1b140d;border-bottom:4px double #1b140d;box-shadow:inset 0 14px 30px -14px #00000070,inset 0 -14px 30px -14px #00000070}
@@ -195,7 +182,7 @@ canvas.drag{cursor:grabbing}
 @media(max-width:960px){
   .hero-in{grid-template-columns:1fr;padding-top:28px}.portrait{max-width:380px;justify-self:center}
   .pl{grid-template-columns:1fr}.side{height:auto;max-height:none}.board{height:560px}
-  .cl,.clv,.gm,.two{grid-template-columns:1fr}.gd{position:static}
+  .cl,.clv,.two{grid-template-columns:1fr}
   nav{margin-left:0}
   .bl li{grid-template-columns:72px 1fr}.bl .st{grid-column:2;text-align:left}
 }

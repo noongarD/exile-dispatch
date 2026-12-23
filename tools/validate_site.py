@@ -300,6 +300,12 @@ def validate_repo(repo_root: pathlib.Path) -> dict[str, Any]:
                 errors.append("gems-data.js: 'gems' must be a non-empty list")
             else:
                 stats["gemsCount"] = len(gems)
+                for gem in gems:
+                    name = str(gem.get("n", ""))
+                    if "DNT" in name:
+                        errors.append(f"gems-data.js: test entry '{name}'")
+                    elif not (name and gem.get("k") in ("a", "s") and gem.get("t") and gem.get("p")):
+                        errors.append(f"gems-data.js: incomplete gem entry '{name}'")
         except Exception as exc:
             errors.append(f"gems-data.js parse error: {exc}")
 

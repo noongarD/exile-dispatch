@@ -75,7 +75,6 @@ def render_robots(base_url: str) -> str:
     return (
         "User-agent: *\n"
         "Allow: /\n"
-        "Disallow: /drafts/\n"
         "Disallow: /tools/\n"
         "\n"
         f"Sitemap: {base}sitemap.xml\n"
