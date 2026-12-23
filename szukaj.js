@@ -27,10 +27,11 @@
   const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l');
   const squash = s => s.replace(/\s+/g, ' ').trim().normalize('NFC');
   /* bez końcowej samogłoski, żeby „mapy” znalazło „mapa” i „map” */
-  const words = q => plain(q).split(/\s+/).filter(Boolean)
-    .map(w => w.length >= 4 && /[aeiouy]$/.test(w) ? w.slice(0, -1) : w);
+  const stem = w => w.length >= 4 && /[aeiouy]$/.test(w) ? w.slice(0, -1) : w;
+  /* w angielskim tekście po skróconym słowie może być tylko samogłoska i „s”: „aury” znajdzie „auras”, ale „mine” nie znajdzie „minion” */
+  const has = (e, w) => e.pl.includes(stem(w)) || e.en.includes(w) || new RegExp(stem(w).replace(/\W/g, '\\$&') + '[aeiouy]?s?\\b').test(e.en);
 
-  const item = (group, title, text, url, note) => ({ group, title, text, url, note, t: plain(title), all: plain(title + ' ' + text + ' ' + (note || '')) });
+  const item = (group, title, text, url, note, pl = title + ' ' + text + ' ' + (note || ''), en = '') => ({ group, title, text, url, note, t: plain(title), pl: plain(pl), en: plain(en) });
 
   /* Dzieli stronę na kawałki według nagłówków i pytań, tak żeby wynik prowadził w konkretne miejsce. */
   function pageItems(doc, url, label) {
@@ -73,7 +74,8 @@
   function dataItems() {
     const out = [];
     for (const g of window.GEMS?.gems || []) {
-      out.push(item(1, g.n, g.p + ' ' + g.d, 'gemy.html?szukaj=' + encodeURIComponent(g.n), g.k === 's' ? 'Gem wsparcia' : 'Gem'));
+      const note = g.k === 's' ? 'Gem wsparcia' : 'Gem';
+      out.push(item(1, g.n, g.p + ' ' + g.d, 'gemy.html?szukaj=' + encodeURIComponent(g.n), note, g.p + ' ' + note, g.n + ' ' + g.d));
     }
     const tree = window.TREE;
     if (tree && window.nodeWiki) {
@@ -85,7 +87,8 @@
         if (done.has(key)) return;
         done.add(key);
         const note = window.nodeWiki.kinds[n[2]] + (n[5] && tree.asc[n[5]] ? ' · ' + tree.asc[n[5]] : '');
-        out.push(item(2, window.nodeWiki.name(i), stats, window.nodeWiki.url(i), note));
+        const name = window.nodeWiki.name(i);
+        out.push(item(2, name, stats, window.nodeWiki.url(i), note, '', name + ' ' + stats + ' ' + note));
       });
     }
     for (const [names, text] of window.effectGlossary?.entries || []) {
@@ -148,7 +151,8 @@
 
   function render() {
     const q = input.value.trim();
-    const list = words(q);
+    const list = plain(q).split(/\s+/).filter(Boolean);
+    const stems = list.map(stem);
     const out = $('sf-out');
     $('sf-examples').hidden = q.length >= 2;
     history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) : location.pathname);
@@ -158,8 +162,8 @@
       return;
     }
     if (!ready) { $('sf-count').textContent = 'Wczytuję strony…'; return; }
-    const rank = e => list.every(w => e.t.includes(w)) ? 2 : list.some(w => e.t.includes(w)) ? 1 : 0;
-    const hits = index.filter(e => list.every(w => e.all.includes(w))).sort((a, b) => rank(b) - rank(a));
+    const rank = e => stems.every(w => e.t.includes(w)) ? 2 : stems.some(w => e.t.includes(w)) ? 1 : 0;
+    const hits = index.filter(e => list.every(w => has(e, w))).sort((a, b) => rank(b) - rank(a));
     const sections = [];
     GROUPS.forEach((name, g) => {
       const found = hits.filter(e => e.group === g);
@@ -168,7 +172,7 @@
       const section = el('section');
       section.append(el('h2', '', name + ' (' + found.length + ')'));
       const ul = el('ul', 'sf-list');
-      ul.append(...found.slice(0, limit).map(e => result(e, list)));
+      ul.append(...found.slice(0, limit).map(e => result(e, stems)));
       section.append(ul);
       if (found.length > limit) {
         const more = el('button', 'sx-btn', 'Pokaż więcej (zostało ' + (found.length - limit) + ')');
