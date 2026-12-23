@@ -296,6 +296,35 @@
   color: #d3bda0;
 }
 
+.build-page .starter-picks {
+  margin-top: 24px;
+  padding: 0 clamp(12px, 1.6vw, 24px) 16px;
+  border: 2px solid var(--gold);
+  border-radius: 8px;
+}
+
+.build-page .starter-picks h2 {
+  color: var(--gold);
+  font-size: clamp(21px, 2.8vw, 28px);
+  margin: 18px 0 8px;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.starter-picks > p {
+  max-width: 85ch;
+}
+
+.starter-picks .build-card-body p + p {
+  margin-top: 8px;
+}
+
+.starter-note {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
 .build-footer {
   border-top: 1px solid var(--line);
   margin-top: 32px;
