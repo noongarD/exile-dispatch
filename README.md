@@ -12,7 +12,8 @@ an interactive passive tree planner, a wiki, guides, trivia and build pages.
   per-class ascendancy picker, summed effects, a shareable link (state lives in the URL hash), keyboard controls.
 - **Wiki.** Classes and a searchable passive index. Each node has a shareable page keyed by its game ID,
   with effects, links to neighboring nodes, and unlock requirements where the export provides them.
-- **Videos.** Cards link to the channel's Polish TikTok videos, with thumbnails hosted on the site.
+- **Videos.** Cards link to the channel's Polish TikTok videos, with thumbnails hosted on the site, plus links to the longer English YouTube videos.
+- **Patch news.** Launch coverage and post-launch fixes up to 1.0.0c, with links to GGG's notes.
 - **Guides and trivia.** Short guides with a patch number and source each, plus film links once a film is published.
 - **Static site.** No framework, external fonts or tracking.
 
