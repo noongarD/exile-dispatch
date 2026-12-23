@@ -1,8 +1,10 @@
-"""Checks every public page has the shared footer, tab icon and share image."""
+"""Checks the shared page frame, canonical addresses and the not-found page."""
+import re
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+BASE = "https://noongard.github.io/exile-dispatch/"
 
 
 class PageFrameTest(unittest.TestCase):
@@ -16,6 +18,37 @@ class PageFrameTest(unittest.TestCase):
                            'href="zasady.html"'):
                 with self.subTest(page=page.name, needle=needle):
                     self.assertIn(needle, text)
+
+    def test_every_sitemap_page_names_its_own_address(self):
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        for page in sorted(ROOT.glob("*.html")):
+            # wezel.html shows thousands of nodes, so wiki-node.js sets its address.
+            if page.name in ("404.html", "wezel.html"):
+                continue
+            url = BASE if page.name == "index.html" else BASE + page.name
+            text = page.read_text(encoding="utf-8")
+            with self.subTest(page=page.name):
+                self.assertEqual(text.count('rel="canonical"'), 1)
+                self.assertIn(f'<link rel="canonical" href="{url}">', text)
+                self.assertIn(f"<loc>{url}</loc>", sitemap)
+
+    def test_not_found_page_works_at_any_depth_and_stays_out_of_search(self):
+        text = (ROOT / "404.html").read_text(encoding="utf-8")
+        self.assertIn(f'<base href="{BASE}">', text)
+        self.assertIn('<meta name="robots" content="noindex">', text)
+        self.assertNotIn('rel="canonical"', text)
+        self.assertLess(text.index("<base "), text.index("<link "))
+        # validate_site.py skips refs behind an absolute <base>, so check them here.
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        for ref in re.findall(r'(?:href|src)="([^"]+)"', text):
+            if ref.startswith("https://"):
+                continue
+            path, _, anchor = ref.partition("#")
+            path = path.split("?")[0]
+            with self.subTest(ref=ref):
+                self.assertTrue((ROOT / ("index.html" if path == "./" else path)).is_file())
+                if path == "./" and anchor:
+                    self.assertIn(f'id="{anchor}"', home)
 
 
 if __name__ == "__main__":

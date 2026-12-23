@@ -45,6 +45,10 @@
   const heading = name(index);
   document.title = heading + ' | Wiki Exile Dispatch';
   document.querySelector('h1').textContent = heading;
+  const canonical = document.createElement('link');
+  canonical.rel = 'canonical';
+  canonical.href = 'https://noongard.github.io/exile-dispatch/' + url(index);
+  document.head.append(canonical);
 
   const add = (parent, tag, content) => {
     const element = document.createElement(tag);

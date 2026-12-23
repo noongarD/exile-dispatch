@@ -15,3 +15,15 @@ Names, icons and gems come from the author's own game install. Nothing here runs
 5. Update the version notes and script query parameters in `planer.html` and `wezel.html`.
    Confirm the point limit in game before changing the text about it.
 6. Commit and push to `main`. The page republishes in about a minute.
+
+## Weekly: dated numbers and videos
+
+Build shares, the tier list and the video list are dated snapshots. Nothing updates them by itself.
+
+1. In `buildy-1-0.html`, compare the ascendancy share on each build card and the character total
+   with poe.ninja (Conquerors Softcore builds), then update the values and the read date.
+2. Compare the tier list in the same file with Maxroll's League Starter Tier List and update its date.
+3. Add newly published videos to `videos-data.js` (entry, thumbnail in `img/shorts/`, `updatedAt`).
+   Scheduled videos wait until they are public.
+4. Run `python -m unittest discover -s tools -p "test_*.py"` and `python tools/validate_site.py .`,
+   then commit and push.
