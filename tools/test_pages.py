@@ -5,13 +5,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://noongard.github.io/exile-dispatch/"
+# google<token>.html is a Search Console ownership file, not a page.
+PAGES = sorted(p for p in ROOT.glob("*.html") if not p.match("google*.html"))
 
 
 class PageFrameTest(unittest.TestCase):
     def test_every_page_has_footer_icon_and_share_image(self):
-        pages = sorted(ROOT.glob("*.html"))
-        self.assertGreater(len(pages), 1)
-        for page in pages:
+        self.assertGreater(len(PAGES), 1)
+        for page in PAGES:
             text = page.read_text(encoding="utf-8")
             for needle in ('rel="icon" href="img/favicon.svg"', 'property="og:image"',
                            'class="site-foot"', "nieoficjalny projekt fanowski",
@@ -21,7 +22,7 @@ class PageFrameTest(unittest.TestCase):
 
     def test_every_sitemap_page_names_its_own_address(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-        for page in sorted(ROOT.glob("*.html")):
+        for page in PAGES:
             # wezel.html shows thousands of nodes, so wiki-node.js sets its address.
             if page.name in ("404.html", "wezel.html"):
                 continue
@@ -31,6 +32,13 @@ class PageFrameTest(unittest.TestCase):
                 self.assertEqual(text.count('rel="canonical"'), 1)
                 self.assertIn(f'<link rel="canonical" href="{url}">', text)
                 self.assertIn(f"<loc>{url}</loc>", sitemap)
+
+    def test_google_ownership_file_is_exact_and_not_in_sitemap(self):
+        files = list(ROOT.glob("google*.html"))
+        self.assertEqual(len(files), 1)
+        name = files[0].name
+        self.assertEqual(files[0].read_text(encoding="utf-8").strip(), f"google-site-verification: {name}")
+        self.assertNotIn(name, (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
 
     def test_not_found_page_works_at_any_depth_and_stays_out_of_search(self):
         text = (ROOT / "404.html").read_text(encoding="utf-8")

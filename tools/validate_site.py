@@ -311,7 +311,10 @@ def validate_repo(repo_root: pathlib.Path) -> dict[str, Any]:
         stats["hasVideosBundle"] = False
 
     # 3. HTML audit across top-level public pages
-    html_files = sorted(repo_root.glob("*.html"), key=lambda p: p.name)
+    # google<token>.html is a Search Console ownership file, not a page.
+    html_files = sorted(
+        (p for p in repo_root.glob("*.html") if not p.match("google*.html")), key=lambda p: p.name
+    )
     stats["htmlPages"] = len(html_files)
     if not html_files:
         errors.append("No top-level HTML files found")

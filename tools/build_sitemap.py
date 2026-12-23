@@ -44,7 +44,8 @@ def discover_pages(repo_root: pathlib.Path) -> list[pathlib.Path]:
     """Return sorted top-level public HTML pages."""
     pages: list[pathlib.Path] = []
     for path in sorted(repo_root.glob("*.html"), key=lambda p: p.name):
-        if path.name in EXCLUDED_HTML or path.name in QUERY_ONLY_HTML:
+        # google<token>.html is a Search Console ownership file, not a page.
+        if path.name in EXCLUDED_HTML or path.name in QUERY_ONLY_HTML or path.match("google*.html"):
             continue
         pages.append(path)
     # Keep index.html first for readability
