@@ -152,7 +152,23 @@ canvas.drag{cursor:grabbing}
 .tbl .mm{color:var(--mod)}
 .tbl td.i{width:56px}
 .q{width:100%;max-width:420px;margin-bottom:14px}
-#pierwsza-godzina{scroll-margin-top:100px}
+#pierwsza-godzina,#filtr-lupow,#odpornosci{scroll-margin-top:100px}
+#start{border-bottom:1px solid #000;padding-bottom:44px}
+#start .head{padding-top:44px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.steps a{display:flex;flex-direction:column;gap:8px;height:100%;padding:18px;background:var(--coal2);border:1px solid var(--seam);border-radius:6px;color:var(--bone);text-decoration:none}
+.steps a:hover,.steps a:focus-visible{border-color:var(--gold2)}
+.steps b{font:700 20px/1.25 var(--serif)}
+.steps small{font:600 13px var(--ui);color:var(--dim)}
+.steps span{color:var(--dim);font-size:16px;line-height:1.5}
+.steps em{margin-top:auto;font-style:normal;font-weight:600;color:var(--gold2)}
+.more{margin:18px 0 0;color:var(--dim);font-size:16px}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){
+  .steps{grid-template-columns:1fr}.portrait{max-width:220px}
+  .bar{gap:8px;padding:8px 14px}.bar small{display:none}
+  .bar nav{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:18px;white-space:nowrap}.bar nav a{padding:10px 0}
+}
 .gm{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px}
 .gf{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
 .gf button{background:none;border:1px solid #4b3b22;color:var(--bone);padding:5px 12px;font:14px var(--ui);cursor:pointer;border-radius:3px}
@@ -257,7 +273,7 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 <header class="top"><div class="bar">
   <a class="logo" href="#top">Exile Dispatch</a><small>nieoficjalny projekt fanowski</small>
   <nav aria-label="Główna nawigacja">
-    <a href="#planer">Planer drzewka</a><a href="#wiki">Wiki</a><a href="buildy-1-0.html">Buildy</a><a href="#shorts">Shorts</a><a href="#poradniki">Poradniki</a><a href="#newsy">Aktualizacje</a>
+    <a href="#start">Zacznij tutaj</a><a href="#planer">Planer drzewka</a><a href="#wiki">Wiki</a><a href="buildy-1-0.html">Buildy</a><a href="#shorts">Shorts</a><a href="#poradniki">Poradniki</a><a href="#newsy">Aktualizacje</a>
   </nav>
   <span class="soc hd"><a href="https://www.youtube.com/@exiledispatch" rel="noopener" aria-label="YouTube: Exile Dispatch" title="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.7 15.5v-7l6 3.5z"/></svg></a><a href="https://www.tiktok.com/@exile.dispatch" rel="noopener" aria-label="TikTok: Exile Dispatch" title="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .8.1V9.2a6 6 0 1 0 5.2 5.9V8.6a7.4 7.4 0 0 0 4.4 1.4V6.8a4.4 4.4 0 0 1-4.4-4.8z"/></svg></a><a href="https://www.instagram.com/exiledispatch/" rel="noopener" aria-label="Instagram: Exile Dispatch" title="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.200-1.700 4.800-4.900 4.900-1.300.1-1.600.1-4.800.1s-3.600 0-4.800-.1c-3.300-.1-4.800-1.700-4.900-4.900C2.200 15.600 2.200 15.200 2.200 12s0-3.600.1-4.800C2.400 3.900 4 2.400 7.200 2.300 8.400 2.200 8.800 2.200 12 2.200zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.200a3.200 3.200 0 1 1 0-6.400 3.200 3.200 0 0 1 0 6.400zm5.200-9.600a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597226286088" rel="noopener" aria-label="Facebook: Exile Dispatch" title="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0 0 24 12z"/></svg></a><a href="https://x.com/ExileDispatch" rel="noopener" aria-label="X: Exile Dispatch" title="X"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.200 2.300h3.300l-7.200 8.300 8.500 11.200h-6.700l-5.200-6.800-6 6.800H1.600l7.700-8.800L1.200 2.300H8l4.700 6.200zm-1.200 17.500h1.800L7 4.200H5z"/></svg></a></span>
 </div></header>
@@ -266,18 +282,29 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 
 <div class="hero"><div class="hero-in">
   <div>
-    <h1>Drzewko pasywne, które da się czytać.</h1>
-    <p class="lead">Planer z prawdziwymi ikonami, wiki klas, keystone’ów i notable oraz ciekawostki z patcha 1.0. Dane prosto z plików gry, bez przepisywania z pamięci.</p>
-    <div class="btns"><a class="btn" href="#pierwsza-godzina">Zacznij tutaj</a><a class="btn alt" href="#planer">Otwórz planer</a></div>
+    <h1>Zaczynasz w Path of Exile 2? Tu jest prosty start.</h1>
+    <p class="lead">Cztery kroki na początek, poradniki po polsku i słownik trudnych słów. Planer drzewka i wiki z danymi z plików gry możesz zostawić na później.</p>
+    <div class="btns"><a class="btn" href="#start">Zacznij tutaj</a><a class="btn alt" href="#planer">Otwórz planer</a></div>
     <div class="follow"><p>Obserwuj Exile Dispatch: filmy, Shorts i newsy z patcha</p><span class="soc pill"><a href="https://www.youtube.com/@exiledispatch" rel="noopener" aria-label="YouTube: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.7 15.5v-7l6 3.5z"/></svg><em>YouTube</em></a><a href="https://www.tiktok.com/@exile.dispatch" rel="noopener" aria-label="TikTok: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .8.1V9.2a6 6 0 1 0 5.2 5.9V8.6a7.4 7.4 0 0 0 4.4 1.4V6.8a4.4 4.4 0 0 1-4.4-4.8z"/></svg><em>TikTok</em></a><a href="https://www.instagram.com/exiledispatch/" rel="noopener" aria-label="Instagram: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.200-1.700 4.800-4.900 4.900-1.300.1-1.600.1-4.800.1s-3.600 0-4.800-.1c-3.300-.1-4.800-1.700-4.900-4.900C2.200 15.600 2.200 15.200 2.200 12s0-3.600.1-4.800C2.400 3.900 4 2.400 7.200 2.300 8.400 2.200 8.800 2.200 12 2.200zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.200a3.200 3.200 0 1 1 0-6.400 3.200 3.200 0 0 1 0 6.400zm5.200-9.600a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/></svg><em>Instagram</em></a><a href="https://www.facebook.com/profile.php?id=61597226286088" rel="noopener" aria-label="Facebook: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0 0 24 12z"/></svg><em>Facebook</em></a><a href="https://x.com/ExileDispatch" rel="noopener" aria-label="X: Exile Dispatch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.200 2.300h3.300l-7.200 8.300 8.500 11.200h-6.700l-5.200-6.800-6 6.800H1.600l7.700-8.800L1.200 2.300H8l4.700 6.200zm-1.200 17.500h1.800L7 4.200H5z"/></svg><em>X</em></a></span></div>
     <div class="release"><a href="aktualizacja-1-0.html">Co nowego w 1.0 i poprawki do 1.0.0c</a> · <a href="buildy-1-0.html">Popularne buildy ligi</a></div>
   </div>
   <figure class="portrait" style="margin:0"><img src="img/class-witch.webp" alt="Ilustracja klasy Witch" width="560" height="560"><figcaption>Witch, grafika z gry</figcaption></figure>
 </div></div>
 
+<section id="start"><div class="wrap">
+  <div class="head"><h2>Zacznij tutaj</h2><p>Nie musisz znać wszystkiego od razu. Zrób te cztery rzeczy po kolei.</p></div>
+  <ol class="steps">
+    <li><a href="#wiki" data-tab="classes"><small>Krok 1</small><b>Wybierz klasę</b><span>Po tym, jak chcesz walczyć: z bliska, z dystansu czy ze sługami. Rankingi mogą poczekać.</span><em>Zobacz klasy</em></a></li>
+    <li><a href="#pierwsza-godzina"><small>Krok 2</small><b>Przejdź pierwszą godzinę</b><span>Dziewięć prostych rad na start, od wyboru ligi po uniki.</span><em>Otwórz poradnik</em></a></li>
+    <li><a href="#filtr-lupow"><small>Krok 3</small><b>Włącz filtr łupów</b><span>Chowa większość słabych przedmiotów i wyróżnia cenne.</span><em>Zobacz, jak włączyć</em></a></li>
+    <li><a href="#odpornosci"><small>Krok 4</small><b>Pilnuj odporności</b><span>Na ogień, zimno i błyskawice. To ochrona przed tymi obrażeniami, a celem jest 75%.</span><em>Dlaczego 75%?</em></a></li>
+  </ol>
+  <p class="more">Nie znasz jakiegoś słowa? Zajrzyj do <a href="#wiki" data-tab="glossary">słownika pojęć</a>. Porad nie sprawdzaliśmy jeszcze w grze.</p>
+</div></section>
+
 <section id="planer">
   <div class="wrap"><div class="head"><h2>Planer drzewka pasywnego</h2>
-  <p>Przeciągnij, żeby przesuwać, kółko myszy przybliża, klik wybiera ścieżkę od startu klasy. Węzły mają prawdziwe ikony z gry.</p></div></div>
+  <p>Drzewko pasywne to mapa stałych bonusów dla postaci. Tu możesz zaplanować je na próbę, bez ryzyka: przeciągaj, przybliżaj kółkiem myszy i klikaj węzeł (pojedynczy bonus), żeby zobaczyć drogę do niego.</p></div></div>
   <div class="pl">
     <aside class="side" aria-label="Ustawienia planera">
       <div class="who"><div class="ph" id="ph"></div><div><h3 id="wn">Klasa</h3><span id="wa"></span></div></div>
@@ -306,7 +333,7 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 </section>
 
 <section id="wiki">
-  <div class="wrap"><div class="head"><h2>Wiki</h2><p>Klasy i ich Ascendancy, podstawy drzewka, słownik pojęć i karta każdego pasywu. Kliknij nazwę pasywu, żeby zobaczyć efekt, liczbę punktów od startu i połączenia.</p></div></div>
+  <div class="wrap"><div class="head"><h2>Wiki</h2><p>Tu sprawdzisz, czym różnią się klasy i ich Ascendancy (późniejsze specjalizacje), co znaczą trudne słowa i co daje każdy pasyw. Kliknij jego nazwę, żeby zobaczyć efekt, liczbę punktów od startu i połączenia.</p></div></div>
   <div class="wiki">
     <label for="wiki-search">Szukaj pasywu w całej wiki</label>
     <input class="q" id="wiki-search" type="search" placeholder="Nazwa, typ lub efekt">
@@ -332,12 +359,12 @@ header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
 
 <div class="page">
 <section id="poradniki"><div class="wrap">
-  <div class="head"><h2>Poradniki i ciekawostki</h2><p>Poradniki dla początkujących i ciekawostki z notatek patcha 1.0.0 i 1.0.0c.</p></div>
+  <div class="head"><h2>Poradniki i ciekawostki</h2><p>Krótkie odpowiedzi na typowe kłopoty. Kliknij tytuł, żeby rozwinąć. Na końcu listy są też ciekawostki z patchy 1.0.0 i 1.0.0c.</p></div>
   <div class="two">
     <div class="gu"><h3>Poradniki</h3><p class="sub">Poradniki opierają się na notatkach patcha, wiki, poradnikach graczy i materiałach kanału. Porad nie sprawdzaliśmy jeszcze w grze.</p>
       <details id="pierwsza-godzina"><summary>Pierwsza godzina: od zera bez stresu</summary><div class="gb"><p>Dziewięć rzeczy do zrobienia na starcie. To nasza rada z filmu, nie oficjalny przewodnik. Nie sprawdzaliśmy jej jeszcze w grze.</p><ol class="st"><li>Wybierz klasę po tym, jak chcesz walczyć (wręcz, z dystansu, z sługami), a nie po rankingach.</li><li>Wybierz ligę. Conquerors of Wraeclast ma zwykłą, Hardcore i Solo Self Found (bez handlu). Na początek weź zwykłą.</li><li>Zajrzyj do opcji: angielskie nazwy przedmiotów (używa ich większość poradników) i osobne pokazywanie Życia i Energy Shield.</li><li>Czytaj opisy: przytrzymaj Alt na przedmiocie, żeby zobaczyć rozszerzony opis. Podświetlone słowa wyjaśniają pojęcia.</li><li>Gemy to umiejętności, a gemy wsparcia je zmieniają (do pięciu na umiejętność). Gra podpowiada polecane.</li><li>Ucz się uników: turlaj się i patrz na zamach wroga, nie na jego pasek życia.</li><li>Zbieraj zapasy: w ligowych obszarach kampanii są małe skrytki. Zabij strażników, weź je i wróć do dowódcy najemników.</li><li>Pauzuj bez wstydu: na pauzie możesz sprawdzić ekwipunek, postać i umiejętności.</li><li>Zginąłeś? Otwórz nowe Death Recap.</li></ol><p>Po godzinie wystarczy klasa, jedna umiejętność i nawyk robienia uników.</p><p class="src">Źródła: notatki patcha 1.0.0 i strona wydania. Kroki to rada kanału, nie sprawdzaliśmy ich jeszcze w grze. Filmy: <a href="https://www.youtube.com/watch?v=NxqnSfFfG6g&amp;t=204s" target="_blank" rel="noopener noreferrer">cały przegląd, rozdział Your first hour</a>, <a href="https://www.youtube.com/shorts/H0LDU0Bcw04" target="_blank" rel="noopener noreferrer">10 rzeczy przed pierwszym logowaniem</a>, <a href="https://www.youtube.com/watch?v=HDQddaDpSa0" target="_blank" rel="noopener noreferrer">boss na pauzie</a>, <a href="https://www.youtube.com/watch?v=j_7fQedTxM4" target="_blank" rel="noopener noreferrer">Death Recap</a> (angielski).</p></div></details>
-      <details><summary>Filtr łupów: jak go włączyć</summary><div class="gb"><p>Filtr ukrywa większość słabych przedmiotów i wyróżnia cenne.</p><ol class="st"><li>Zaloguj się na pathofexile2.com.</li><li>Wejdź w Item Filters, wybierz NeverSink i kliknij Follow.</li><li>W grze otwórz Options, zakładkę Game, i wybierz filtr z listy.</li></ol><p>Na początek weź łagodny poziom, żeby nie ukryć rzeczy, które jeszcze ci się przydadzą.</p><p class="src">Według poradników i wiki, stan na 23.12.2026. Nie sprawdzaliśmy tego jeszcze w grze. Źródła: <a href="https://dadsofexile.com/new-player-questions" rel="noopener noreferrer">Dads of Exile</a>, <a href="https://xptemple.com/posts/path-of-exile-2-beginner-guide-tips-1-0/" rel="noopener noreferrer">XP Temple</a>. Film: <a href="https://www.tiktok.com/@exile.dispatch/video/7715495986352721185" rel="noopener noreferrer">TikTok po angielsku</a>.</p></div></details>
-      <details><summary>Odporności: dlaczego celem jest 75%</summary><div class="gb"><p>Sprawdź odporność na ogień, zimno i błyskawice. Przy 50% dostajesz dwa razy więcej takich obrażeń niż przy 75%, bo przechodzi 50 punktów ze 100 zamiast 25. Gra obniża odporności w miarę postępów, więc zaglądaj do nich po każdym akcie.</p><p class="src">Według poradników i wiki, stan na 23.12.2026. Nie sprawdzaliśmy tego jeszcze w grze. Źródła: <a href="https://pathofexile2guide.com/beginner-guide/" rel="noopener noreferrer">PoE2 Guide</a>, <a href="https://xptemple.com/posts/path-of-exile-2-beginner-guide-tips-1-0/" rel="noopener noreferrer">XP Temple</a>. Film: <a href="https://www.tiktok.com/@exile.dispatch/video/7714836738157382945" rel="noopener noreferrer">TikTok po angielsku</a>.</p></div></details>
+      <details id="filtr-lupow"><summary>Filtr łupów: jak go włączyć</summary><div class="gb"><p>Filtr ukrywa większość słabych przedmiotów i wyróżnia cenne.</p><ol class="st"><li>Zaloguj się na pathofexile2.com.</li><li>Wejdź w Item Filters, wybierz NeverSink i kliknij Follow.</li><li>W grze otwórz Options, zakładkę Game, i wybierz filtr z listy.</li></ol><p>Na początek weź łagodny poziom, żeby nie ukryć rzeczy, które jeszcze ci się przydadzą.</p><p class="src">Według poradników i wiki, stan na 23.12.2026. Nie sprawdzaliśmy tego jeszcze w grze. Źródła: <a href="https://dadsofexile.com/new-player-questions" rel="noopener noreferrer">Dads of Exile</a>, <a href="https://xptemple.com/posts/path-of-exile-2-beginner-guide-tips-1-0/" rel="noopener noreferrer">XP Temple</a>. Film: <a href="https://www.tiktok.com/@exile.dispatch/video/7715495986352721185" rel="noopener noreferrer">TikTok po angielsku</a>.</p></div></details>
+      <details id="odpornosci"><summary>Odporności: dlaczego celem jest 75%</summary><div class="gb"><p>Sprawdź odporność na ogień, zimno i błyskawice. Przy 50% dostajesz dwa razy więcej takich obrażeń niż przy 75%, bo przechodzi 50 punktów ze 100 zamiast 25. Gra obniża odporności w miarę postępów, więc zaglądaj do nich po każdym akcie.</p><p class="src">Według poradników i wiki, stan na 23.12.2026. Nie sprawdzaliśmy tego jeszcze w grze. Źródła: <a href="https://pathofexile2guide.com/beginner-guide/" rel="noopener noreferrer">PoE2 Guide</a>, <a href="https://xptemple.com/posts/path-of-exile-2-beginner-guide-tips-1-0/" rel="noopener noreferrer">XP Temple</a>. Film: <a href="https://www.tiktok.com/@exile.dispatch/video/7714836738157382945" rel="noopener noreferrer">TikTok po angielsku</a>.</p></div></details>
       <details><summary>Masz buff, a nie działa</summary><div class="gb"><p>Włożenie gema nie wystarczy. Otwórz okno umiejętności i włącz buff prawym przyciskiem myszy. Jeśli dalej nie działa, sprawdź wolny Spirit, czyli zasób, który rezerwują aury i przywołańcy. Pierwsze 30 punktów daje King in the Mists w Akcie 1.</p><p class="src">Według poradników i wiki, stan na 23.12.2026. Nie sprawdzaliśmy tego jeszcze w grze. Źródła: <a href="https://pathofexile2guide.com/beginner-guide/" rel="noopener noreferrer">PoE2 Guide</a>. Film: <a href="https://www.tiktok.com/@exile.dispatch/video/7715125171824217377" rel="noopener noreferrer">TikTok po angielsku</a>.</p></div></details>
       <details><summary>Skąd się biorą umiejętności</summary><div class="gb"><p>Kliknij Uncut Skill Gem prawym przyciskiem i wybierz umiejętność z listy. Klasa nie zamyka wyboru, ale umiejętność musi pasować do broni oraz do siły, zręczności i inteligencji postaci.</p><p class="src">Według poradników i wiki, stan na 23.12.2026. Nie sprawdzaliśmy tego jeszcze w grze. Źródła: <a href="https://raiddex.com/en/path-of-exile-2/guides/beginner-guide" rel="noopener noreferrer">RaidDex</a>, <a href="https://xptemple.com/posts/path-of-exile-2-beginner-guide-tips-1-0/" rel="noopener noreferrer">XP Temple</a>. Film: <a href="https://www.tiktok.com/@exile.dispatch/video/7715000536709221671" rel="noopener noreferrer">TikTok po angielsku</a>.</p></div></details>
       <details><summary>Śmierć i zmiana drzewka: co tracisz</summary><div class="gb"><p>W kampanii zwykłej ligi śmierć nie zabiera doświadczenia. W większości map tracisz 10% paska do następnego poziomu, ale poziom nie spada. W Hardcore zasady są ostrzejsze.</p><p>Punkty drzewka cofniesz za złoto u Hooded One, później u Doryaniego. Cena rośnie z poziomem postaci.</p><p class="src">Według poradników i wiki, stan na 23.12.2026. Nie sprawdzaliśmy tego jeszcze w grze. Źródła: <a href="https://www.poe2wiki.net/wiki/Death" rel="noopener noreferrer">wiki o śmierci</a>, <a href="https://www.poe2wiki.net/wiki/Passive_Tree" rel="noopener noreferrer">wiki o drzewku</a>. Film o zmianie drzewka: <a href="https://www.tiktok.com/@exile.dispatch/video/7718508517304388897" rel="noopener noreferrer">TikTok po polsku</a>.</p></div></details>
@@ -778,12 +805,16 @@ function restore(){
  if(disconnected)notes.push('Pominięte pasywy bez połączenia ze startem: '+disconnected+'.');
  message.textContent=notes.join(' ');message.hidden=!notes.length;
 }
-function openFirstHour(){
- if(location.hash==='#pierwsza-godzina')$('#pierwsza-godzina').open=true;
+function openGuide(hash){
+ const guide=[...document.querySelectorAll('.gu details[id]')].find(d=>'#'+d.id===hash);
+ if(guide)guide.open=true;
 }
-window.addEventListener('hashchange',openFirstHour);
-document.querySelector('.hero a[href="#pierwsza-godzina"]').addEventListener('click',()=>{$('#pierwsza-godzina').open=true});
-openFirstHour();
+window.addEventListener('hashchange',()=>openGuide(location.hash));
+document.querySelectorAll('#start a').forEach(a=>a.addEventListener('click',()=>{
+ openGuide(a.hash);
+ if(a.dataset.tab)document.querySelector('.tabs [data-w="'+a.dataset.tab+'"]').click();
+}));
+openGuide(location.hash);
 restore();who();resize();goHome();update(false);
 const target=new URLSearchParams(location.search).get('wezel');
 const targetIndex=T.ids.indexOf(target);
