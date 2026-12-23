@@ -77,6 +77,9 @@ select,input[type=search]{min-height:44px;font-size:16px}
 .sg-filters button[aria-pressed=true]{background:#7a1f1a;border-color:var(--ui-red);color:#fff}
 .sg-filters button:hover,.sg-more:hover{border-color:var(--ui-gold)}
 .sg.few .sc:nth-child(n+9){display:none}
+/* 4 albo 8 kolumn, żeby osiem pierwszych filmów nie zostawiało jednego samego w wierszu */
+@media(min-width:641px){.sg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1200px){.sg{grid-template-columns:repeat(8,minmax(0,1fr))}}
 .sg-more{margin-top:16px}
 .sg-more[hidden]{display:none}
 .sc span{font-size:16px}
@@ -90,8 +93,8 @@ select,input[type=search]{min-height:44px;font-size:16px}
   .tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px}
   .tabs button{padding:8px;text-align:left}
   .cl ul:first-child{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
-  .cl li button{min-height:46px;font-size:17px}
-  .cl li small{display:none}
+  .cl li button{height:100%;min-height:46px;font-size:17px;flex-wrap:wrap;align-content:center}
+  .cl li small{flex-basis:100%}
   .ctl{left:8px;right:8px;top:8px}
   .ctl button{flex:1;padding:6px 4px;font-size:14px}
 }

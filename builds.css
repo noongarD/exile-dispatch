@@ -325,6 +325,13 @@
   max-width: 85ch;
 }
 
+/* cztery karty: 2 × 2, nie 3 + 1 */
+@media (min-width: 720px) {
+  .build-page .starter-picks .build-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .starter-picks .build-card-body p + p {
   margin-top: 8px;
 }
