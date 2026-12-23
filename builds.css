@@ -438,7 +438,7 @@
   border: 1px solid var(--gold);
   border-radius: 3px;
   color: var(--gold);
-  font-size: 12px;
+  font-size: 14px;
   font-style: normal;
   white-space: nowrap;
 }
@@ -504,3 +504,6 @@
     min-height: 40px;
   }
 }
+.build-jump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.build-jump a{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #6d5a37;border-radius:4px;color:var(--ui-text,#e4d9bf);text-decoration:none}
+.build-jump a:hover{border-color:var(--ui-gold,#efc76f)}

@@ -1,0 +1,72 @@
+/* Exile Dispatch: wspólna warstwa UI. Ładuj jako OSTATNI arkusz na każdej stronie. */
+:root{--ui-bg:#0e0c0b;--ui-line:#51402b;--ui-text:#e4d9bf;--ui-soft:#c0af94;--ui-gold:#efc76f;--ui-red:#b13a2c;--ui-top:60px}
+html{scroll-padding-top:calc(var(--ui-top) + 12px)}
+section,#pierwsza-godzina,#filtr-lupow,#odpornosci{scroll-margin-top:0}
+
+/* Jeden nagłówek na wszystkich stronach */
+header.site-top{position:sticky;top:0;z-index:30;background:var(--ui-bg);border-bottom:1px solid var(--ui-line);box-shadow:none}
+.site-top .site-bar{max-width:1240px;min-height:var(--ui-top);margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:8px 24px}
+.site-top .site-logo{flex:none;display:flex;align-items:center;min-height:var(--ui-top);padding:0;border:0;color:var(--ui-text);font:700 21px/1 "Cinzel",Georgia,serif;text-decoration:none}
+.site-top nav{max-width:none;margin:0 0 0 auto;padding:0;display:flex;flex-wrap:nowrap;gap:0}
+.site-top nav a{display:flex;align-items:center;min-height:var(--ui-top);padding:0 12px;border:0;border-bottom:3px solid transparent;color:var(--ui-text);font:400 17px/1.2 "Source Sans 3",system-ui,sans-serif;text-decoration:none}
+.site-top nav a:hover{color:var(--ui-gold)}
+.site-top nav a[aria-current]{border-bottom-color:var(--ui-red);color:#fff6e0}
+.site-top .menu-btn{display:none}
+.site-top .soc{flex:none}
+@media(max-width:1180px){.site-top .soc{display:none}}
+@media(max-width:860px){
+  .site-top .site-bar{flex-wrap:wrap;gap:0 24px;padding:0 16px}
+  .site-top nav{flex-wrap:wrap}
+  .site-top nav a{min-height:44px}
+  .has-menu .site-top .menu-btn{display:block;min-height:44px;margin-left:auto;padding:0 16px;border:1px solid var(--ui-line);border-radius:4px;background:none;color:var(--ui-text);font:600 16px "Source Sans 3",system-ui,sans-serif;cursor:pointer}
+  .has-menu .site-top nav{display:none;flex-basis:100%;max-height:calc(100vh - var(--ui-top));overflow:auto;padding-bottom:10px}
+  .has-menu .site-top.open nav{display:grid;grid-template-columns:1fr 1fr}
+  .has-menu .site-top nav a{min-height:48px;padding:0 8px;border-bottom:1px solid #2f261c}
+  .has-menu .site-top nav a[aria-current]{border-bottom-color:var(--ui-red)}
+}
+
+/* Czytelność: drobny tekst, kontrast, pola dotyku */
+:root{--dim:#c0af94}
+.side,.tip{font-size:15px}
+.side label,.who span,.pts span,.res em,.res a,.hint,.tip .k,.imp p,.imp textarea,.attr div span,.cl li small,.tbl th,.clv .art,.portrait figcaption,.steps small{font-size:14px}
+.fine,.shn,.gu .src,footer{font-size:15px}
+.build-share,.build-tags span,.upd{font-size:14px}
+.btn{font-size:16px}
+.btn.small,.ctl button{min-height:40px;font-size:15px}
+select,input[type=search]{min-height:44px;font-size:16px}
+.imp summary,.ascd summary,.doc summary{padding:8px 0}
+.wiki-pages button{min-height:44px}
+.lead,.head p{line-height:1.55}
+
+/* Zakładki wiki: bez kursywy, aktywna wyraźnie zaznaczona */
+.tabs button{min-height:46px;font-style:normal;font-size:17px}
+.tabs button[aria-selected=true]{background:#241e19;font-weight:600}
+
+/* Filmy: filtry i zwijanie listy */
+.sg-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.sg-filters button,.sg-more{min-height:44px;padding:0 16px;border:1px solid #6d5a37;border-radius:4px;background:none;color:var(--ui-text);font:600 16px "Source Sans 3",system-ui,sans-serif;cursor:pointer}
+.sg-filters button[aria-pressed=true]{background:#7a1f1a;border-color:var(--ui-red);color:#fff}
+.sg-filters button:hover,.sg-more:hover{border-color:var(--ui-gold)}
+.sg.few .sc:nth-child(n+9){display:none}
+.sg-more{margin-top:16px}
+.sg-more[hidden]{display:none}
+.sc span{font-size:16px}
+.sc img{filter:none}
+
+@media(max-width:640px){
+  .hero-in{padding-bottom:32px}
+  .portrait{max-width:300px}
+  .head{padding-top:40px}
+  .sg{grid-template-columns:1fr 1fr}
+  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .tabs button{padding:8px;text-align:left}
+  .cl ul:first-child{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+  .cl li button{min-height:46px;font-size:17px}
+  .cl li small{display:none}
+  .ctl{left:8px;right:8px;top:8px}
+  .ctl button{flex:1;padding:6px 4px;font-size:14px}
+}
+:focus-visible{outline:2px solid var(--ui-gold);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+#shorts{padding-top:0}
+#planer summary{padding:10px 0}

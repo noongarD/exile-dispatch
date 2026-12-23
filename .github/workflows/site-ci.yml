@@ -1,0 +1,72 @@
+name: Exile Dispatch CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-site:
+    name: Validate static site, data contracts and sitemap
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run site tool unit tests
+        run: python -m unittest discover -s tools -p 'test_*.py' -v
+
+      - name: Verify sitemap.xml and robots.txt are up to date
+        run: python tools/build_sitemap.py . --check
+
+      - name: Validate HTML, local links, zero-tracker policy and data bundles
+        run: python tools/validate_site.py .
+
+  check-ggg-export:
+    name: Check GGG passive tree export version
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run official export check
+        shell: bash
+        run: |
+          set +e
+          output="$(python tools/check_export.py)"
+          code=$?
+          set -e
+          printf '%s\n' "$output"
+          {
+            echo "## GGG Passive Tree Export Check"
+            echo '```text'
+            printf '%s\n' "$output"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$code" -eq 10 ]; then
+            echo "::notice::New GGG passive tree export detected. Follow tools/REFRESH.md before publishing."
+            exit 0
+          fi
+          exit "$code"
