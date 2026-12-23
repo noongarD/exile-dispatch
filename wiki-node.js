@@ -27,7 +27,7 @@
   const search = params.get('szukaj');
   if (search) {
     const back = document.querySelector('#wiki-return');
-    back.href = 'index.html?szukaj=' + encodeURIComponent(search) + '#wiki';
+    back.href = 'planer.html?szukaj=' + encodeURIComponent(search) + '#wiki';
     back.textContent = 'Wróć do wyników wyszukiwania';
   }
   const index = byId.get(id);
@@ -168,7 +168,7 @@
       }
     }
   }
-  if (kind !== 3) link(add(section, 'p'), 'Pokaż na drzewku', 'index.html?wezel=' + encodeURIComponent(id) + '#planer');
+  if (kind !== 3) link(add(section, 'p'), 'Pokaż na drzewku', 'planer.html?wezel=' + encodeURIComponent(id) + '#planer');
 
   add(section, 'h2', 'Wersja i źródła');
   const source = add(section, 'p');

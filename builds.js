@@ -9,6 +9,7 @@ const sections = [...document.querySelectorAll(".build-section")].map(section =>
 }));
 const count = filters.querySelector("output");
 const empty = document.querySelector(".build-empty");
+const more = document.querySelector(".build-more");
 
 function normalize(value) {
   return value.toLocaleLowerCase("pl").normalize("NFD")
@@ -18,6 +19,7 @@ function normalize(value) {
 function updateBuilds() {
   const words = normalize(search.value).trim().split(/\s+/).filter(Boolean);
   let total = 0;
+  if (words.length || character.value || style.value) more.open = true;
 
   for (const { section, cards } of sections) {
     let visible = 0;

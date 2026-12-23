@@ -12,6 +12,6 @@ Names, icons and gems come from the author's own game install. Nothing here runs
    Run `python tools/build_node_details.py` from the repository root to regenerate the wiki metadata.
 4. Open the page locally and check every class, a saved 0.5.5 link and a newly shared stable-ID link.
    Verify that missing nodes are reported, PoB2 import works and a wiki page shows its unlock condition.
-5. Update the version notes and script query parameters in `index.html` and `wezel.html`.
+5. Update the version notes and script query parameters in `planer.html` and `wezel.html`.
    Confirm the point limit in game before changing the text about it.
 6. Commit and push to `main`. The page republishes in about a minute.

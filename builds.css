@@ -130,12 +130,14 @@
 }
 
 .build-filters button,
-.build-sources summary {
+.build-sources summary,
+.build-more summary {
   cursor: pointer;
 }
 
 .build-filters :focus-visible,
-.build-sources summary:focus-visible {
+.build-sources summary:focus-visible,
+.build-more summary:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 3px;
 }
@@ -161,6 +163,14 @@
 
 .build-sources p {
   max-width: 85ch;
+}
+
+.build-more summary {
+  width: fit-content;
+  margin-bottom: 14px;
+  padding: 11px 16px;
+  border: 1px solid var(--line);
+  font-weight: 600;
 }
 
 .build-page .build-section h2 {
@@ -441,12 +451,6 @@
   font-size: 14px;
   font-style: normal;
   white-space: nowrap;
-}
-
-.build-footer {
-  border-top: 1px solid var(--line);
-  margin-top: 32px;
-  padding-top: 12px;
 }
 
 @media (max-width: 860px) {

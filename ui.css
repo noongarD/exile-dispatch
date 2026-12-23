@@ -3,6 +3,24 @@
 html{scroll-padding-top:calc(var(--ui-top) + 12px)}
 section,#pierwsza-godzina,#filtr-lupow,#odpornosci{scroll-margin-top:0}
 
+/* Jedna stopka i ikony kanałów na wszystkich stronach */
+.site-foot{margin:0;background:#0a0807;border-top:1px solid var(--ui-line);padding:34px 22px 44px;font:15px/1.6 "Source Sans 3",system-ui,sans-serif;color:var(--ui-soft);text-align:left}
+.site-foot div{max-width:1240px;margin:0 auto}
+.site-foot p{margin:0 0 8px;max-width:100ch}
+.site-foot a{color:var(--ui-gold)}
+.soc{display:inline-flex;gap:8px;align-items:center}
+.soc a{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid var(--ui-line);border-radius:50%;color:var(--ui-text);background:#15110e}
+.soc a:hover,.soc a:focus-visible{color:var(--ui-gold);border-color:var(--ui-gold)}
+header .soc a{width:32px;height:32px}header .soc svg{width:18px;height:18px}
+.soc.pill{display:flex;flex-wrap:wrap;gap:10px}
+.soc.pill a{width:auto;height:auto;border-radius:999px;padding:9px 16px 9px 12px;display:inline-flex;gap:9px;align-items:center;font-weight:600;font-size:16px;text-decoration:none;border-color:var(--ui-gold)}
+.soc.pill a svg{width:20px;height:20px}
+.soc.pill a em{font-style:normal}
+.soc.pill a:hover,.soc.pill a:focus-visible{background:#241e19}
+header .soc a{width:36px;height:36px}header .soc svg{width:20px;height:20px}
+@media(max-width:760px){header .soc{display:none}.soc.pill a{padding:8px 13px 8px 10px}}
+.notice{margin:14px 0 0;padding:8px 14px;border-left:3px solid var(--ui-gold);font-weight:600;max-width:70ch}
+
 /* Jeden nagłówek na wszystkich stronach */
 header.site-top{position:sticky;top:0;z-index:30;background:var(--ui-bg);border-bottom:1px solid var(--ui-line);box-shadow:none}
 .site-top .site-bar{max-width:1240px;min-height:var(--ui-top);margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:8px 24px}
